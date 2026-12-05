@@ -1,0 +1,6 @@
+== import start 2026-12-05T16:33:53.671Z
+upstream mods: 100 awesome: 14
+zips written: 100 bad: 0
+previews written: 100 bad: 0 
+readmes written: 68 bad: 0 
+catalog.json rewritten, mods: 100
