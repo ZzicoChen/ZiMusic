@@ -1,17 +1,17 @@
-[market] downloads → Mod Market
-[market] previews → Mod Market/previews
-[market] mods → Mod Market/mods
+[market] downloads 不存在，跳过
+[market] previews 不存在，跳过
+[market] mods 不存在，跳过
 [market] catalog.json 模组条数：8
-[market]   k3panel → /Mod%20Market/k3panel-1.0.1.zip
-file:///home/runner/work/ZiMusic/ZiMusic/.github/market-folder-rename.mjs:59
-    if (!fs.existsSync(file)) throw new Error(`目录里找不到 ${file}`);
-                                    ^
-
-Error: 目录里找不到 /Mod Market/k3panel-1.0.1.zip
-    at file:///home/runner/work/ZiMusic/ZiMusic/.github/market-folder-rename.mjs:59:37
-    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
-    at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
-    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
-
-Node.js v20.20.2
-STATUS_FAILED
+[market]   k3panel → Mod Market/k3panel-1.0.1.zip
+[market]   more-progress-buttons → Mod Market/more-progress-buttons-1.0.0.zip
+[market]   sample-aurora-visualizer → Mod Market/sample-aurora-visualizer-1.0.1.zip
+[market]   sample-beta-hello → Mod Market/sample-beta-hello-1.0.0.zip
+[market]   sample-progress-bar → Mod Market/sample-progress-bar-1.0.1.zip
+[market]   sample-rickroll → Mod Market/sample-rickroll-1.0.1.zip
+[market]   transparent-mov-export → Mod Market/transparent-mov-export-1.0.1.zip
+[market]   visualizer52hz → Mod Market/visualizer52hz-1.0.1.zip
+[market] catalog.json：8 条模组的下载地址都指向 Mod Market/
+[market] 上游模组 8 个：k3panel, more-progress-buttons, sample-aurora-visualizer, sample-beta-hello, sample-progress-bar, sample-rickroll, transparent-mov-export, visualizer52hz
+[market] 核对通过：8 个模组的安装包与源码都在 Mod Market/ 里
+[market] 已删除一次性工作流与脚本
+STATUS_OK
