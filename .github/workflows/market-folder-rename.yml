@@ -1,5 +1,6 @@
 name: market-folder-rename
 
+# 一次性工作流：把 downloads / previews / mods 收进 "Mod Market"，跑完自删。
 on:
   workflow_dispatch:
   push:
