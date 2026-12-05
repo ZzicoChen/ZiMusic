@@ -1,0 +1,42 @@
+name: mirror-mods
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/mirror-mods.yml'
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pull the author's mods folder
+        run: |
+          curl -fsSL -o /tmp/up.tar.gz https://codeload.github.com/chthollyphile/folia-major/tar.gz/refs/heads/main
+          mkdir -p /tmp/up
+          tar -xzf /tmp/up.tar.gz -C /tmp/up
+          SRC=$(ls -d /tmp/up/folia-major-*)
+          rm -rf mods
+          mkdir -p mods
+          cp -R "$SRC/mods/." mods/
+          ls mods
+      - name: Package every mod and rebuild the catalog
+        run: |
+          cp catalog.json catalog.old.json
+          node .github/mirror-mods.mjs
+          rm -f catalog.old.json
+      - name: Commit
+        run: |
+          git config user.name 'Zoey'
+          git config user.email 'zichen@zzicochen.invalid'
+          git add -A
+          git commit -m 'mirror mods folder from chthollyphile/folia-major' || echo nothing-to-commit
+          git push
+      - name: Drop the one-shot workflow
+        run: |
+          git rm -q .github/workflows/mirror-mods.yml .github/mirror-mods.mjs
+          git commit -m 'drop one-shot mirror workflow'
+          git push
