@@ -1,0 +1,17 @@
+[market] downloads → Mod Market
+[market] previews → Mod Market/previews
+[market] mods → Mod Market/mods
+[market] catalog.json 模组条数：8
+[market]   k3panel → /Mod%20Market/k3panel-1.0.1.zip
+file:///home/runner/work/ZiMusic/ZiMusic/.github/market-folder-rename.mjs:59
+    if (!fs.existsSync(file)) throw new Error(`目录里找不到 ${file}`);
+                                    ^
+
+Error: 目录里找不到 /Mod Market/k3panel-1.0.1.zip
+    at file:///home/runner/work/ZiMusic/ZiMusic/.github/market-folder-rename.mjs:59:37
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v20.20.2
+STATUS_FAILED
