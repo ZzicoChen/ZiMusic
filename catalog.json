@@ -2,21 +2,91 @@
   "format": "folium-market-catalog",
   "version": 3,
   "repository": "ZzicoChen/ZiMusic",
-  "commit": "",
-  "source": "https://folium-compound.cielaniska.top/catalog.json",
   "categories": [
-    { "id": "visualizer", "label": { "zh-CN": "歌词动画", "en": "Lyric visualizers" } },
-    { "id": "lyrics", "label": { "zh-CN": "歌词显示", "en": "Lyrics display" } },
-    { "id": "playback", "label": { "zh-CN": "播放与队列", "en": "Playback & queue" } },
-    { "id": "audio", "label": { "zh-CN": "音效", "en": "Sound" } },
-    { "id": "interface", "label": { "zh-CN": "界面与交互", "en": "Interface" } },
-    { "id": "background", "label": { "zh-CN": "背景与壁纸", "en": "Backgrounds" } },
-    { "id": "system", "label": { "zh-CN": "系统集成", "en": "System integration" } },
-    { "id": "data", "label": { "zh-CN": "数据与统计", "en": "Data & stats" } },
-    { "id": "ai", "label": { "zh-CN": "AI", "en": "AI tools" } },
-    { "id": "sample", "label": { "zh-CN": "开发样例", "en": "Samples" } },
-    { "id": "source", "label": { "zh-CN": "音源", "en": "Music sources" } },
-    { "id": "other", "label": { "zh-CN": "其他", "en": "Other" } }
+    {
+      "id": "visualizer",
+      "label": {
+        "zh-CN": "歌词动画",
+        "en": "Lyric visualizers"
+      }
+    },
+    {
+      "id": "lyrics",
+      "label": {
+        "zh-CN": "歌词显示",
+        "en": "Lyrics display"
+      }
+    },
+    {
+      "id": "playback",
+      "label": {
+        "zh-CN": "播放与队列",
+        "en": "Playback & queue"
+      }
+    },
+    {
+      "id": "audio",
+      "label": {
+        "zh-CN": "音效",
+        "en": "Sound"
+      }
+    },
+    {
+      "id": "interface",
+      "label": {
+        "zh-CN": "界面与交互",
+        "en": "Interface"
+      }
+    },
+    {
+      "id": "background",
+      "label": {
+        "zh-CN": "背景与壁纸",
+        "en": "Backgrounds"
+      }
+    },
+    {
+      "id": "system",
+      "label": {
+        "zh-CN": "系统集成",
+        "en": "System integration"
+      }
+    },
+    {
+      "id": "data",
+      "label": {
+        "zh-CN": "数据与统计",
+        "en": "Data & stats"
+      }
+    },
+    {
+      "id": "ai",
+      "label": {
+        "zh-CN": "AI",
+        "en": "AI tools"
+      }
+    },
+    {
+      "id": "sample",
+      "label": {
+        "zh-CN": "开发样例",
+        "en": "Samples"
+      }
+    },
+    {
+      "id": "source",
+      "label": {
+        "zh-CN": "音源",
+        "en": "Music sources"
+      }
+    },
+    {
+      "id": "other",
+      "label": {
+        "zh-CN": "其他",
+        "en": "Other"
+      }
+    }
   ],
   "mods": [
     {
@@ -24,138 +94,271 @@
       "name": "52Hz",
       "version": "1.0.1",
       "author": "Folia Mod Samples",
-      "description": "PixiJS 歌词动画：当前句整句出现并逐字点亮，每个节拍从字形轮廓外发出一圈年轮，响度决定粗细与亮度；纯音乐时从随机髓心生长。",
+      "description": "PixiJS 歌词动画：当前句整句出现并逐字点亮，每个节拍从字形轮廓外发出一圈年轮，响度决定粗细与亮度；纯音乐时从随机髓心生长。演示 visualizers + settings + ctx.audio（Folium 1.2）+ 思索教程（ponder.targets），以及模组自带第三方库（vendor/pixi.min.mjs）。",
       "origin": "official",
       "channel": "release",
-      "kind": "standard",
-      "category": "visualizer",
+      "path": "mods/official/visualizer52hz",
       "digest": "sha256:a39803db7b3028adfb03dc10b2af3cb4d4da47f989c37965048049f38cf00447",
       "keyId": "folium-2026-1",
-      "keyLabel": "Folium official",
       "signedAt": "2026-09-24T19:10:07.806Z",
+      "owners": [],
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [
+        "experimental"
+      ],
+      "addedAt": "2026-09-24",
       "updatedAt": "2026-09-24",
+      "repository": null,
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium official",
+      "permissions": [],
+      "experimental": [
+        "ponder.targets"
+      ],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
       "download": {
-        "url": "https://folium-compound.cielaniska.top/downloads/visualizer52hz-1.0.1.zip",
+        "url": "/downloads/visualizer52hz-1.0.1.zip",
         "fileName": "visualizer52hz-1.0.1.zip",
         "size": 377365,
         "sha256": "84dd3e513dc78a255fcddbd5434a030d9b2ed5d5a030bd91fb5c162d532b9cef"
       },
-      "preview": { "url": "https://folium-compound.cielaniska.top/previews/visualizer52hz-1.0.1.jpg", "width": 1280, "height": 720 }
+      "preview": {
+        "url": "/previews/visualizer52hz-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
     },
     {
       "id": "k3panel",
       "name": "K3Panel 商籁深度精调",
       "version": "1.0.1",
       "author": "Folia Mod Samples",
-      "description": "面向商籁（sonnet）动画的深度精调：通过 Folium tunings 暴露相机、逐字运动、视差、转场等 11 个原版设置未提供的倍率。",
+      "description": "面向商籁（sonnet）动画的深度精调：通过 Folium tunings 暴露相机、逐字运动、视差、转场等 11 个原版设置未提供的倍率，出现在商籁的设置卡片下方，拖动实时生效并随导出保留。",
       "origin": "official",
       "channel": "release",
-      "kind": "standard",
-      "category": "visualizer",
+      "path": "mods/official/k3panel",
       "digest": "sha256:1e3e3d904cabd0c93c77a7fa0c82462377c610cb27e35f6f56ba904d6af57f8e",
       "keyId": "folium-2026-1",
-      "keyLabel": "Folium official",
       "signedAt": "2026-09-24T19:10:07.800Z",
+      "owners": [],
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-09-24",
       "updatedAt": "2026-09-24",
+      "repository": null,
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium official",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
       "download": {
-        "url": "https://folium-compound.cielaniska.top/downloads/k3panel-1.0.1.zip",
+        "url": "/downloads/k3panel-1.0.1.zip",
         "fileName": "k3panel-1.0.1.zip",
         "size": 120813,
         "sha256": "16f806fb180e213224d7489bb666d50dce15f9f44c3c6eae93037795201a840a"
       },
-      "preview": { "url": "https://folium-compound.cielaniska.top/previews/k3panel-1.0.1.jpg", "width": 1280, "height": 720 }
+      "preview": {
+        "url": "/previews/k3panel-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
     },
     {
       "id": "sample-rickroll",
       "name": "播放页外挂视频（样例）",
       "version": "1.0.1",
       "author": "Folia Mod Samples",
-      "description": "纯模组在播放页上叠一个外部视频窗口（YouTube 嵌入）。演示 stageLayers + folium.ui.embed + embedOrigins。",
+      "description": "纯模组在播放页上叠一个外部视频窗口（YouTube 嵌入）。演示 stageLayers + folium.ui.embed + embedOrigins，以及用命令开关图层。",
       "origin": "official",
       "channel": "release",
-      "kind": "standard",
-      "category": "sample",
+      "path": "mods/official/sample-rickroll",
       "digest": "sha256:31285c45822ff937bc4f1e326a7d6b589d106f5e1167dcc595a1ecbfc4b5873e",
       "keyId": "folium-2026-1",
-      "keyLabel": "Folium official",
       "signedAt": "2026-09-24T19:10:07.804Z",
+      "owners": [],
+      "kind": "standard",
+      "category": "sample",
+      "tags": [
+        "embed",
+        "stage"
+      ],
+      "addedAt": "2026-09-24",
       "updatedAt": "2026-09-24",
+      "repository": null,
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium official",
+      "permissions": [
+        "ui.stage",
+        "net.embed"
+      ],
+      "experimental": [],
+      "embedOrigins": [
+        "https://www.youtube-nocookie.com"
+      ],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
       "download": {
-        "url": "https://folium-compound.cielaniska.top/downloads/sample-rickroll-1.0.1.zip",
+        "url": "/downloads/sample-rickroll-1.0.1.zip",
         "fileName": "sample-rickroll-1.0.1.zip",
         "size": 97540,
         "sha256": "05aa027882793e5ef64d3b716de95ad2cb1c0a622113f310e4292b09a93752bc"
       },
-      "preview": { "url": "https://folium-compound.cielaniska.top/previews/sample-rickroll-1.0.1.jpg", "width": 1280, "height": 720 }
+      "preview": {
+        "url": "/previews/sample-rickroll-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
     },
     {
       "id": "more-progress-buttons",
       "name": "更多进度条按钮",
       "version": "1.0.0",
       "author": "Folia Mod Samples",
-      "description": "在进度条左侧加「打乱队列」，右侧加「音量」「喜爱」，三个按钮可分别关闭；默认把悬浮胶囊加宽。",
+      "description": "在进度条左侧加「打乱队列」，右侧加「音量」「喜爱」，三个按钮可分别关闭；默认把悬浮胶囊加宽，补回按钮占掉的进度条长度。需要 Folium 1.3。",
       "origin": "official",
       "channel": "release",
-      "kind": "standard",
-      "category": "interface",
+      "path": "mods/official/more-progress-buttons",
       "digest": "sha256:23e40dbc22c2fe8734cb123c80174de4b43888ea192467457bcfb88b37291855",
       "keyId": "folium-2026-1",
-      "keyLabel": "Folium official",
       "signedAt": "2026-09-25T06:21:51.977Z",
+      "owners": [],
+      "kind": "standard",
+      "category": "interface",
+      "tags": [],
+      "addedAt": "2026-09-25",
       "updatedAt": "2026-09-25",
+      "repository": null,
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium official",
+      "permissions": [
+        "playback.control"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
       "download": {
-        "url": "https://folium-compound.cielaniska.top/downloads/more-progress-buttons-1.0.0.zip",
+        "url": "/downloads/more-progress-buttons-1.0.0.zip",
         "fileName": "more-progress-buttons-1.0.0.zip",
         "size": 21835,
         "sha256": "35af4fe92b91ba310e8bfab49c72063cdbe73a040f6f3334cd0cdf3d449c7082"
       },
-      "preview": { "url": "https://folium-compound.cielaniska.top/previews/more-progress-buttons-1.0.0.jpg", "width": 1280, "height": 720 }
+      "preview": {
+        "url": "/previews/more-progress-buttons-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
     },
     {
       "id": "sample-aurora-visualizer",
       "name": "虹光歌词动画（样例）",
       "version": "1.0.1",
       "author": "Folia Mod Samples",
-      "description": "通过 Folium 注册的全屏歌词动画：当前句居中展示，逐字虹光扫过。纯渲染端模组（只有 client 入口）。",
+      "description": "通过 Folium 注册的全屏歌词动画：当前句居中展示，逐字虹光扫过。纯渲染端模组（只有 client 入口），可用于播放、预览与透明导出。",
       "origin": "official",
       "channel": "release",
-      "kind": "standard",
-      "category": "sample",
+      "path": "mods/official/sample-aurora-visualizer",
       "digest": "sha256:c150fae14af8213777fc5e528f096470d7e1bc654df0b16cb10ca5498d21b14f",
       "keyId": "folium-2026-1",
-      "keyLabel": "Folium official",
       "signedAt": "2026-09-24T19:10:07.802Z",
+      "owners": [],
+      "kind": "standard",
+      "category": "sample",
+      "tags": [],
+      "addedAt": "2026-09-24",
       "updatedAt": "2026-09-24",
+      "repository": null,
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium official",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
       "download": {
-        "url": "https://folium-compound.cielaniska.top/downloads/sample-aurora-visualizer-1.0.1.zip",
+        "url": "/downloads/sample-aurora-visualizer-1.0.1.zip",
         "fileName": "sample-aurora-visualizer-1.0.1.zip",
         "size": 101228,
         "sha256": "e75774234fc42f34a708068911d377194868a4f67afe4ae2c7e593935ec13501"
       },
-      "preview": { "url": "https://folium-compound.cielaniska.top/previews/sample-aurora-visualizer-1.0.1.jpg", "width": 1280, "height": 720 }
+      "preview": {
+        "url": "/previews/sample-aurora-visualizer-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
     },
     {
       "id": "sample-progress-bar",
       "name": "进度条增强（样例）",
       "version": "1.0.1",
       "author": "Folia Mod Samples",
-      "description": "纯模组改造进度条：右侧加书签按钮、换进度条样式、在轨道上画出从外部 URL 定时拉取的标记。",
+      "description": "纯模组改造进度条：右侧加书签按钮、换进度条样式、在轨道上画出从外部 URL 定时拉取的标记（点击跳转）。演示 controlButtons / styles / progressLayers / settingsSections / net.fetch / storage。",
       "origin": "official",
       "channel": "release",
-      "kind": "standard",
-      "category": "sample",
+      "path": "mods/official/sample-progress-bar",
       "digest": "sha256:600b929b04dd5e9a9dde124e26de86e8988f397b66c77a080d4247a9851bc77f",
       "keyId": "folium-2026-1",
-      "keyLabel": "Folium official",
       "signedAt": "2026-09-24T19:10:07.803Z",
+      "owners": [],
+      "kind": "standard",
+      "category": "sample",
+      "tags": [
+        "network"
+      ],
+      "addedAt": "2026-09-24",
       "updatedAt": "2026-09-24",
+      "repository": null,
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium official",
+      "permissions": [
+        "net.fetch",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
       "download": {
-        "url": "https://folium-compound.cielaniska.top/downloads/sample-progress-bar-1.0.1.zip",
+        "url": "/downloads/sample-progress-bar-1.0.1.zip",
         "fileName": "sample-progress-bar-1.0.1.zip",
         "size": 105283,
         "sha256": "bd2b4e0137367e3f86f0fefd996b4001b49e48d52d81fdc54bdc0e5188a1dc77"
       },
-      "preview": { "url": "https://folium-compound.cielaniska.top/previews/sample-progress-bar-1.0.1.jpg", "width": 1280, "height": 720 }
+      "preview": {
+        "url": "/previews/sample-progress-bar-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
     },
     {
       "id": "transparent-mov-export",
@@ -165,66 +368,4266 @@
       "description": "将当前歌曲的歌词动画渲染为带透明背景（Alpha 通道）的视频。演示 client 注册命令、经 rpc 交给 main 调用导出服务。",
       "origin": "official",
       "channel": "release",
-      "kind": "standard",
-      "category": "sample",
+      "path": "mods/official/sample-transparent-mov-export",
       "digest": "sha256:390bf9089896b6ffae42294681eb17b8df3c3e90f9af04396070a952ce44cb78",
       "keyId": "folium-2026-1",
-      "keyLabel": "Folium official",
       "signedAt": "2026-09-24T19:10:07.805Z",
+      "owners": [],
+      "kind": "standard",
+      "category": "sample",
+      "tags": [
+        "node",
+        "export"
+      ],
+      "addedAt": "2026-09-24",
       "updatedAt": "2026-09-24",
+      "repository": null,
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium official",
+      "permissions": [
+        "render.export"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": true,
+      "hasClient": true,
       "download": {
-        "url": "https://folium-compound.cielaniska.top/downloads/transparent-mov-export-1.0.1.zip",
+        "url": "/downloads/transparent-mov-export-1.0.1.zip",
         "fileName": "transparent-mov-export-1.0.1.zip",
         "size": 59253,
         "sha256": "77f4ee1ba3c9948d6399a30c67942dc84054f0cb688a36febc6be419359bd272"
       },
-      "preview": { "url": "https://folium-compound.cielaniska.top/previews/transparent-mov-export-1.0.1.jpg", "width": 1280, "height": 720 }
+      "preview": {
+        "url": "/previews/transparent-mov-export-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
     },
     {
-      "id": "lyric-float",
-      "name": "歌词浮岛",
-      "version": "2.1.0",
-      "author": "GUDUYUNI99",
-      "description": "桌面歌词 + 悬浮窗歌词双形态。桌面歌词贴在屏幕底部，不抢焦点、锁定后点击穿透；悬浮窗歌词可拖动缩放，支持整行滚动、逐字染色。",
+      "id": "liked-cover",
+      "name": "「我喜欢」封面",
+      "version": "1.0.0",
+      "author": "for 4399",
+      "description": "给资料库里的「我喜欢」换一张自己的封面，替掉 QQ 音乐那颗大爱心。",
       "origin": "community",
       "channel": "release",
+      "path": "mods/community/liked-cover",
+      "digest": "sha256:165e7d36e1dcf88e152112c24031f185bc9fdd856c18effed9126a60975a1d34",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-16T01:08:36.919Z",
+      "owners": [
+        {
+          "login": "tianxiashoucang",
+          "url": "https://github.com/tianxiashoucang"
+        }
+      ],
+      "source": "https://github.com/tianxiashoucang/liked-cover",
+      "sourceCommit": "b1303865bbcfa6360130030448c8aa72b1c5f9c8",
+      "kind": "standard",
+      "category": "interface",
+      "tags": [],
+      "addedAt": "2026-11-16",
+      "updatedAt": "2026-11-16",
+      "repository": "https://github.com/tianxiashoucang/liked-cover",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/liked-cover-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.20 <0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/liked-cover-1.0.0.zip",
+        "fileName": "liked-cover-1.0.0.zip",
+        "size": 726933,
+        "sha256": "42f19b6f17dac74dc6cb5b467591693512d93ba877e1c5367cc22872e0cd74bf"
+      },
+      "preview": {
+        "url": "/previews/liked-cover-1.0.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "emofx",
+      "name": "AI 情绪调音",
+      "version": "0.4.1",
+      "author": "ibsibxi",
+      "description": "按当前歌曲的低/中/高频形判定情绪，配流派查表得到 10 段 EQ 曲线，实时显示，并通过 folium.equalizer 写入宿主的图形均衡器。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/emofx",
+      "digest": "sha256:30e73d17ac9e3b5ef14f1175ecc8bbc7618f407e75758ed40a1cb7acc5cd325a",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-10-31T08:05:54.525Z",
+      "owners": [
+        {
+          "login": "ibsibxi",
+          "url": "https://github.com/ibsibxi"
+        }
+      ],
+      "source": "https://github.com/ibsibxi/folia-emofx",
+      "sourceCommit": "aea3d53906adc725b923b98d605a7f6ff455962d",
+      "kind": "standard",
+      "category": "audio",
+      "tags": [
+        "stage",
+        "equalizer"
+      ],
+      "addedAt": "2026-10-31",
+      "updatedAt": "2026-10-31",
+      "repository": "https://github.com/ibsibxi/folia-emofx",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "stageLayers",
+        "equalizer.control"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/emofx-0.4.1.zip",
+        "fileName": "emofx-0.4.1.zip",
+        "size": 80889,
+        "sha256": "06c9ecba2fdba3d05346fcfa6ceb5072941672b02a1ead6a26e80fdfb3ce91f0"
+      },
+      "preview": {
+        "url": "/previews/emofx-0.4.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "ai-music-recommend",
+      "name": "AI 推荐音乐",
+      "version": "3.0.0",
+      "author": "YaoCh",
+      "description": "根据你的听歌口味，用 OpenAI 兼容接口让 AI 推荐新歌，并自动在音源里搜索匹配成可播放的曲目；听歌数据来源用四个勾选框自由组合，同名歌优先推你常听的版本；AI 推荐前先在音源验证歌曲真实存在（内置工具调用，带结论缓存与限速保护）；播放器右下角「AI 推荐」面板实时监视输出并可快速调参；推荐电台接管队列连播、关闭时恢复原歌单。已适配 Folium 2。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/ai-music-recommend",
+      "digest": "sha256:20f0d7db5ba2233666b2d7653618ef4b36e134be53e0349cb0ad2c405033c545",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-03T01:09:16.240Z",
+      "owners": [
+        {
+          "login": "YaoChenMioYow",
+          "url": "https://github.com/YaoChenMioYow"
+        }
+      ],
+      "source": "https://github.com/YaoChenMioYow/folia-mod-ai-music-recommend",
+      "sourceCommit": "00c380eca3be3b831d0f5783163e8f3ac7d20cd8",
+      "kind": "standard",
+      "category": "playback",
+      "tags": [
+        "node",
+        "queue",
+        "platform",
+        "experimental"
+      ],
+      "addedAt": "2026-11-24",
+      "updatedAt": "2026-12-03",
+      "repository": "https://github.com/YaoChenMioYow/folia-mod-ai-music-recommend",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/ai-music-recommend-3.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data",
+        "playback.control",
+        "playback.queue",
+        "platform.netease.read"
+      ],
+      "experimental": [
+        "platform.raw"
+      ],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/ai-music-recommend-3.0.0.zip",
+        "fileName": "ai-music-recommend-3.0.0.zip",
+        "size": 135143,
+        "sha256": "c178ba47939c1358e3cf0bf85a7191194c2ff90c5d6a9419ec699da75fd25bd8"
+      },
+      "preview": {
+        "url": "/previews/ai-music-recommend-3.0.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lyric-ai-director",
+      "name": "AI 歌词动画导演",
+      "version": "1.4.1",
+      "author": "duoduo1232",
+      "description": "用一个 OpenAI 兼容接口（地址、密钥、模型都填在模组设置里，密钥加密存放）为每首歌挑选歌词动画模式并微调其参数，模式取自播放器当前可用的模式列表。每首歌会记住自己的选择，再次播放直接复用；当前歌播完后还会趁下一首还没播放提前做好准备，切歌瞬间就套用，开头不再沿用上一首的动画。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lyric-ai-director",
+      "digest": "sha256:e651e424056ac9046a003e851954826f05f150f383b9262a42f1ed5bf20c91c0",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-10-12T05:04:05.626Z",
+      "owners": [
+        {
+          "login": "duoduo1232",
+          "url": "https://github.com/duoduo1232"
+        }
+      ],
+      "source": "https://github.com/duoduo1232/lyric-ai-director",
+      "sourceCommit": "8f7d659a684ba20dedf774f2eb7d6238da79e066",
+      "kind": "standard",
+      "category": "ai",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-10-12",
+      "updatedAt": "2026-10-12",
+      "repository": "https://github.com/duoduo1232/lyric-ai-director",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lyric-ai-director-1.4.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.0 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lyric-ai-director-1.4.1.zip",
+        "fileName": "lyric-ai-director-1.4.1.zip",
+        "size": 181155,
+        "sha256": "8e9a06b6102aab46d6c4b9a96573dff17d2afe264a1ed8312ff3af12a7f20ce0"
+      },
+      "preview": {
+        "url": "/previews/lyric-ai-director-1.4.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lyric-ai-director-plus",
+      "name": "AI 歌词动画导演 Plus",
+      "version": "1.1.0",
+      "author": "wittyfunn（基于 duoduo1232/lyric-ai-director，MIT）",
+      "description": "让 AI 先读懂整首歌的情绪、意象和起伏，再在本地按模式画像打分选出候选，最后由 AI 定下最贴合的歌词动画模式和参数，只在歌词空隙里切换。支持任何兼容 OpenAI 接口的 AI（OpenAI、DeepSeek、通义千问、智谱、Kimi、豆包、硅基流动、OpenRouter、Gemini，或本机的 Ollama、LM Studio）。记住每首歌、提前准备队列里的下一首；打开 Folia 的智能动感后会一起安排鼓点效果；从你的手动修改和 👍 / 👎 里学习口味。只把歌名、歌手、专辑、歌词和播放器主题名发给你配置的接口，用量实时可见。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lyric-ai-director-plus",
+      "digest": "sha256:7e5d499d60bee798b9d712fd4e5b764ee5963458ceb135aa44945f3f496db890",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-08T01:08:19.234Z",
+      "owners": [
+        {
+          "login": "wittyfunn",
+          "url": "https://github.com/wittyfunn"
+        }
+      ],
+      "source": "https://github.com/wittyfunn/lyric-ai-director-plus",
+      "sourceCommit": "9d6f9d98c0546cce5dac9db55daca883f68d6ecc",
+      "kind": "standard",
+      "category": "ai",
+      "tags": [
+        "network",
+        "visualizer"
+      ],
+      "addedAt": "2026-10-31",
+      "updatedAt": "2026-11-08",
+      "repository": "https://github.com/wittyfunn/lyric-ai-director-plus",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data",
+        "net.fetch",
+        "visualizer.mode",
+        "visualizer.tuning",
+        "visualizer.beatEffects"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.26",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lyric-ai-director-plus-1.1.0.zip",
+        "fileName": "lyric-ai-director-plus-1.1.0.zip",
+        "size": 213897,
+        "sha256": "8146787d72586f82ceb7f6fb3259513bab727a29d08a9a5394bd48e3388ac95e"
+      },
+      "preview": {
+        "url": "/previews/lyric-ai-director-plus-1.1.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "auto-skip",
+      "name": "Auto skip",
+      "version": "1.4.0",
+      "author": "kifoii",
+      "description": "与原版「无法播放时自动跳过」配合：补上原版永不跳过的登录类与网络类失败，并在原版设置关闭时接住无法播放的歌曲。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/auto-skip",
+      "digest": "sha256:235550fcb38781b25e034701a635482b9731be983bb7d902a00db59392b1dcbd",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-10-17T05:45:18.519Z",
+      "owners": [
+        {
+          "login": "kifoii",
+          "url": "https://github.com/kifoii"
+        }
+      ],
+      "source": "https://github.com/kifoii/Auto-skip",
+      "sourceCommit": "8148e3dd28b0c43c390692af621f8b1b8e455b23",
+      "kind": "standard",
+      "category": "playback",
+      "tags": [],
+      "addedAt": "2026-10-17",
+      "updatedAt": "2026-10-17",
+      "repository": "https://github.com/kifoii/Auto-skip",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/auto-skip-1.4.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.control"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.20 <0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/auto-skip-1.4.0.zip",
+        "fileName": "auto-skip-1.4.0.zip",
+        "size": 62118,
+        "sha256": "cabe5407eb9f7a8d4af689096bd44a04d9c92a3c5b61b489ab540e393d7c6f1e"
+      },
+      "preview": {
+        "url": "/previews/auto-skip-1.4.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "bili-mv-window",
+      "name": "B站 MV 小窗",
+      "version": "2.1.8",
+      "author": "junxiang255",
+      "description": "换歌时自动在哔哩哔哩搜索这首歌的 MV，用可拖动的小窗播放，也可以铺成播放页背景；跟随歌曲的播放进度与暂停，可调高斯模糊与音画偏移。只取 B 站 DASH 的纯视频轨（音视频本来就分离），所以画面里物理上没有声音，是纯视频流。搜错了可以从按匹配度排序的 5 个候选里自己挑。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/bili-mv-window",
+      "digest": "sha256:35b8c4063994ae93b68009e902c88f71f1abdb378750a7ab19fa0cc51451ec73",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-02T01:12:06.051Z",
+      "owners": [
+        {
+          "login": "junxiang255",
+          "url": "https://github.com/junxiang255"
+        }
+      ],
+      "source": "https://github.com/junxiang255/bili-mv-window",
+      "sourceCommit": "6dcf01165142e38ac26820655f5728353d8af8e9",
+      "kind": "standard",
+      "category": "background",
+      "tags": [
+        "node",
+        "embed",
+        "visualizer",
+        "stage"
+      ],
+      "addedAt": "2026-11-16",
+      "updatedAt": "2026-12-02",
+      "repository": "https://github.com/junxiang255/bili-mv-window",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "stageLayers",
+        "net.embed",
+        "filesystem.data",
+        "visualizer.mode"
+      ],
+      "experimental": [],
+      "embedOrigins": [
+        "https://player.bilibili.com"
+      ],
+      "depends": [],
+      "folia": ">=0.7.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/bili-mv-window-2.1.8.zip",
+        "fileName": "bili-mv-window-2.1.8.zip",
+        "size": 179813,
+        "sha256": "536e507588b15db091d5472659528eef398f0c88a5858809be465ee5af7c6a57"
+      },
+      "preview": {
+        "url": "/previews/bili-mv-window-2.1.8.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "endfolia-global-right-back",
+      "name": "ENDFOLIA全局右键返回",
+      "version": "1.1.1",
+      "author": null,
+      "description": "灵感来自 ENDFIELD 的全局右键返回。在 Folia 主窗口右键退一层，先关闭弹窗和面板。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/endfolia-global-right-back",
+      "digest": "sha256:c7848e7bdfa83105608fef364a6871d3024596a06642efc8d3e4cb24de4fd31a",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-25T07:56:28.171Z",
+      "owners": [
+        {
+          "login": "L-OONES",
+          "url": "https://github.com/L-OONES"
+        }
+      ],
+      "source": "https://github.com/L-OONES/endfolia-global-right-back",
+      "sourceCommit": "58a96cbe6ae91a664fbf57574a8e31723471825b",
+      "kind": "standard",
+      "category": "interface",
+      "tags": [],
+      "addedAt": "2026-11-11",
+      "updatedAt": "2026-11-25",
+      "repository": "https://github.com/L-OONES/endfolia-global-right-back",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/endfolia-global-right-back-1.1.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.28",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/endfolia-global-right-back-1.1.1.zip",
+        "fileName": "endfolia-global-right-back-1.1.1.zip",
+        "size": 146047,
+        "sha256": "0c01142abd5d48e9bca3da98fe9d5b266756b0799549f9e8773a83310f65ad8d"
+      },
+      "preview": {
+        "url": "/previews/endfolia-global-right-back-1.1.1.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "halo-lyric",
+      "name": "Halo PixelBar 歌词",
+      "version": "1.0.1",
+      "author": "dsh",
+      "description": "把 Folia 当前歌词行推到花再 Halo PixelBar 点阵屏，支持进度跟随、五种换行动画与延迟补偿。需要配套 HaloBridge 桥接程序（Windows + Python 3.9+），并关闭 EDIFIER TempoHub。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/halo-lyric",
+      "digest": "sha256:039ab0c29c2ec768af722b11bd71a9df3f4d4055922de1741c2f72ca44fdb301",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-10-28T17:07:04.547Z",
+      "owners": [
+        {
+          "login": "lux987",
+          "url": "https://github.com/lux987"
+        }
+      ],
+      "source": "https://github.com/lux987/halo-lyric",
+      "sourceCommit": "4e8cb39a5f07b46c187e500b99a20e416a2750f2",
+      "kind": "standard",
+      "category": "system",
+      "tags": [
+        "network"
+      ],
+      "addedAt": "2026-10-28",
+      "updatedAt": "2026-10-28",
+      "repository": "https://github.com/lux987/halo-lyric",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/halo-lyric-1.0.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "net.fetch"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/halo-lyric-1.0.1.zip",
+        "fileName": "halo-lyric-1.0.1.zip",
+        "size": 953487,
+        "sha256": "b4c15ce674405aedcde107d336b9bac70ce423f51d0d715ee0df69415022dcda"
+      },
+      "preview": {
+        "url": "/previews/halo-lyric-1.0.1.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "iron-time",
+      "name": "IronTime",
+      "version": "1.0.0",
+      "author": "voidkio",
+      "description": "逐字歌词视觉：热控 / 火花 / 冲击 / 错落布局 / 三态弹簧 / 三级 clamp 字号。逐字时间取宿主 line.words；入场抛起恒定大小、到位锤击、逐字锈蚀碎裂掉落、双层冲击波与震屏；含 style 写入缓存、RGB LUT 预解析、拖尾去渐变等性能优化。原生 DOM + Canvas + 弹簧积分，无 React 依赖。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/iron-time",
+      "digest": "sha256:c5a10d2bc928a813aebec83e24f72690ec699f28870d21f0b01ae8da14fd3d25",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-05T01:36:00.843Z",
+      "owners": [
+        {
+          "login": "voidkio",
+          "url": "https://github.com/voidkio"
+        }
+      ],
+      "source": "https://github.com/voidkio/iron-time",
+      "sourceCommit": "9e9fa6c57e9ca1d9cbedf8ff7bb4b8b6d9272a27",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "repository": "https://github.com/voidkio/iron-time",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/iron-time-1.0.0.zip",
+        "fileName": "iron-time-1.0.0.zip",
+        "size": 311631,
+        "sha256": "edb8709e9db1e941e53482d93078cf3071d81af42d573638b40f08d537c848bb"
+      },
+      "preview": {
+        "url": "/previews/iron-time-1.0.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "jiafee-together-listen",
+      "name": "Jiafee 一起听",
+      "version": "1.5.1",
+      "author": "JiafeeJF",
+      "description": "由为 Mineradio 开发的「一起听」补丁移植而来。在 Folia 中创建或加入双人房间，和好友同步听歌。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/jiafee-together-listen",
+      "digest": "sha256:1d2e54c03e9193068250a2ba0f528abdd49ba69a2593153495cb4ef8644b2d39",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-30T01:08:07.379Z",
+      "owners": [
+        {
+          "login": "JiafeeJF",
+          "url": "https://github.com/JiafeeJF"
+        }
+      ],
+      "source": "https://github.com/JiafeeJF/folia-jiafee-together-listen",
+      "sourceCommit": "47909f99fe86970619f270e483321088650abec5",
+      "kind": "standard",
+      "category": "playback",
+      "tags": [
+        "node",
+        "stage",
+        "queue"
+      ],
+      "addedAt": "2026-11-18",
+      "updatedAt": "2026-11-30",
+      "repository": "https://github.com/JiafeeJF/folia-jiafee-together-listen",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/jiafee-together-listen-1.5.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data",
+        "playback.control",
+        "playback.queue",
+        "stageLayers"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/jiafee-together-listen-1.5.1.zip",
+        "fileName": "jiafee-together-listen-1.5.1.zip",
+        "size": 838015,
+        "sha256": "677fcd8be8a9904b4a95b900d2773356324f3f8b0eb0f28e6f578041eea937da"
+      },
+      "preview": {
+        "url": "/previews/jiafee-together-listen-1.5.1.jpg",
+        "width": 2557,
+        "height": 1376
+      }
+    },
+    {
+      "id": "lizi-001-particles",
+      "name": "LIZI 001 粒子歌词",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「粒子歌词」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-001-particles",
+      "digest": "sha256:b75b21f009d44c71375d3692b19a71c936dd7b2b908860e5047e6c898c82e637",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:18:59.532Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-001-particles-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-001-particles-1.0.0.zip",
+        "fileName": "lizi-001-particles-1.0.0.zip",
+        "size": 458496,
+        "sha256": "e31d293d7003ebc40f78ba801be669a823d296ed352a5603520c4204295e5d93"
+      },
+      "preview": {
+        "url": "/previews/lizi-001-particles-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-002-starfield",
+      "name": "LIZI 002 星际歌词",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「星际歌词」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-002-starfield",
+      "digest": "sha256:99328294c58b447c6c27cf6c0699e2ee30a67e4e7c489384717ffd0f468b3824",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:22:16.026Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-002-starfield-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-002-starfield-1.0.0.zip",
+        "fileName": "lizi-002-starfield-1.0.0.zip",
+        "size": 181829,
+        "sha256": "35a47d202f1032fc423d2f28b30a05cbb48b4c47f4686e6d3d311a52504489f3"
+      },
+      "preview": {
+        "url": "/previews/lizi-002-starfield-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-010-embers",
+      "name": "LIZI 010 余烬",
+      "version": "1.0.1",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「余烬」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-010-embers",
+      "digest": "sha256:6363db6a8a14f7ab265b14310f2d0e3be3119dad2fbb03667794953a8b5a5f75",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-05T01:14:19.905Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "3456761277370446c4bb24bd9eee40a6c78d48e8",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-010-embers-1.0.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-010-embers-1.0.1.zip",
+        "fileName": "lizi-010-embers-1.0.1.zip",
+        "size": 178084,
+        "sha256": "74471d7b2df767dd5b914dd3c51df9fccdd994ee1e8bb8dc0430d2964f1cda9b"
+      },
+      "preview": {
+        "url": "/previews/lizi-010-embers-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-031-cube",
+      "name": "LIZI 031 CSS 立方体",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「CSS 立方体」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-031-cube",
+      "digest": "sha256:c0c84fa502a9fdd3054697b52b23a9bb1e41a22520fff746f8e7c678762be960",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:22:08.163Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-031-cube-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-031-cube-1.0.0.zip",
+        "fileName": "lizi-031-cube-1.0.0.zip",
+        "size": 95300,
+        "sha256": "17c664c82b968fb954722eb3c24295b4a6395d217e5c71960ab3c91cca42d92b"
+      },
+      "preview": {
+        "url": "/previews/lizi-031-cube-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-067-etch",
+      "name": "LIZI 067 电蚀刻痕",
+      "version": "1.0.1",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「电蚀刻痕」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-067-etch",
+      "digest": "sha256:c9e0dc607412149c747f7b7102d78a3c6b4b4fd0c807c30a48bf7cfa1e647f8d",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-05T01:33:54.859Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "3456761277370446c4bb24bd9eee40a6c78d48e8",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-067-etch-1.0.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-067-etch-1.0.1.zip",
+        "fileName": "lizi-067-etch-1.0.1.zip",
+        "size": 125422,
+        "sha256": "ab2466496b30c936fa2c504f55ca61e037cdb51d6b0872a3540882d9230ed91a"
+      },
+      "preview": {
+        "url": "/previews/lizi-067-etch-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-083-frost",
+      "name": "LIZI 083 霜花结晶",
+      "version": "1.0.1",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「霜花结晶」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-083-frost",
+      "digest": "sha256:458bf61a39dec3d58c6541996f7bd0e494b2f3b71915b69b2e99ccd5ca28a760",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-05T01:34:28.713Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "3456761277370446c4bb24bd9eee40a6c78d48e8",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-083-frost-1.0.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-083-frost-1.0.1.zip",
+        "fileName": "lizi-083-frost-1.0.1.zip",
+        "size": 128616,
+        "sha256": "9655306151364e3f942b7b806b7f34eb490289286e9a20d3ad71a05b79ec6aec"
+      },
+      "preview": {
+        "url": "/previews/lizi-083-frost-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-099-bioluma",
+      "name": "LIZI 099 生物荧光",
+      "version": "1.0.1",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「生物荧光」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-099-bioluma",
+      "digest": "sha256:410a95aaba23ec73f25d3f845d8802f5176b04a031229aff31ebe6d06a433051",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-05T01:34:55.816Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "3456761277370446c4bb24bd9eee40a6c78d48e8",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-099-bioluma-1.0.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-099-bioluma-1.0.1.zip",
+        "fileName": "lizi-099-bioluma-1.0.1.zip",
+        "size": 90377,
+        "sha256": "615bc42ae02f063809613a64d3ee44cf61711b5a1a01eb82b9c4bcfbc3bd54fc"
+      },
+      "preview": {
+        "url": "/previews/lizi-099-bioluma-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-510-blockwall",
+      "name": "LIZI 510 积木字墙",
+      "version": "1.0.1",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「积木字墙」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-510-blockwall",
+      "digest": "sha256:5e185eefd191adf33f1c9b1f7df011722422c2123882b39ceb6c45cd1a5dab45",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:18:34.710Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-510-blockwall-1.0.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-510-blockwall-1.0.1.zip",
+        "fileName": "lizi-510-blockwall-1.0.1.zip",
+        "size": 162758,
+        "sha256": "ff11d39b95e4c47ed2c5ce357d56a8d0a618260e3714dbf7ecdd3b6cf200a5da"
+      },
+      "preview": {
+        "url": "/previews/lizi-510-blockwall-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-542-thunderhead",
+      "name": "LIZI 542 雷暴云砧",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「雷暴云砧」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-542-thunderhead",
+      "digest": "sha256:cf4c1097d9f17ccfb7b93d78d2ed1d64d311594f456c5d7bb72853f13bf374b1",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:23:24.306Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-542-thunderhead-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-542-thunderhead-1.0.0.zip",
+        "fileName": "lizi-542-thunderhead-1.0.0.zip",
+        "size": 362085,
+        "sha256": "f0d670c232fb2566ac21a667fbd5aafa7a21f44039cd7c06742697aa4d2c19c6"
+      },
+      "preview": {
+        "url": "/previews/lizi-542-thunderhead-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-552-rainpavilion",
+      "name": "LIZI 552 烟雨江南",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「烟雨江南」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-552-rainpavilion",
+      "digest": "sha256:c31f21c6b22b316835703137fb6d4e8ca096c5af2012dc83f4028d0c3e25486b",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:21:43.167Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-552-rainpavilion-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-552-rainpavilion-1.0.0.zip",
+        "fileName": "lizi-552-rainpavilion-1.0.0.zip",
+        "size": 317866,
+        "sha256": "1b5b8ef8e25a93396eab66c13d5b85d7c01efdbe49258934c9305ce8fab439b8"
+      },
+      "preview": {
+        "url": "/previews/lizi-552-rainpavilion-1.0.0.jpg",
+        "width": 960,
+        "height": 540
+      }
+    },
+    {
+      "id": "lizi-559-highway",
+      "name": "LIZI 559 落日公路",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「落日公路」的 Folium 搬运版，保留形态自己的场景背景。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-559-highway",
+      "digest": "sha256:b67319534d465dcfc11db5c3762462ee7de45a5e7c0c6332472b24e5f22bea49",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:21:15.853Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-559-highway-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-559-highway-1.0.0.zip",
+        "fileName": "lizi-559-highway-1.0.0.zip",
+        "size": 362307,
+        "sha256": "0ae03758ba8bd70dc39435f00547b3e65afd97ea7bca593b79f0f9817e4f2c41"
+      },
+      "preview": {
+        "url": "/previews/lizi-559-highway-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-561-popart",
+      "name": "LIZI 561 波普网点",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「波普网点」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-561-popart",
+      "digest": "sha256:15dcf77009e5e175ce32a1aadfc7bd0683debf7f234bfa8a9f300cbc1dcbde7c",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:24:04.500Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-561-popart-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-561-popart-1.0.0.zip",
+        "fileName": "lizi-561-popart-1.0.0.zip",
+        "size": 568311,
+        "sha256": "9534e9cc2d682b37f37e98ea742b0adc9e353472cf89506d8b66797b381a736b"
+      },
+      "preview": {
+        "url": "/previews/lizi-561-popart-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-563-arcade",
+      "name": "LIZI 563 体素街机",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「体素街机」的 Folium 搬运版，保留形态自己的场景背景。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-563-arcade",
+      "digest": "sha256:d564d3e9b86e8e5ba03a9b9a53b84e81a3d60698420e9ed0b6e6be428bfbb58f",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:18:43.822Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-563-arcade-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-563-arcade-1.0.0.zip",
+        "fileName": "lizi-563-arcade-1.0.0.zip",
+        "size": 410530,
+        "sha256": "88df351e7ad0c90b18b01c8468f716c33365965dd09c4bafb8d38c1960e19834"
+      },
+      "preview": {
+        "url": "/previews/lizi-563-arcade-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-582-tunnel",
+      "name": "LIZI 582 隧道远光",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「隧道远光」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-582-tunnel",
+      "digest": "sha256:59df37e49848d02b520ea706c1717f56db62438923c3524cd8e71fe4bfaef2ca",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:18:51.339Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-582-tunnel-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-582-tunnel-1.0.0.zip",
+        "fileName": "lizi-582-tunnel-1.0.0.zip",
+        "size": 305219,
+        "sha256": "23d1be5490d7a238150b346c72b92c81c9fed8b231dc6e4a6b4f2090ba2be27e"
+      },
+      "preview": {
+        "url": "/previews/lizi-582-tunnel-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-604-noir",
+      "name": "LIZI 604 黑色电影",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「黑色电影」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-604-noir",
+      "digest": "sha256:a41d8dcc83c3af562cf071c31bc092258c9778b6b00040609fc5f7e45c23e2f5",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:24:29.833Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-604-noir-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-604-noir-1.0.0.zip",
+        "fileName": "lizi-604-noir-1.0.0.zip",
+        "size": 364739,
+        "sha256": "bd1676f21732af70bdeacaf9a2d669c2980935f4d51e93aa727f083427c31eef"
+      },
+      "preview": {
+        "url": "/previews/lizi-604-noir-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-614-portal",
+      "name": "LIZI 614 非欧传送门",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「非欧传送门」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-614-portal",
+      "digest": "sha256:65462a4235043a59cf5f52a77585669dbd91457a2c9fb103dc96467bd00e3c4e",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:18:06.486Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-614-portal-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-614-portal-1.0.0.zip",
+        "fileName": "lizi-614-portal-1.0.0.zip",
+        "size": 398695,
+        "sha256": "9cd1f8f2e28823c7a476c866eee5a3e4d590e63f4b37cd4b06ef38dbac19eba9"
+      },
+      "preview": {
+        "url": "/previews/lizi-614-portal-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-617-underwater",
+      "name": "LIZI 617 水底教室",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「水底教室」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-617-underwater",
+      "digest": "sha256:87f40a1015ff7e038ec918c06e9c8ada0c03cd6a022150e709474ebae8818fda",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:17:50.348Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-617-underwater-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-617-underwater-1.0.0.zip",
+        "fileName": "lizi-617-underwater-1.0.0.zip",
+        "size": 328868,
+        "sha256": "7d22d729cc688d3db1d87c79f00df812849f3a085bf6532dabd26b37337e02fb"
+      },
+      "preview": {
+        "url": "/previews/lizi-617-underwater-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-621-overpass",
+      "name": "LIZI 621 末日高架",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「末日高架」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-621-overpass",
+      "digest": "sha256:083b333e105d3154c6bfac97d52e8bf2317bc35817259b76b256ca89ddf85be6",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:17:56.865Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-621-overpass-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-621-overpass-1.0.0.zip",
+        "fileName": "lizi-621-overpass-1.0.0.zip",
+        "size": 364284,
+        "sha256": "7dfd6b9070c797105ab4879d4390154c05ffa24396ba1b037623c34664aaf136"
+      },
+      "preview": {
+        "url": "/previews/lizi-621-overpass-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-628-paperflash",
+      "name": "LIZI 628 纸页快闪",
+      "version": "1.2.1",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 628「纸页快闪」的 Folium 搬运版（优化版）：保留正文报纸排版，中心词只比正文大一点；背景正文每 0.2 秒换一部分，帧率从约 1fps 提升到约 38fps。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-628-paperflash",
+      "digest": "sha256:56ee4860b18d1f8c67bae68cc38ab1797b5ca0f87b2f33fc8c831cb7ede0ec32",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:22:01.892Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "f86f53e0b99348167b9259ae6f65a26511b6ae6e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-628-paperflash-1.2.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-628-paperflash-1.2.1.zip",
+        "fileName": "lizi-628-paperflash-1.2.1.zip",
+        "size": 199946,
+        "sha256": "6cb2c5e9ffab810782d760490262dda90a143f043619a68377488e622403dbfe"
+      },
+      "preview": {
+        "url": "/previews/lizi-628-paperflash-1.2.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-629-motionpath",
+      "name": "LIZI 629 运动路径",
+      "version": "1.0.1",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「运动路径」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-629-motionpath",
+      "digest": "sha256:38759bfad39a9ec5d5aacd72f38a52e75803f1acd81265e46fb46f7644982567",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-05T01:35:29.908Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "3456761277370446c4bb24bd9eee40a6c78d48e8",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-629-motionpath-1.0.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-629-motionpath-1.0.1.zip",
+        "fileName": "lizi-629-motionpath-1.0.1.zip",
+        "size": 282804,
+        "sha256": "90704b1d75ac8e524499d4d68e933e580e96685a001088fbb1b90d37783eeb35"
+      },
+      "preview": {
+        "url": "/previews/lizi-629-motionpath-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lizi-631-startrack",
+      "name": "LIZI 631 星轨跟拍",
+      "version": "1.0.1",
+      "author": "furry-maimai-fork",
+      "description": "LIZI 形态「星轨跟拍」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-631-startrack",
+      "digest": "sha256:600ebd776ff3f8d81ae6edd7a8a11614c7acad4aa47fd8fd8cb76610bbcc3520",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-05T01:15:13.407Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/lizi-mods",
+      "sourceCommit": "3456761277370446c4bb24bd9eee40a6c78d48e8",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "repository": "https://github.com/furry-maimai-fork/lizi-mods",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lizi-631-startrack-1.0.1.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-631-startrack-1.0.1.zip",
+        "fileName": "lizi-631-startrack-1.0.1.zip",
+        "size": 368942,
+        "sha256": "b96ae51b276b1586cf426c947ac02de58382962d2be71a7971889abee275b6e5"
+      },
+      "preview": {
+        "url": "/previews/lizi-631-startrack-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lx-favorites-sync",
+      "name": "LX Music 收藏同步",
+      "version": "1.7.3",
+      "author": "xiaomo521314 × 吃白饭的蓝色大肥鱼",
+      "description": "把 LX Music「我喜欢」中的本地歌曲同步到 Folia 本地“Liked Songs”歌单；只匹配已有本地文件，不下载音乐。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lx-favorites-sync",
+      "digest": "sha256:c1e1746bab176094eac08cb65e568df36097972df26d19c61ae14153c416612b",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-01T11:23:52.095Z",
+      "owners": [
+        {
+          "login": "xiaomo521314",
+          "url": "https://github.com/xiaomo521314"
+        }
+      ],
+      "source": "https://github.com/xiaomo521314/lx-favorites-sync",
+      "sourceCommit": "c84c1c6e7a2a81a22adf7693c533cb81c4fc104e",
+      "kind": "standard",
+      "category": "data",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-10-12",
+      "updatedAt": "2026-11-01",
+      "repository": "https://github.com/xiaomo521314/lx-favorites-sync",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lx-favorites-sync-1.7.3.zip",
+        "fileName": "lx-favorites-sync-1.7.3.zip",
+        "size": 147949,
+        "sha256": "5b6cc8bb14afea9561983b5dbcd31f3bcc19360777b8bee928f9a68d4b536ffc"
+      },
+      "preview": {
+        "url": "/previews/lx-favorites-sync-1.7.3.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "miside-drop",
+      "name": "MiSide 立体掉落歌词",
+      "version": "2.5.3",
+      "author": "baiyangmuzz",
+      "description": "MiSide 风格歌词动画：打字机逐字浮现，整句说完后整行坠落到地面，停留后淡出。带灰阶立体挤出、重力与触地反弹。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/miside-drop",
+      "digest": "sha256:2312a6d371b40499190da863a5af4045fb643b12b55d56cd8a35c3dda860f758",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-10-18T10:11:53.322Z",
+      "owners": [
+        {
+          "login": "baiyangmuzz",
+          "url": "https://github.com/baiyangmuzz"
+        }
+      ],
+      "source": "https://github.com/baiyangmuzz/miside-drop",
+      "sourceCommit": "a9d5b1b5b52527e26fa1a8ef1be2e7b08fd3bda8",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-10-17",
+      "updatedAt": "2026-10-18",
+      "repository": "https://github.com/baiyangmuzz/miside-drop",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/miside-drop-2.5.3.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/miside-drop-2.5.3.zip",
+        "fileName": "miside-drop-2.5.3.zip",
+        "size": 88342,
+        "sha256": "914926064ca0dbf7b0018b46a66374f946423b3d97ddc5eb597431c6e010e514"
+      },
+      "preview": {
+        "url": "/previews/miside-drop-2.5.3.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "id": "bili-mv-cinema",
+      "name": "MV 影院",
+      "version": "1.9.0",
+      "author": "pomepii",
+      "description": "播放栏进度条右侧多一个 MV 按钮：点一下就地全屏看这首歌的 MV，像 QQ 音乐那样。和已收录的 bili-mv-window（常驻小窗、静音画面）不同，这里是不常驻的「全屏影院」：点开才出现、带 B 站原声、退出即卸流。\n【入口】进度条右侧的「MV」按钮，或命令面板「看这首歌的 MV」。\n【全屏播放】视频铺满整个窗口，顶部是歌名/歌手与画质，底部是进度条、播放暂停、音量、播放列表、换源、画质；鼠标不动 3 秒自动隐藏控件（暂停时也收），只剩画面。点画面任意处即播放/暂停，动作跟左下角按钮、空格一样。整窗全屏请用 Folia 右上角自带的全屏按钮；模组不调用宿主 preload 的私有通道，也不扫描宿主 DOM。←/→ 快退快进 5 秒、L 开合播放列表、S 开合换源、Esc 退出。\n【有声音】打开时自动暂停 Folia 里的音乐，MV 播自己的原声（B 站 DASH 音视频双轨同步，或退回 720P 的单文件 mp4），退出时把音乐接着放下去。音量用 folium.storage 记住，与 Folia 的音乐音量分开。\n【播放列表】右侧抽屉列出 Folia 播放队列里接下来要看的歌，每行一张 MV 封面（滚到可视区附近才按需加载，一次 3 首、回来一批贴一批；没轮到的行先显示胶片格占位图标，图到了再淡入，搜到的会落盘缓存）；标题栏的内容（播放列表 / 准星 / 叉号）整体下移一个固定高度，避开宿主浮在右上角的窗口按钮，抽屉的黑色底色仍然通顶；列表标题只报这张列表里实际有多少首（从搜索列表点进来的那首不在宿主队列里时，会单独置顶成当前项，不拿宿主队列的下标去高亮另一首歌）；标题栏的准星按钮一键定位到正在看的那首（滚过去再闪一下）；点哪一行就地放那一行的 MV —— 不会切到宿主那边再搜一遍，所以既不会「点了 A 放了 B」，也不会把你从 MV 页顶到歌曲播放页；退出影院时才把宿主队列挪过去，音乐从那首接着放；一支 MV 放完自动播下一首（可关）。\n【歌词】如果这一支 MV 跟这首歌时长相差 20 秒以内（B 站投稿常带几秒片头 / 片尾），就认为它们是同一段录音，控制条右侧会多一个「歌词」开关 —— 默认关闭，点开把宿主这份歌词按 MV 自己的进度铺在画面下方（当前句 + 翻译 + 下一句），再点关掉；换到下一支 MV 时开关默认自动关掉（设置里可以改成一直保持）。差得更多、宿主没有歌词、或者宿主的歌已经换成另一首时不出现这个开关，免得整篇词跑偏。\n【画质】登录 B 站后最高 1080P / 1080P60 / 4K（大会员）；不登录也能看 720P 有声。设置里可以扫码登录，Cookie 由系统凭证库加密保存，不进设置值、不进日志、不进导出。\n【挑片】按歌名/UP 主/时长/分区打分，官方信号三层加码：分区是「MV」、UP 主名字带官方/厂牌、以及 UP 主认证；头部不够像 MV 时会再补搜一次「歌名 歌手 MV」。分P投稿自动取正片那一 P（不是接口默认指向的 P1），十几秒的预告 / 切片 / 试听不参与挑选；第一名取不到流时顺着候选往下试。搜错了点控制条上的「换源」：抽屉里列出同一首歌的其他 MV 投稿（封面 / UP 主 / 时长 / 匹配分，正在看的那支标出来），点一支就地换过去，也能自己改关键词重搜；挑中的按这首歌记住，下次直接用。\n【版本】按 Folia 0.8.0 / 模组 API 1.10 适配：0.8.0 的歌曲信息只剩歌名与歌手，时长与封面从宿主队列补回来，挑片时的时长比对照旧有效。本版去掉了往宿主歌曲列表插按钮的做法（那要认宿主 DOM，宿主一改版就会失效），入口只留进度条按钮与命令面板。\n【隐私与风险】搜索时会把当前曲目的歌名与歌手名发送给哔哩哔哩。本模组全程只读：不登录不发弹幕，不投币、不点赞、不关注、不下载；视频版权归原 UP 主。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/bili-mv-cinema",
+      "digest": "sha256:9e55e49afc61924e8f2ba518e032c920871e15fc1f3240e456d616498ec308ee",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-29T01:12:02.408Z",
+      "owners": [
+        {
+          "login": "Zhangyx0824",
+          "url": "https://github.com/Zhangyx0824"
+        }
+      ],
+      "source": "https://github.com/Zhangyx0824/folia-mod-bili-mv-cinema",
+      "sourceCommit": "c088a6bdd87eb43d8e3f6721775853b921c50aba",
+      "kind": "standard",
+      "category": "playback",
+      "tags": [
+        "node",
+        "stage"
+      ],
+      "addedAt": "2026-11-26",
+      "updatedAt": "2026-11-29",
+      "repository": "https://github.com/Zhangyx0824/folia-mod-bili-mv-cinema",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "stageLayers",
+        "playback.control",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/bili-mv-cinema-1.9.0.zip",
+        "fileName": "bili-mv-cinema-1.9.0.zip",
+        "size": 191323,
+        "sha256": "6419273012674c1bb6d70241e721e676c804e4e197ff30a7ccf16343162f15de"
+      },
+      "preview": {
+        "url": "/previews/bili-mv-cinema-1.9.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "opencc-traditional-lyrics",
+      "name": "OpenCC 繁體字幕",
+      "version": "1.1.6",
+      "author": null,
+      "description": "離線簡轉繁、自動尋找並補齊中文字幕，字幕載入失敗時嘗試其他來源。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/opencc-traditional-lyrics",
+      "digest": "sha256:8df0d4ae07de701d547e374faf79e797397eaca2ba16e25d6c503431aa9ff90a",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-04T17:00:24.794Z",
+      "owners": [
+        {
+          "login": "Fringetw",
+          "url": "https://github.com/Fringetw"
+        }
+      ],
+      "source": "https://github.com/Fringetw/folia-traditional-chinese",
+      "sourceCommit": "87980c8e6c1ac66bb46acfab51b44f1367baff23",
       "kind": "standard",
       "category": "lyrics",
-      "digest": "sha256:aaa4397441019c6ac6bc72145550001841a5862b3f2747c20e9dc853e8ec738f",
-      "keyId": "folium-ci-2026-1",
+      "tags": [],
+      "addedAt": "2026-10-28",
+      "updatedAt": "2026-11-04",
+      "repository": "https://github.com/Fringetw/folia-traditional-chinese",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/opencc-traditional-lyrics-1.1.6.md",
       "keyLabel": "Folium CI",
-      "signedAt": "2026-11-29T01:10:49.660Z",
-      "updatedAt": "2026-11-29",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22 <0.8.0",
+      "hasMain": false,
+      "hasClient": true,
       "download": {
-        "url": "https://folium-compound.cielaniska.top/downloads/lyric-float-2.1.0.zip",
-        "fileName": "lyric-float-2.1.0.zip",
-        "size": 231936,
-        "sha256": "4e94568a8d737850c63ef6d0546bef9ba0a1adecae1565f6fde2f2dab001d91c"
+        "url": "/downloads/opencc-traditional-lyrics-1.1.6.zip",
+        "fileName": "opencc-traditional-lyrics-1.1.6.zip",
+        "size": 1200824,
+        "sha256": "b5b2adef08d485ec6ebfe6face300f6c1d3092a9bbb5cc2644e9a8adc3d6f591"
       },
-      "preview": { "url": "https://folium-compound.cielaniska.top/previews/lyric-float-2.1.0.png", "width": 1280, "height": 720 }
+      "preview": {
+        "url": "/previews/opencc-traditional-lyrics-1.1.6.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "album-play",
+      "name": "专辑随机与专辑循环",
+      "version": "0.3.2",
+      "author": "45steel",
+      "description": "给播放队列加上专辑级随机（整张专辑作为一个单位洗牌）、「循环这张专辑」和上一张/下一张专辑跳转；提供命令、播放器面板标签页与设置项。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/album-play",
+      "digest": "sha256:974fc053e0cd6d46755c170d7bba2d1434a237286f2f6d0e3963aa4f4761d586",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-19T01:08:29.646Z",
+      "owners": [
+        {
+          "login": "45steel",
+          "url": "https://github.com/45steel"
+        }
+      ],
+      "source": "https://github.com/45steel/folia-album-play",
+      "sourceCommit": "cdb6b527b31c76d7b867a07e97dbd82080245ed3",
+      "kind": "standard",
+      "category": "playback",
+      "tags": [
+        "queue"
+      ],
+      "addedAt": "2026-11-19",
+      "updatedAt": "2026-11-19",
+      "repository": "https://github.com/45steel/folia-album-play",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/album-play-0.3.2.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.control",
+        "playback.queue"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/album-play-0.3.2.zip",
+        "fileName": "album-play-0.3.2.zip",
+        "size": 68732,
+        "sha256": "662a8bcef2453754ffc9a86f9c0fc39a1fb6dfc5802ce3898166acb6a696f423"
+      },
+      "preview": {
+        "url": "/previews/album-play-0.3.2.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "cloud-lyric-float",
+      "name": "云风桌面歌词",
+      "version": "1.8.3",
+      "author": "siyii11 & 大肥鱼",
+      "description": "云风桌面歌词：动态自适应透明窗口、逐字染色、双语歌词、滚动歌词板、可配置拖动、鼠标穿透与播放控制。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/cloud-lyric-float",
+      "digest": "sha256:880ef5933e0cc7994c2737b6120ddeb88be75c08a6cf5ca31e5f0ffd6d9d2004",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-24T01:08:03.902Z",
+      "owners": [
+        {
+          "login": "siyiill",
+          "url": "https://github.com/siyiill"
+        }
+      ],
+      "source": "https://github.com/siyiill/cloud-lyric-float",
+      "sourceCommit": "706fe838e9430c83b481a1b1600a59d523aaeb14",
+      "kind": "standard",
+      "category": "lyrics",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-11-23",
+      "updatedAt": "2026-11-24",
+      "repository": "https://github.com/siyiill/cloud-lyric-float",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/cloud-lyric-float-1.8.3.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.read",
+        "playback.control",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.20 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/cloud-lyric-float-1.8.3.zip",
+        "fileName": "cloud-lyric-float-1.8.3.zip",
+        "size": 220981,
+        "sha256": "3eb1116019a7d70e4c869ac439c247abdbefc9b399f60b9e5b1ce1699f3fa41e"
+      },
+      "preview": {
+        "url": "/previews/cloud-lyric-float-1.8.3.png",
+        "width": 1280,
+        "height": 720
+      }
     },
     {
       "id": "taskbar-lyrics",
       "name": "任务栏抽屉歌词",
       "version": "1.0.9",
       "author": "moneker",
-      "description": "以抽屉式替换模式完全覆盖 Windows 任务栏的沉浸式动态歌词模组（仅限 Windows）。",
+      "description": "以抽屉式替换模式完全覆盖 Windows 任务栏的沉浸式动态歌词模组（仅限 Windows）。最左侧常驻透明微光开关，点击后歌词抽屉从右侧丝滑滑入，支持悬停避让、多显示器切换、实时逐字歌词、流体封面背景、任务栏红心点赞、分页播放队列、最近播放/快捷收藏，以及通过 folium.omni 以当前登录音源账号进行在线搜歌与当前曲目专辑/歌手浏览。",
       "origin": "community",
       "channel": "release",
-      "kind": "standard",
-      "category": "lyrics",
+      "path": "mods/community/taskbar-lyrics",
       "digest": "sha256:308fcd09cb69cc0813518f95feea509bbe92e123d29767828dab85837d76b9cc",
       "keyId": "folium-ci-2026-1",
-      "keyLabel": "Folium CI",
       "signedAt": "2026-11-27T07:22:21.470Z",
+      "owners": [
+        {
+          "login": "moneker",
+          "url": "https://github.com/moneker"
+        }
+      ],
+      "source": "https://github.com/moneker/folium-taskbar-lyrics",
+      "sourceCommit": "dc4b2ad3ae0502820326b3b906c423a883471542",
+      "kind": "standard",
+      "category": "lyrics",
+      "tags": [
+        "node",
+        "queue"
+      ],
+      "addedAt": "2026-10-17",
       "updatedAt": "2026-11-27",
+      "repository": "https://github.com/moneker/folium-taskbar-lyrics",
+      "bugs": "https://github.com/moneker/folium-taskbar-lyrics/issues",
+      "license": null,
+      "readme": "/readmes/taskbar-lyrics-1.0.9.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.read",
+        "playback.control",
+        "playback.queue",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": true,
+      "hasClient": true,
       "download": {
-        "url": "https://folium-compound.cielaniska.top/downloads/taskbar-lyrics-1.0.9.zip",
+        "url": "/downloads/taskbar-lyrics-1.0.9.zip",
         "fileName": "taskbar-lyrics-1.0.9.zip",
         "size": 1058422,
         "sha256": "969d1b7f4cbaff49213f21347c83c57698bea74e8458ca637c0d15e289307b42"
       },
-      "preview": { "url": "https://folium-compound.cielaniska.top/previews/taskbar-lyrics-1.0.9.png", "width": 1024, "height": 577 }
+      "preview": {
+        "url": "/previews/taskbar-lyrics-1.0.9.png",
+        "width": 1024,
+        "height": 577
+      }
+    },
+    {
+      "id": "taskbar-controls",
+      "name": "任务栏控制条",
+      "version": "1.5.0",
+      "author": "sunweijian",
+      "description": "在屏幕底部任务栏左下角浮出一条透明控制条：上一首 / 播放暂停 / 下一首 / 循环 / 喜欢 / 音量 / 打开播放器侧边面板。可点击箭头展开第二排控件；背景全透明，只保留图标与文字。Folia 窗口进入全屏时自动隐藏，退出后恢复；另提供「隐藏 / 显示」和「贴回左下角」两个命令。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/taskbar-controls",
+      "digest": "sha256:cf36f9b6d7ad8e7cf0e10420f6330cc59794ad7d6528b95f4c9ca62ffbb90e18",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-20T01:07:27.993Z",
+      "owners": [
+        {
+          "login": "q13244583628",
+          "url": "https://github.com/q13244583628"
+        }
+      ],
+      "source": "https://github.com/q13244583628/folia-",
+      "sourceCommit": "f4ed885c7e3d39d87804f61f60078f44eb8ba0c9",
+      "kind": "standard",
+      "category": "system",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-11-20",
+      "updatedAt": "2026-11-20",
+      "repository": "https://github.com/q13244583628/folia-",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/taskbar-controls-1.5.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.read",
+        "playback.control"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/taskbar-controls-1.5.0.zip",
+        "fileName": "taskbar-controls-1.5.0.zip",
+        "size": 856772,
+        "sha256": "8b14cd00ff4933ce1ab071d74f46ada1f13616810a53f97f9a711f4d85387579"
+      },
+      "preview": {
+        "url": "/previews/taskbar-controls-1.5.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "wave-light",
+      "name": "动感波光",
+      "version": "1.6.0",
+      "author": "pomepii",
+      "description": "一个歌词动画模式：选中后播放页面变成一片随封面主色呼吸的「波光」——左右两侧各有一组像喇叭声波一样放大缩小、缓缓转动的同心圆波纹，颜色取自当前歌曲封面的主色；歌词与背后的超大水印共同居中，水印取当前句里最有分量的那个词（词越长、唱得越久权重越高，与内置 sonnet 排版同一套打分），外语歌的翻译显示在歌词正下方。参考 QQ 音乐的动感波光播放页；不选中则完全不出现，不影响其他模式。已适配 Folia 0.8.0（Folium 1.10），最低宿主版本 0.8.0。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/wave-light",
+      "digest": "sha256:275479e93f7f17089b9f8261e04eba1120879f60ded5236283ef7886308c4d90",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-27T01:08:25.949Z",
+      "owners": [
+        {
+          "login": "Zhangyx0824",
+          "url": "https://github.com/Zhangyx0824"
+        }
+      ],
+      "source": "https://github.com/Zhangyx0824/folia-mod-wave-light",
+      "sourceCommit": "eb950c3530694533ff63acfc9d17565d2a11a858",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-10-27",
+      "updatedAt": "2026-11-27",
+      "repository": "https://github.com/Zhangyx0824/folia-mod-wave-light",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/wave-light-1.6.0.zip",
+        "fileName": "wave-light-1.6.0.zip",
+        "size": 70737,
+        "sha256": "66e59bb11ee36c7385d519774ab2850d8b1b5ad217827c1f3419d78d79eda6fe"
+      },
+      "preview": {
+        "url": "/previews/wave-light-1.6.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "bilingual-ruby-lyrics",
+      "name": "双语 · 注音歌词",
+      "version": "1.6.2",
+      "author": "Rizum",
+      "description": "把同一时间点的原文和译文配成一对显示，并读取音乐文件（MP3、FLAC、M4A、OGG、WAV 等）内嵌的 TimeTag/NicoKara Ruby 歌词（[MM:SS:CC] + @RubyN），在歌词上方显示逐字注音，例如日语汉字的振假名、韩语的罗马音；还会按注音拼出整句罗马音（俄语等西里尔字母歌词按字母转写），交给 Folia 的罗马音字幕。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/bilingual-ruby-lyrics",
+      "digest": "sha256:6f401405e2ad935f2f893a3b4858787709d8bea5d117b6fe5cecaddb1eb8bd3b",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-15T01:08:15.123Z",
+      "owners": [
+        {
+          "login": "Rizumu85",
+          "url": "https://github.com/Rizumu85"
+        }
+      ],
+      "source": "https://github.com/Rizumu85/folia-bilingual-ruby-lyrics",
+      "sourceCommit": "e4602a686c1088c90b44aeccfeeba544901708e1",
+      "kind": "standard",
+      "category": "lyrics",
+      "tags": [
+        "node",
+        "stage"
+      ],
+      "addedAt": "2026-10-05",
+      "updatedAt": "2026-11-15",
+      "repository": "https://github.com/Rizumu85/folia-bilingual-ruby-lyrics",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.control",
+        "stageLayers"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/bilingual-ruby-lyrics-1.6.2.zip",
+        "fileName": "bilingual-ruby-lyrics-1.6.2.zip",
+        "size": 96967,
+        "sha256": "fd5d3627f10adbb3deaf8de7bed66eac6343261efdb3d1d813976d53d658f692"
+      },
+      "preview": {
+        "url": "/previews/bilingual-ruby-lyrics-1.6.2.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "listening-archive",
+      "name": "听歌档案",
+      "version": "1.3.3",
+      "author": "imicola",
+      "description": "Folia 本机听歌统计与网易云榜单、时长报告；云端功能使用官方受控接口，需要 Folium 1.7。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/listening-archive",
+      "digest": "sha256:a9db09d14eb79e20851cd126f2baccac2c142d3bbe665d7f81831282d920e4f9",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-10-28T17:16:51.572Z",
+      "owners": [
+        {
+          "login": "imicola",
+          "url": "https://github.com/imicola"
+        }
+      ],
+      "source": "https://github.com/imicola/folia-listening-archive",
+      "sourceCommit": "fff207bd06cf9dce6bdddf4adab2a7cbfb16a8de",
+      "kind": "standard",
+      "category": "data",
+      "tags": [
+        "node",
+        "stage",
+        "platform",
+        "experimental"
+      ],
+      "addedAt": "2026-10-21",
+      "updatedAt": "2026-10-28",
+      "repository": "https://github.com/imicola/folia-listening-archive",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/listening-archive-1.3.3.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data",
+        "stageLayers",
+        "playback.control",
+        "platform.netease.read"
+      ],
+      "experimental": [
+        "platform.raw"
+      ],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/listening-archive-1.3.3.zip",
+        "fileName": "listening-archive-1.3.3.zip",
+        "size": 311304,
+        "sha256": "e72df0a381314e8a259eb04bec7060e694820e4426986060258b96acce0b0a01"
+      },
+      "preview": {
+        "url": "/previews/listening-archive-1.3.3.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "enhanced-remote-widget",
+      "name": "增强版悬浮小组件",
+      "version": "1.15.5",
+      "author": "Antigravity",
+      "description": "桌面悬浮音乐小组件，提供五种自适应布局、Circuit 无边框封面海报、自由排版与信息自选、灰度抗锯齿逐词歌词与可切换翻译、可隐藏歌词控制栏、歌词颜色与描边自定义、可配置滚轮操作、沉浸与贴边模式、独立偏好设置窗口。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/enhanced-remote-widget",
+      "digest": "sha256:72db62a83f906460b91e2b879e74cd92574a988010123dbc9f7e8a2c45381a1e",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-10-27T02:00:50.303Z",
+      "owners": [
+        {
+          "login": "hoangmaituan882-hue",
+          "url": "https://github.com/hoangmaituan882-hue"
+        }
+      ],
+      "source": "https://github.com/hoangmaituan882-hue/enhanced-remote-widget",
+      "sourceCommit": "ec5469c74170595fb6aa68cf30ebc10a891b0a23",
+      "kind": "standard",
+      "category": "system",
+      "tags": [
+        "node",
+        "network",
+        "stage"
+      ],
+      "addedAt": "2026-10-06",
+      "updatedAt": "2026-10-27",
+      "repository": "https://github.com/hoangmaituan882-hue/enhanced-remote-widget",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/enhanced-remote-widget-1.15.5.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.control",
+        "net.fetch",
+        "filesystem.data",
+        "playback.read",
+        "stageLayers"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/enhanced-remote-widget-1.15.5.zip",
+        "fileName": "enhanced-remote-widget-1.15.5.zip",
+        "size": 1980393,
+        "sha256": "239992423c66ccaba3905fd23329633b6334da1e928249d7d2606bc33e512323"
+      },
+      "preview": {
+        "url": "/previews/enhanced-remote-widget-1.15.5.jpg",
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "id": "wallpaper-engine-bg",
+      "name": "壁纸引擎背景",
+      "version": "1.2.3",
+      "author": "飛.",
+      "description": "把本机 Wallpaper Engine 的壁纸、以及你自己的图片 / 视频，接到 Folia 播放页背景上",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/wallpaper-engine-bg",
+      "digest": "sha256:02c7e83a9f0a0365137128455eb669909226bd73ef13d456209edb623714e8e4",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-09T01:08:35.366Z",
+      "owners": [
+        {
+          "login": "zaixiaxingzhang",
+          "url": "https://github.com/zaixiaxingzhang"
+        }
+      ],
+      "source": "https://github.com/zaixiaxingzhang/folia-wallpaper-engine",
+      "sourceCommit": "41966b0c86a8efec08505ca2587080f7b70aded6",
+      "kind": "standard",
+      "category": "background",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-11-09",
+      "updatedAt": "2026-11-09",
+      "repository": "https://github.com/zaixiaxingzhang/folia-wallpaper-engine",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/wallpaper-engine-bg-1.2.3.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/wallpaper-engine-bg-1.2.3.zip",
+        "fileName": "wallpaper-engine-bg-1.2.3.zip",
+        "size": 597145,
+        "sha256": "c05549c90fc6cd870e5e0fbf11caec748cfabbd05630a258118acb41e85fa360"
+      },
+      "preview": {
+        "url": "/previews/wallpaper-engine-bg-1.2.3.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "cinerama",
+      "name": "巨幕歌词动画",
+      "version": "1.0.0",
+      "author": "tumuyan",
+      "description": "巨幕歌词动画：包含大字报、跑马灯带、斜切丝带等歌词效果，像LED大屏一样呈现歌词。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/cinerama",
+      "digest": "sha256:b0503a93d7051de8f740ccecb47a0568ea151039422dfe372b826706f7aa49ed",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-09-28T13:24:50.494Z",
+      "owners": [
+        {
+          "login": "tumuyan",
+          "url": "https://github.com/tumuyan"
+        }
+      ],
+      "source": "https://cnb.cool/ai-zoomer/fork-from/folia",
+      "sourceCommit": "2498536c457f316abf1219decbb82b80faaef2b6",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-09-28",
+      "updatedAt": "2026-09-28",
+      "repository": "https://cnb.cool/ai-zoomer/fork-from/folia",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/cinerama-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/cinerama-1.0.0.zip",
+        "fileName": "cinerama-1.0.0.zip",
+        "size": 485578,
+        "sha256": "dbfe5833b8b55781e12d02fff502edb4860ee42835294d4a9628ffa9bf5c9ad1"
+      },
+      "preview": {
+        "url": "/previews/cinerama-1.0.0.jpg",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "id": "lizi-imessage-504",
+      "name": "已发送 · iMessage 歌词",
+      "version": "1.0.0",
+      "author": "LIZI",
+      "description": "LIZI 形态 504「已发送」：歌词变成 iMessage 聊天，逐字点亮、气泡上浮、灵动岛与语音条随音乐起伏，并带八机位自动运镜。纯渲染端歌词动画，无权限。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lizi-imessage-504",
+      "digest": "sha256:290e785f5eabccdbec4045da773853d44cb788380131ec108803283d712d73cb",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-11T01:09:35.154Z",
+      "owners": [
+        {
+          "login": "woshi32s",
+          "url": "https://github.com/woshi32s"
+        }
+      ],
+      "source": "https://github.com/woshi32s/folia-mod-lizi-imessage-504",
+      "sourceCommit": "14e03a2d414b8f93e71ae84650298e3ebef9c547",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-11-11",
+      "updatedAt": "2026-11-11",
+      "repository": "https://github.com/woshi32s/folia-mod-lizi-imessage-504",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lizi-imessage-504-1.0.0.zip",
+        "fileName": "lizi-imessage-504-1.0.0.zip",
+        "size": 725663,
+        "sha256": "3f2134039eed875c6d627a069fd66a3c448c65ba4ee2e55226f44b95f8c17b5b"
+      },
+      "preview": {
+        "url": "/previews/lizi-imessage-504-1.0.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "heartbeat-mode",
+      "name": "心动模式",
+      "version": "2.1.1",
+      "author": "tamakoyu",
+      "description": "把网易云的「心动模式」搬进 Folia：随机抽一首「我喜欢的音乐」，再向网易云要两首推荐，一组接一组无限循环。只用 Folium 1.7 的公开接口（playback.replaceQueue、platform.raw、omni.resolveSongs、storage），不读宿主凭据。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/heartbeat-mode",
+      "digest": "sha256:12c5affde04c3ae1de46b4ec1c4415a5158e8fea9df606f6aa60756b665372b0",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-08T01:09:31.232Z",
+      "owners": [
+        {
+          "login": "tamakoyu",
+          "url": "https://github.com/tamakoyu"
+        }
+      ],
+      "source": "https://github.com/tamakoyu/folia-heartbeat-mode",
+      "sourceCommit": "b1a395845813115af9da09a9dde8ed8c53234982",
+      "kind": "standard",
+      "category": "playback",
+      "tags": [
+        "queue",
+        "platform",
+        "experimental"
+      ],
+      "addedAt": "2026-11-08",
+      "updatedAt": "2026-11-08",
+      "repository": "https://github.com/tamakoyu/folia-heartbeat-mode",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.queue",
+        "filesystem.data",
+        "platform.netease.read"
+      ],
+      "experimental": [
+        "platform.raw"
+      ],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22 <0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/heartbeat-mode-2.1.1.zip",
+        "fileName": "heartbeat-mode-2.1.1.zip",
+        "size": 103596,
+        "sha256": "068a18a2a3244d62e04b7a7c0f031e5f234ebc3d9729b8c08bc6b055c543707e"
+      },
+      "preview": {
+        "url": "/previews/heartbeat-mode-2.1.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "room",
+      "name": "房间",
+      "version": "1.0.0",
+      "author": "furry-maimai-fork",
+      "description": "薄荷绿纵深隧道歌词页：透视地毯、流星与光点、逐词在空间里浮现，支持关键词着色。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/room",
+      "digest": "sha256:4d019108a7486785bc1ee281571a15d759b8c97fc5f537eaf83fc5343d648c70",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-03T01:09:30.744Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/room",
+      "sourceCommit": "fa94a5f86b9adff3ba9c0921c8a614fef1aef50e",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "repository": "https://github.com/furry-maimai-fork/room",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/room-1.0.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/room-1.0.0.zip",
+        "fileName": "room-1.0.0.zip",
+        "size": 116075,
+        "sha256": "048bdd1e3365ea893bd82d2e4d8ed621abb961b3e17ced1e379d52f97ea827c2"
+      },
+      "preview": {
+        "url": "/previews/room-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lyric-split-translation",
+      "name": "拆分单行双语歌词",
+      "version": "1.2.0",
+      "author": "tumuyan",
+      "description": "把「原文/译文」这种用分隔符拼在一行里的双语歌词拆成原文与译文（或丢弃译文），仅作为兜底。先对完整歌词整体评估：系数 =（可分割 + 补偿 − 剔除行）/（总行数 − 剔除行），高于阈值则逐行拆分处理。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lyric-split-translation",
+      "digest": "sha256:25b78e3fe835b85fcc989f6e297cda360a25dee7da6b3e7397b8c0181911ad77",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-09-29T12:45:33.644Z",
+      "owners": [
+        {
+          "login": "tumuyan",
+          "url": "https://github.com/tumuyan"
+        }
+      ],
+      "source": "https://cnb.cool/ai-zoomer/fork-from/folia",
+      "sourceCommit": "28e34546e9e8acccd9c6967ed6b406abc1d22ab2",
+      "kind": "standard",
+      "category": "lyrics",
+      "tags": [],
+      "addedAt": "2026-09-29",
+      "updatedAt": "2026-09-29",
+      "repository": "https://cnb.cool/ai-zoomer/fork-from/folia",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lyric-split-translation-1.2.0.zip",
+        "fileName": "lyric-split-translation-1.2.0.zip",
+        "size": 81382,
+        "sha256": "6c1292a5ec2ce9eac718983c821c7eab8b4206be81705f5fd58cd6e2a65e525c"
+      },
+      "preview": {
+        "url": "/previews/lyric-split-translation-1.2.0.jpg",
+        "width": 1024,
+        "height": 564
+      }
+    },
+    {
+      "id": "visualizer-prompt",
+      "name": "提示词",
+      "version": "1.0.12",
+      "author": "baixiao",
+      "description": "「提示词」歌词样式：一句一个小窗，逐词打字并划下划线，唱到的词带残影飞出，镜头跟着推近、横移。渲染沿用主程序的 Pixi 运行时，装进独立页面，由 Folia 推歌词、主题与时间。歌词字体可在模组设置选本机文件；衬线兜底取自 cdn.jsdmirror.cn。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/visualizer-prompt",
+      "digest": "sha256:ec658fefe1f7a8b1907ccfb9f2dd2fe872651ebfa1336058ab3371d2be79e9d1",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-05T01:14:47.025Z",
+      "owners": [
+        {
+          "login": "baixiao0919",
+          "url": "https://github.com/baixiao0919"
+        }
+      ],
+      "source": "https://github.com/baixiao0919/folia-visualizer-mods",
+      "sourceCommit": "c9715a639331b984b03aa1636ddd92cade4d29bc",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-02",
+      "updatedAt": "2026-12-05",
+      "repository": "https://github.com/baixiao0919/folia-visualizer-mods",
+      "bugs": "https://github.com/baixiao0919/folia-visualizer-mods/issues",
+      "license": null,
+      "readme": "/readmes/visualizer-prompt-1.0.12.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/visualizer-prompt-1.0.12.zip",
+        "fileName": "visualizer-prompt-1.0.12.zip",
+        "size": 336761,
+        "sha256": "42a873972f37ea79613407ecfdddd819ac006ecb2046d24338ff8c74bd639396"
+      },
+      "preview": {
+        "url": "/previews/visualizer-prompt-1.0.12.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "wenflash",
+      "name": "文闪",
+      "version": "1.1.0",
+      "author": "furry-maimai-fork",
+      "description": "链式排版歌词动画：逐字落位、入场闪烁、纯色块与镂空、关键词流光与辉光；1.1.0 降低闪烁与合成开销，镜头跟着正在唱的字走。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/wenflash",
+      "digest": "sha256:56367b8daca4ee401912aae43918b906286031c3542651036779dd161fc66f6c",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:24:16.358Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/wenflash",
+      "sourceCommit": "ff9cadc25344afaab5407a332e7c136b0f0dac04",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-03",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/wenflash",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/wenflash-1.1.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/wenflash-1.1.0.zip",
+        "fileName": "wenflash-1.1.0.zip",
+        "size": 76936,
+        "sha256": "9299afae9915397af4a327507f8e8c7a9b7a609732ea146c3d8bd6046ab0fd8e"
+      },
+      "preview": {
+        "url": "/previews/wenflash-1.1.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "clock-perf-widget",
+      "name": "时钟 · FPS · 性能",
+      "version": "2.3.0",
+      "author": "PHMUTIKZ",
+      "description": "三张互相独立的悬浮卡：时钟（四种结构不同的样式 + 日期/星期）、FPS（纯数字，标签在左）、性能监测（Folia CPU / Folia 内存 / GPU 占用与温度 + 分进程明细，可竖排或三条横排）。GPU 占用与温度只支持 NVIDIA 显卡（依赖 nvidia-smi），没有时只显示 —。各自开关、各自拖拽记忆位置、各自样式与倍率，可放应用顶层或播放页。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/clock-perf-widget",
+      "digest": "sha256:3fa975cb77ff1915d6faf69c850f6d99cabc381bf07572d5ebcdc0182f9e2011",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-10-20T04:57:51.828Z",
+      "owners": [
+        {
+          "login": "PHMUTIKZ",
+          "url": "https://github.com/PHMUTIKZ"
+        }
+      ],
+      "source": "https://github.com/PHMUTIKZ/clock-perf-widget",
+      "sourceCommit": "c93bc6f6d75f0ea9d18f1847b6f46092b208ae3a",
+      "kind": "standard",
+      "category": "interface",
+      "tags": [
+        "node",
+        "stage"
+      ],
+      "addedAt": "2026-10-20",
+      "updatedAt": "2026-10-20",
+      "repository": "https://github.com/PHMUTIKZ/clock-perf-widget",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/clock-perf-widget-2.3.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "ui.stage",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.20 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/clock-perf-widget-2.3.0.zip",
+        "fileName": "clock-perf-widget-2.3.0.zip",
+        "size": 172229,
+        "sha256": "1463a2997a8259422fe72d54087f6ca1df7ef7c7244e3aa448a12f6ab0539e69"
+      },
+      "preview": {
+        "url": "/previews/clock-perf-widget-2.3.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "stardrift",
+      "name": "星潮·银河 Stardrift",
+      "version": "1.39.0",
+      "author": "w0w1w2",
+      "description": "全屏歌词动画（星潮·银河）：背景星海随机更替，流星不时划过；正在读的字会亮起柔和的透明光圈罩住它（可开关，深浅、大小可调），歌词字在屏幕随机位置放大呈现，唱完后停留再缩小淡出。「英文不亮圈」让英文字母与数字不显示光圈（中文照常）；「屏蔽标点」让标点符号既不显示、也不亮圈。可调流星数量、星星与流星大小、字缩放与停留时间。纯渲染端模组，无需权限，支持播放、预览与透明导出。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/stardrift",
+      "digest": "sha256:61bbebf472fcd45193273c55355da4f5b09f04a5b0bc9fdf5a1d04805e50dc2d",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-08T01:08:29.565Z",
+      "owners": [
+        {
+          "login": "w0w1w2",
+          "url": "https://github.com/w0w1w2"
+        }
+      ],
+      "source": "https://github.com/w0w1w2/stardrift",
+      "sourceCommit": "c931c6ec94dadcca8265ef0d816de884bf57c8f6",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-11-06",
+      "updatedAt": "2026-11-08",
+      "repository": "https://github.com/w0w1w2/stardrift",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/stardrift-1.39.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/stardrift-1.39.0.zip",
+        "fileName": "stardrift-1.39.0.zip",
+        "size": 95553,
+        "sha256": "4a4cd6981075721485272c0255e7528c373927fce92c86f43120c6375a45f416"
+      },
+      "preview": {
+        "url": "/previews/stardrift-1.39.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "folia-desktop-lyric",
+      "name": "桌面歌词",
+      "version": "1.0.0",
+      "author": "hnxyhcz",
+      "description": "独立桌面歌词窗：胶囊式置顶歌词条，支持单行/多行与逐字卡拉OK、翻译/音译；可拖动、缩放、锁定穿透、一键贴任务栏；独立设置窗口可调字体、字号、偏移、显隐、主题配色和背景透明度，配置自动记忆。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/folia-desktop-lyric",
+      "digest": "sha256:93bfdb7145b249603e20f46783b76af97627de8d039cab8243d174e6a173e499",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-12T01:16:57.632Z",
+      "owners": [
+        {
+          "login": "hnxyhcz",
+          "url": "https://github.com/hnxyhcz"
+        }
+      ],
+      "source": "https://github.com/hnxyhcz/folia-desktop-lyric",
+      "sourceCommit": "e2376ed01dff7ee92de6237c8287d20cc3387216",
+      "kind": "standard",
+      "category": "lyrics",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-11-12",
+      "updatedAt": "2026-11-12",
+      "repository": "https://github.com/hnxyhcz/folia-desktop-lyric",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.read",
+        "playback.control",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/folia-desktop-lyric-1.0.0.zip",
+        "fileName": "folia-desktop-lyric-1.0.0.zip",
+        "size": 455951,
+        "sha256": "8d7b11b7e097cbf9bb3ddfc9dfc6702d3550e82dc02da848de34f28d527f1f36"
+      },
+      "preview": {
+        "url": "/previews/folia-desktop-lyric-1.0.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "mod-market",
+      "name": "模组市场",
+      "version": "1.0.2",
+      "author": "飛.",
+      "description": "把官方模组市场（folium-compound.cielaniska.top）搬进 Folia：首页导航末尾多一个整页「模组市场」，打开就是官方站的全部模组，安装、更新都在应用里完成，不必再去浏览器下载、解压、手动拖进 mods。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/mod-market",
+      "digest": "sha256:af008112ab26e371c8e4576420598a22fb58d01f99febb672539cb95db8802dc",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-17T01:08:42.710Z",
+      "owners": [
+        {
+          "login": "zaixiaxingzhang",
+          "url": "https://github.com/zaixiaxingzhang"
+        }
+      ],
+      "source": "https://github.com/zaixiaxingzhang/folia-mod-market",
+      "sourceCommit": "93db0324705dcf885069dfa5f3d0d48866229298",
+      "kind": "standard",
+      "category": "other",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-11-07",
+      "updatedAt": "2026-11-17",
+      "repository": "https://github.com/zaixiaxingzhang/folia-mod-market",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/mod-market-1.0.2.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/mod-market-1.0.2.zip",
+        "fileName": "mod-market-1.0.2.zip",
+        "size": 641095,
+        "sha256": "6a77379251de2a72d36064003fa7241a1ac851fb766de75f5c116a148d52596b"
+      },
+      "preview": {
+        "url": "/previews/mod-market-1.0.2.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "song-comments",
+      "name": "歌曲评论",
+      "version": "1.2.0",
+      "author": "pomepii",
+      "description": "播放页进度条右侧的评论按钮，点开后播放器侧栏出现「评论」页签，显示当前歌曲在网易云音乐的评论。\n【功能】热门 / 最新两个视图切换、自动分页加载、长评论展开、相对时间与点赞数、空态与失败态分别提示。网易云来源的曲目直接用曲目 ID 查询；本地文件、QQ 音乐、Spotify 等没有网易云 ID 的曲目，按「歌名 + 歌手」在网易云检索一次并取最接近的曲目（可在设置里关闭），匹配结果会显示在面板顶部并可手动重试。\n【表情】网易云在接口里把表情存成 [大笑]、[哭哭] 这样的文字标记。本模组直接换成系统 emoji（不额外加载图片、不额外发请求），表里没有的名字原样保留，不猜。\n【设置】每页条数、非网易云曲目是否按歌名匹配、是否显示头像。\n【权限】platform.netease.read（读取网易云评论与检索结果，走 Folium 实验性 platform.raw，使用你在 Folia 里登录的网易云账号的会话）。模组只读：不点赞、不发表、不修改任何数据。\n【隐私与风险】查询时会把当前曲目的歌名与歌手名发送给网易云（按歌名匹配开启时）；评论内容与头像由网易云提供，版权归原作者，本模组仅作展示。platform.raw 属于实验性接口，宿主小版本更新后行为可能变化，届时本模组会显示为不可用而不是崩溃。\n【为什么只有网易云】Folium 只对模组开放了网易云一个平台的原始接口（platform.netease.read）；QQ 音乐、酷狗、汽水音乐、Spotify 都没有可调用的评论接口，所以其他平台的曲目是按「歌名 + 歌手」到网易云找对应版本。\n【兼容】Folia 0.7.21 及以上，含 0.8.0（0.8 公开曲目数据的字段变化已适配）。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/song-comments",
+      "digest": "sha256:f319796dcb12bcd67226d3b5f25d1d0b453f7df2a3c2e0a55d56aa7218dd616e",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-01T01:09:01.691Z",
+      "owners": [
+        {
+          "login": "Zhangyx0824",
+          "url": "https://github.com/Zhangyx0824"
+        }
+      ],
+      "source": "https://github.com/Zhangyx0824/folia-mod-song-comments",
+      "sourceCommit": "162449972f98fe3268262a867c7e5dbd14943c06",
+      "kind": "standard",
+      "category": "interface",
+      "tags": [
+        "platform",
+        "experimental"
+      ],
+      "addedAt": "2026-11-04",
+      "updatedAt": "2026-12-01",
+      "repository": "https://github.com/Zhangyx0824/folia-mod-song-comments",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "platform.netease.read"
+      ],
+      "experimental": [
+        "platform.raw"
+      ],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/song-comments-1.2.0.zip",
+        "fileName": "song-comments-1.2.0.zip",
+        "size": 153599,
+        "sha256": "3697be8d44ae790e762c7d0f044825397f4636bcc64d2f46f402b8b7097e39fa"
+      },
+      "preview": {
+        "url": "/previews/song-comments-1.2.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "song-info",
+      "name": "歌曲资料",
+      "version": "2.5.3",
+      "author": "HuashuRed",
+      "description": "播放页进度条右侧信息按钮，点击打开「歌曲资料」面板，展示当前曲目的歌曲与歌手资料。\n【功能】公开检索四源（豆瓣音乐、萌娘百科、百度百科、MusicBrainz）同时查询、只显示真实数据；AI 检索固定详细挡位，支持自动/手动 AI 记忆补充；资料按栏目展示，可关闭部分栏目；支持翻译与可选预加载下一首。\n【设置】按「公开检索 / AI 检索」两个标签页组织，改动点击「保存设置」后生效；API 密钥独立本机保存。\n【权限】net.fetch（访问公开资料源、可选翻译与 AI 服务商）；filesystem.data（缓存、设置与密钥）。\n【隐私与风险】启用 AI 后歌曲名、歌手名与检索片段会发送至所选 AI 服务商并可能产生费用；AI 生成与记忆补充内容未经检索核实，仅供阅读参考；密钥存于本地模组存储、不进入视觉配置导出；公开资料可能过时或匹配错误，请遵守来源页版权要求。\n【详细说明】模组基本行为、缓存与查询、翻译、密钥与隐私的完整介绍，见设置面板中的「详细说明」按钮。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/song-info",
+      "digest": "sha256:273ed030c9b2a80e139f28ca300dc21f82ee1206e0e9ed458375c049b686dcd2",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-10-30T10:11:17.023Z",
+      "owners": [
+        {
+          "login": "HuashuRed",
+          "url": "https://github.com/HuashuRed"
+        }
+      ],
+      "source": "https://github.com/HuashuRed/folia-song-info",
+      "sourceCommit": "e572ab4be17900033aec18ae3fd6c2e1285430c9",
+      "kind": "standard",
+      "category": "interface",
+      "tags": [
+        "network"
+      ],
+      "addedAt": "2026-10-30",
+      "updatedAt": "2026-10-30",
+      "repository": "https://github.com/HuashuRed/folia-song-info",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "net.fetch",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/song-info-2.5.3.zip",
+        "fileName": "song-info-2.5.3.zip",
+        "size": 452736,
+        "sha256": "b08937536aa35b53224ae9756146644c200778dc7e678e1154787cb25e6b750a"
+      },
+      "preview": {
+        "url": "/previews/song-info-2.5.3.jpg",
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "id": "lyrics-list",
+      "name": "歌词列表",
+      "version": "1.0.0",
+      "author": "chthollyphile",
+      "description": "在播放器进度条旁加一个按钮，打开可滚动的完整歌词列表：当前行高亮并自动跟随，点击任意一行跳到那句。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lyrics-list",
+      "digest": "sha256:cc7622a7e7eda49c7a38f55e35b388fb42e0013853628ce9ed461865661f7a08",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-09-25T02:39:54.756Z",
+      "owners": [
+        {
+          "login": "chthollyphile",
+          "url": "https://github.com/chthollyphile"
+        }
+      ],
+      "source": "https://github.com/chthollyphile/folium-mod-lyrics-list",
+      "sourceCommit": "b33fa291b5e6a5ad65182dc4b35d036e6852de9d",
+      "kind": "standard",
+      "category": "lyrics",
+      "tags": [
+        "stage"
+      ],
+      "addedAt": "2026-09-25",
+      "updatedAt": "2026-09-25",
+      "repository": "https://github.com/chthollyphile/folium-mod-lyrics-list",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "ui.stage",
+        "playback.control"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lyrics-list-1.0.0.zip",
+        "fileName": "lyrics-list-1.0.0.zip",
+        "size": 103022,
+        "sha256": "f903ae5c512e29b74b953e4cd8c52c01617673945dc77ceb2090e856b9257100"
+      },
+      "preview": {
+        "url": "/previews/lyrics-list-1.0.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lyric-float",
+      "name": "歌词浮岛",
+      "version": "2.1.0",
+      "author": "GUDUYUNI99",
+      "description": "桌面歌词 + 悬浮窗歌词双形态。桌面歌词贴在屏幕底部，不抢焦点、锁定后点击穿透；悬浮窗歌词可拖动缩放，支持整行滚动、逐字染色、播放列表、音量与状态记忆。\n\n怎么用\n· 第一次启用会直接出现桌面歌词（鼠标移上去才显示控制条）。\n· 播放条右侧：「词」显示/隐藏，「窗」切换形态，「透」进入桌面模式（点击穿透，再点一次退出）。\n· 窗口正中图钉：锁定位置；右侧竖排按钮：换形态、排版、播放列表、循环、上一首/播放/下一首、音量。\n· 设置 → 高级 → 模组 → 歌词浮岛：字号、颜色、逐字染色、底色、圆角、长句滚动等。\n· 命令面板搜「歌词浮岛」：显示/隐藏、锁定、切形态、字号±1、导出诊断日志、反馈问题。\n\n说明\n· 逐字染色需要歌词本身带逐字时间轴，普通 LRC 一行一个时间，看起来是整行变色；译文行跟随整行渐亮。\n· 桌面歌词窗口高度跟着字号走；悬浮窗字号固定 20–40，窗口拉宽只是每行多放几个字，放不下就横向滚动。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lyric-float",
+      "digest": "sha256:aaa4397441019c6ac6bc72145550001841a5862b3f2747c20e9dc853e8ec738f",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-29T01:10:49.660Z",
+      "owners": [
+        {
+          "login": "GUDUYUNI99",
+          "url": "https://github.com/GUDUYUNI99"
+        }
+      ],
+      "source": "https://github.com/GUDUYUNI99/lyric-float",
+      "sourceCommit": "412f9bf30f37a80b3a0a0b5afc582003e646efe5",
+      "kind": "standard",
+      "category": "lyrics",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-11-11",
+      "updatedAt": "2026-11-29",
+      "repository": "https://github.com/GUDUYUNI99/lyric-float",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.control",
+        "playback.read",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lyric-float-2.1.0.zip",
+        "fileName": "lyric-float-2.1.0.zip",
+        "size": 231936,
+        "sha256": "4e94568a8d737850c63ef6d0546bef9ba0a1adecae1565f6fde2f2dab001d91c"
+      },
+      "preview": {
+        "url": "/previews/lyric-float-2.1.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lxmc2folia",
+      "name": "洛雪歌单转换",
+      "version": "1.0.6",
+      "author": "ww085213",
+      "description": "把洛雪（LX Music）导出的 .lxmc 歌单转换成 Folia 歌单文件（.folia-playlist.json），再用 Folia 的「导入歌单」导入。纯本地转换，不联网、不下载音频。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/lxmc2folia",
+      "digest": "sha256:1b6f2e6fb4b3eb7fb20d8f97f29099821a84a6b2784497c2ef562407062af494",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-02T01:11:55.380Z",
+      "owners": [
+        {
+          "login": "ww085213",
+          "url": "https://github.com/ww085213"
+        }
+      ],
+      "source": "https://github.com/ww085213/lxmc2folia",
+      "sourceCommit": "315d1f53bc584eb770c27633dabf35c3be396e28",
+      "kind": "standard",
+      "category": "other",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-11-25",
+      "updatedAt": "2026-12-02",
+      "repository": "https://github.com/ww085213/lxmc2folia",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lxmc2folia-1.0.6.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lxmc2folia-1.0.6.zip",
+        "fileName": "lxmc2folia-1.0.6.zip",
+        "size": 102957,
+        "sha256": "e91375457746e992a9c0f18c2c4ded96d30ca3bf7a2d50c63f38b88bcaa27975"
+      },
+      "preview": {
+        "url": "/previews/lxmc2folia-1.0.6.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "sweet-lyrics",
+      "name": "甜甜歌词",
+      "version": "2.4.0",
+      "author": "WJK",
+      "description": "甜歌 / 情歌专用的全屏歌词动画：呆萌手写体整句显示，字体发光轻、轮廓清楚；每句随机抽一种入场动画（渐显、溶解、打字机、飞入、擦开、缩放、撞击、旋入、弹跳、光晕、波浪，共 11 种）；正在唱的字放大到 1.3 倍并轻微跳动，上方一颗五角星整句常驻、跟着唱到的字移动，周围不断冒出大小不一的小星星拖尾，落后自然淡出，整句唱完才收起；未唱的字为灰色；大爱心从画面中心向外扩散、由小变大后像水泡一样炸开，另有低饱和淡色爱心层；舞台灯光每 5 秒换一组颜色（玫瑰、紫罗兰、冰蓝、青绿、琥珀），背景随灯色渐变、未照区域压暗，聚光灯随音频低频重音闪烁并左右摇摆；花朵、小爱心、四角星、圆片与气泡漂浮，涂鸦爱心随歌词展开。纯渲染端模组，不联网、不读写文件，无权限需求。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/sweet-lyrics",
+      "digest": "sha256:fb2797300c833c5496e0a1f8825a395c53f68e21fbd15e8d52e2c21949be0443",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-28T01:07:45.913Z",
+      "owners": [
+        {
+          "login": "zgp2686",
+          "url": "https://github.com/zgp2686"
+        }
+      ],
+      "source": "https://github.com/zgp2686/sweet-lyrics",
+      "sourceCommit": "b5b3f91c941318b8cc862fb96bb13f856526dfe2",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-11-28",
+      "updatedAt": "2026-11-28",
+      "repository": "https://github.com/zgp2686/sweet-lyrics",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/sweet-lyrics-2.4.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/sweet-lyrics-2.4.0.zip",
+        "fileName": "sweet-lyrics-2.4.0.zip",
+        "size": 1255404,
+        "sha256": "0187fb9c82bc5edd19262630d71563231e9f67f84ae1efd74cc008518463acbf"
+      },
+      "preview": {
+        "url": "/previews/sweet-lyrics-2.4.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "blank",
+      "name": "空白 Blank",
+      "version": "1.0.2",
+      "author": "furry-maimai-fork",
+      "description": "什么都不画的歌词样式：不渲染任何歌词元素，只保留宿主的背景/视频层（净屏）。给只想看画面的人，也是模式列表的兜底项。纯渲染端，无权限。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/blank",
+      "digest": "sha256:0f14edd60bbb2aabd987d635cb29bd88188bb90fe9e06a3bb26ff757b5f4189e",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-02T01:08:28.176Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/blank",
+      "sourceCommit": "e36ef096f495a4c455fb8384f9d43aea59c93674",
+      "kind": "standard",
+      "category": "background",
+      "tags": [],
+      "addedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "repository": "https://github.com/furry-maimai-fork/blank",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/blank-1.0.2.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/blank-1.0.2.zip",
+        "fileName": "blank-1.0.2.zip",
+        "size": 816293,
+        "sha256": "700b8cf732ff46ad70203048b057a8131b48bbbc57643c1030a7e6cfe2a64b7f"
+      },
+      "preview": {
+        "url": "/previews/blank-1.0.2.png",
+        "width": 1920,
+        "height": 1040
+      }
+    },
+    {
+      "id": "particles3d",
+      "name": "粒子 Particles",
+      "version": "2.1.0",
+      "author": "furry-maimai-fork",
+      "description": "封面粒子舞台背景（自 Folia 社区版 particles 像素级移植，上游 Mineradio）：封面铺成粒子网格、随频段呼吸，形态按歌挑（丝绸/滚筒/星球/唱片），涟漪随低频扩散、鼓点爆裂，封面亮度作景深，发光强度可调（默认调低一档）；轨道相机拖动转视角、双指缩放、双击回正，陀螺仪视差（默认关）。three 随包 vendor。纯渲染端，无权限。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/particles3d",
+      "digest": "sha256:c2d42ed80adb43186257d8c68512ad8c14bbd0266a3d9f8ff49fbc1cca61460a",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:21:35.470Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/particles3d",
+      "sourceCommit": "a1cbd8d47eb61535d055252896710a5f0f445756",
+      "kind": "standard",
+      "category": "background",
+      "tags": [],
+      "addedAt": "2026-12-02",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/particles3d",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/particles3d-2.1.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/particles3d-2.1.0.zip",
+        "fileName": "particles3d-2.1.0.zip",
+        "size": 862208,
+        "sha256": "0043e991a14d2663afb0dd8efb497744c0c1ff3ee4ebc4c080173e7b7745e111"
+      },
+      "preview": {
+        "url": "/previews/particles3d-2.1.0.png",
+        "width": 1202,
+        "height": 801
+      }
+    },
+    {
+      "id": "huajian",
+      "name": "花笺",
+      "version": "1.2.0",
+      "author": "wittyfunn",
+      "description": "会听歌、会读歌的歌词动画导演：实时从频谱里听出 BPM 与调性，按快慢自动切换整套镜头语言（慢歌流光、云阶，快歌心象，说唱浮名）；AI 导演读懂整首歌词后为每段编排版式、动作、氛围与烟花，伤感歌淡入淡出、线香花火，欢快歌烟花踩点炸开，同一首歌几乎不重样。强烈建议接入任意兼容 OpenAI 的 AI 接口（含本机 Ollama / LM Studio）：每首歌只问一次并记住，只发送歌名、歌手、专辑、歌词、主题名和听出的 BPM / 调性；不配 AI 时由本地规则导演。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/huajian",
+      "digest": "sha256:e99765655763edccf5b827035ceb0f514e84dd4561a3cfed62d5920db9af2644",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-04T01:21:26.874Z",
+      "owners": [
+        {
+          "login": "wittyfunn",
+          "url": "https://github.com/wittyfunn"
+        }
+      ],
+      "source": "https://github.com/wittyfunn/folia-huajian",
+      "sourceCommit": "0ac9a7ec9680d63a14dbac033ff0b3dd9b919974",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [
+        "network"
+      ],
+      "addedAt": "2026-11-07",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/wittyfunn/folia-huajian",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "filesystem.data",
+        "net.fetch"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22 <0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/huajian-1.2.0.zip",
+        "fileName": "huajian-1.2.0.zip",
+        "size": 1133811,
+        "sha256": "09b5fbc9bc18488f95eb0df3315bb253dcf553d401772eb147ac6ef75015b4df"
+      },
+      "preview": {
+        "url": "/previews/huajian-1.2.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "menubar-lyrics",
+      "name": "菜单栏歌词",
+      "version": "1.1.0",
+      "author": "pomepii",
+      "description": "在 macOS 菜单栏显示当前播放的歌词，并提供播放 / 暂停、上一曲、下一曲、收藏控制。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/menubar-lyrics",
+      "digest": "sha256:e48a0088986f3aad7e91d79424cc4d8b7e6fe7ab12852603ff83fc7036e3b29e",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-27T01:09:31.848Z",
+      "owners": [
+        {
+          "login": "Zhangyx0824",
+          "url": "https://github.com/Zhangyx0824"
+        }
+      ],
+      "source": "https://github.com/zhangyx0824/folia-mod-menubar-lyrics",
+      "sourceCommit": "d437efeee83dca81b83f5aafb409e10d0137f7ef",
+      "kind": "standard",
+      "category": "lyrics",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-10-21",
+      "updatedAt": "2026-11-27",
+      "repository": "https://github.com/zhangyx0824/folia-mod-menubar-lyrics",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.read",
+        "playback.control",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/menubar-lyrics-1.1.0.zip",
+        "fileName": "menubar-lyrics-1.1.0.zip",
+        "size": 69352,
+        "sha256": "9add0f3a2bd174b9841059d0572f0e8a58853a578344fa28a8428bb7f7511573"
+      },
+      "preview": {
+        "url": "/previews/menubar-lyrics-1.1.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "visualizer-jump",
+      "name": "跳一跳歌词特效",
+      "version": "1.2.0",
+      "author": "tumuyan",
+      "description": "一个仿跳一跳小游戏的歌词特效。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/visualizer-jump",
+      "digest": "sha256:a6456918bf550ee63a878c017d79778bef46534c7f91eb4a550f8fa2f19a2dda",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-10-27T02:03:56.913Z",
+      "owners": [
+        {
+          "login": "tumuyan",
+          "url": "https://github.com/tumuyan"
+        }
+      ],
+      "source": "https://cnb.cool/ai-zoomer/fork-from/folia",
+      "sourceCommit": "f77181ca827f1a65c8a7c2ae5298fd1c8a44fe92",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-10-22",
+      "updatedAt": "2026-10-27",
+      "repository": "https://cnb.cool/ai-zoomer/fork-from/folia",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/visualizer-jump-1.2.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21 <0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/visualizer-jump-1.2.0.zip",
+        "fileName": "visualizer-jump-1.2.0.zip",
+        "size": 626610,
+        "sha256": "fe9935420867f3118b4154008c94833c99b29f3fe9218b3e28fedab6dbb79ea4"
+      },
+      "preview": {
+        "url": "/previews/visualizer-jump-1.2.0.png",
+        "width": 2132,
+        "height": 1199
+      }
+    },
+    {
+      "id": "random-pool-plus",
+      "name": "随机池＋",
+      "version": "1.1.2",
+      "author": "hy123-2",
+      "description": "宿主自带的「每首歌随机歌词动画」只在内建样式里挑，模组新增的歌词样式进不了池。本模组用 listModes 拿全部已注册样式，自建一套随机池：勾选任意样式（含模组样式），切歌时自动换一种。抽签走洗牌袋（一轮内每个样式各出现一次），再挡最近三首不重复，同一个样式的间隔稳定，不再隔两三首又撞上；播放器面板里有「随机池＋」标签可随时改池，命令面板里能重抽一次或暂停接管。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/random-pool-plus",
+      "digest": "sha256:e68c9a810fd5f43a540dfd4e6358bc04b1a86d8ed1a8beaca78ec3dde1394f43",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-14T01:08:22.033Z",
+      "owners": [
+        {
+          "login": "hy123-2",
+          "url": "https://github.com/hy123-2"
+        }
+      ],
+      "source": "https://github.com/hy123-2/random-pool-plus",
+      "sourceCommit": "038f5732c4648b5bfafe4c86519ab8f77f694bcd",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [
+        "visualizer"
+      ],
+      "addedAt": "2026-11-14",
+      "updatedAt": "2026-11-14",
+      "repository": "https://github.com/hy123-2/random-pool-plus",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/random-pool-plus-1.1.2.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "visualizer.mode",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22 <0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/random-pool-plus-1.1.2.zip",
+        "fileName": "random-pool-plus-1.1.2.zip",
+        "size": 132950,
+        "sha256": "28b725f44609f107e2fe189a88224942f239949bafb6d47d2b18baf3ee48cebd"
+      },
+      "preview": {
+        "url": "/previews/random-pool-plus-1.1.2.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "music-notes",
+      "name": "音乐笔记",
+      "version": "1.2.3",
+      "author": "setobox",
+      "description": "给歌曲打标签，记录喜欢的时刻，支持导入已登录账号的歌单与本地备份。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/music-notes",
+      "digest": "sha256:f0f1a2a315150b86be3ab00fabc3d6c5f68c4bbe375b3608a8e63251cfad4325",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-22T02:25:14.804Z",
+      "owners": [
+        {
+          "login": "setobox",
+          "url": "https://github.com/setobox"
+        }
+      ],
+      "source": "https://github.com/setobox/folia-music-notes",
+      "sourceCommit": "bdae818c666171c022076e0c83ca40d6b992ba76",
+      "kind": "standard",
+      "category": "data",
+      "tags": [
+        "experimental"
+      ],
+      "addedAt": "2026-11-22",
+      "updatedAt": "2026-11-22",
+      "repository": "https://github.com/setobox/folia-music-notes",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/music-notes-1.2.3.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "playback.control"
+      ],
+      "experimental": [
+        "ponder.targets"
+      ],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.29 <0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/music-notes-1.2.3.zip",
+        "fileName": "music-notes-1.2.3.zip",
+        "size": 346201,
+        "sha256": "f7fa70aa68e2926bd1b54208dd89045dbc2d7723ac5e961da43255823f61f3dd"
+      },
+      "preview": {
+        "url": "/previews/music-notes-1.2.3.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "sonic-bg",
+      "name": "音域回响 Sonic Resonance",
+      "version": "2.1.3",
+      "author": "furry-maimai-fork",
+      "description": "音域回响三维背景（默认从上方斜俯视）（自 Folia 社区版 sonic 像素级移植，上游 Mineradio sonic-topography）：发光柱地形由 8 频段驱动，低频涟漪扩散、漂浮方块随脉冲呼吸，配色跟随主题；轨道相机拖动转视角、双指缩放、双击回正，陀螺仪视差（默认关）。调参：密度/幅度/范围/垂直/景深/发光/平滑/锐利，以及默认镜头俯角/水平角。three 随包 vendor。纯渲染端，无权限。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/sonic-bg",
+      "digest": "sha256:2f7c4bbc11b983192d356c8bf91b0a010dd9f2d8b8801814c8ae0fe30c996635",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-12-05T01:14:57.888Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/sonic-bg",
+      "sourceCommit": "feb4482a20217db03b4e13aeb40015b6261e1bd7",
+      "kind": "standard",
+      "category": "background",
+      "tags": [],
+      "addedAt": "2026-12-02",
+      "updatedAt": "2026-12-05",
+      "repository": "https://github.com/furry-maimai-fork/sonic-bg",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/sonic-bg-2.1.3.md",
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/sonic-bg-2.1.3.zip",
+        "fileName": "sonic-bg-2.1.3.zip",
+        "size": 343508,
+        "sha256": "8a272f44a52de975bb1857e1398b871a086c7ac7ebce72b0e05aa8775a36194a"
+      },
+      "preview": {
+        "url": "/previews/sonic-bg-2.1.3.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "spectrum-visualizer",
+      "name": "频谱可视化",
+      "version": "0.4.0",
+      "author": "ACUNGER，DeepSeek v4",
+      "description": "播放页左下角的频谱小组件：48段频谱柱+输入功率/峰值频率读数带自动避让、背景透明，不占歌词区。不额外采集系统音频。若您有旧版本使用需求请到本插件的GitHub页寻找旧版",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/spectrum-visualizer",
+      "digest": "sha256:df04af37a7c4eaa557b92cc0a9b6de4c1fca73d8d40c1251e920aee5593ca5b1",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-10-19T16:49:27.963Z",
+      "owners": [
+        {
+          "login": "ACUNGER0321",
+          "url": "https://github.com/ACUNGER0321"
+        }
+      ],
+      "source": "https://github.com/ACUNGER0321/-spectrum-visualizer-folia-mods-",
+      "sourceCommit": "b12e0f922057eb1c589cacd0aff2086477061689",
+      "kind": "standard",
+      "category": "interface",
+      "tags": [
+        "stage"
+      ],
+      "addedAt": "2026-09-28",
+      "updatedAt": "2026-10-19",
+      "repository": "https://github.com/ACUNGER0321/-spectrum-visualizer-folia-mods-",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/spectrum-visualizer-0.4.0.md",
+      "keyLabel": "Folium CI",
+      "permissions": [
+        "stageLayers"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/spectrum-visualizer-0.4.0.zip",
+        "fileName": "spectrum-visualizer-0.4.0.zip",
+        "size": 93077,
+        "sha256": "aa2d3917a669d1e603b0c3a65635012ab6197ba2826b9c95989258cd04b927ab"
+      },
+      "preview": {
+        "url": "/previews/spectrum-visualizer-0.4.0.jpg",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "vinyl-disc",
+      "name": "黑胶唱片",
+      "version": "1.8.0",
+      "author": "pomepii",
+      "description": "一个歌词动画模式：选中后播放界面出现黑胶唱片——当前歌曲的封面作碟心，播放时唱片旋转、唱臂落下，暂停时唱臂抬起、唱片停转，歌词在唱片旁排布。参考 QQ 音乐 / 网易云音乐的黑胶效果；不选中则完全不出现，不影响其他模式。",
+      "origin": "community",
+      "channel": "release",
+      "path": "mods/community/vinyl-disc",
+      "digest": "sha256:e4a41dafe7cd9218b1b7ae298279eadbd64d9c41ab9bff584069229d5968afc4",
+      "keyId": "folium-ci-2026-1",
+      "signedAt": "2026-11-27T01:08:13.665Z",
+      "owners": [
+        {
+          "login": "Zhangyx0824",
+          "url": "https://github.com/Zhangyx0824"
+        }
+      ],
+      "source": "https://github.com/Zhangyx0824/folia-mod-vinyl-disc",
+      "sourceCommit": "8c8a3acc4ee5d21b84bc646e60ec48f59c40922c",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-10-21",
+      "updatedAt": "2026-11-27",
+      "repository": "https://github.com/Zhangyx0824/folia-mod-vinyl-disc",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium CI",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/vinyl-disc-1.8.0.zip",
+        "fileName": "vinyl-disc-1.8.0.zip",
+        "size": 137273,
+        "sha256": "1f33d80cc8a412ab4816a7faebb02f6310c48e5263d502ab79b55ef0fbf874d3"
+      },
+      "preview": {
+        "url": "/previews/vinyl-disc-1.8.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "album-wall-folia",
+      "name": "3D 专辑墙",
+      "version": "2.3.0",
+      "author": "Zr!no-Genzy",
+      "description": "首页导航末尾新增整页「3D 专辑墙」：把播放队列里的专辑用带厚度的唱片盒排成大圆弧，拖拽/滚轮/方向键滑动，点击两次进入专辑详情页。点击歌曲后留在当前页、不改动播放队列顺序、不改软件的循环/随机等系统设置；播完一首自动播放专辑的下一首，最后一首回到第一首（专辑内连播）。播放列表为空时不显示专辑。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/album-wall-folia",
+      "digest": "sha256:de758958d558405a654a33a2bcf3edbd57d6a25fcd42c5d7632083f9a7986c57",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-11-29T01:10:32.942Z",
+      "owners": [
+        {
+          "login": "3559422548-hub",
+          "url": "https://github.com/3559422548-hub"
+        }
+      ],
+      "source": "https://github.com/3559422548-hub/album-wall-folia",
+      "sourceCommit": "f160b9606b67ea7226bbe0e8261e7eeff23d8754",
+      "kind": "standard",
+      "category": "interface",
+      "tags": [],
+      "addedAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "repository": "https://github.com/3559422548-hub/album-wall-folia",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/album-wall-folia-2.3.0.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "playback.control"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/album-wall-folia-2.3.0.zip",
+        "fileName": "album-wall-folia-2.3.0.zip",
+        "size": 419871,
+        "sha256": "d944853c57e144693032037f954956a3d4c746648826fce0c6eae328d8d0a661"
+      },
+      "preview": {
+        "url": "/previews/album-wall-folia-2.3.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "ai-eq",
+      "name": "AI 智能 EQ",
+      "version": "2.3.0",
+      "author": "AI EQ",
+      "description": "播放歌曲时让大模型读歌名、歌手和整首歌词，**以曲风为主要判断依据**为这首歌设计一条均衡器曲线并施加到宿主音效上，同时写一份歌曲简报（一句话概括、深层含义、情绪、风格标签、意象、能量起伏）；可选联网搜索公开资料（创作背景/主题解读）帮助模型理解歌曲的深层含义。\n【曲风驱动 EQ】提示词按流行、City Pop/合成器流行、R&B、摇滚/金属、电子/舞曲、嘻哈/说唱、爵士/古典/原声、抒情慢歌、独立/Lo-fi、电影原声/氛围十类给出明确的频段调整范围：先由曲风定基调，再用情绪、能量与歌词微调；曲风的权重高于历史口味。面板会显示这首歌按哪一类曲风策略调音；手动修改曲风后旧曲线自动作废并重新生成。\n【功能】歌曲简报与 EQ 一次生成；可选联网搜索（DuckDuckGo / Tavily / Serper / 博查 / 自建 SearXNG，默认关闭，只发送歌名与歌手）；记住每首歌（听过的直接套用，不再调用 AI）；口味学习（你在面板点 👍/👎、在音效面板手动切换音效都会被记下来，之后遇到气质相近的歌会参考）；面板显示每首歌与累计的调用次数、token 和估算花费；曲风可手动校正；A/B 对比、撤销、清记忆/重置口味/重置统计；支持 OpenAI 兼容接口（DeepSeek / OpenAI / Kimi / 智谱 GLM / 通义千问 / 豆包 / Ollama / 自定义）。\n【播放页入口】播放页进度条右侧有一个 AI EQ 按钮，点它打开播放器面板的「AI EQ」标签页：查看当前 EQ（音效模式、总开关、10 段曲线）、这首歌的曲风/情绪/标签/意象/深层含义、以及你是否喜欢这次调音（可直接点 👍/👎），还能一键生成、A/B 对比、撤销曲线。\n【设置】在「设置 → 模组 → AI 智能 EQ」里选择服务商并保存 API 密钥；可调强度、听感偏好、是否发送整首歌词、联网搜索方式与摘要条数、token 单价、记忆有效期。密钥用系统凭据库加密，不进入日志与视觉配置导出。\n【权限】net.fetch（把歌曲信息/歌词发给 AI 服务商，联网搜索时把歌名与歌手发给所选搜索服务）；equalizer.control（写入宿主的均衡器曲线）；filesystem.data（记忆、口味、统计与设置）。\n【隐私与风险】启用后歌名、歌手、专辑、整首歌词（最多 6000 字，可关闭）与历史口味会发送到你配置的 AI 服务商，可能产生费用；开启联网搜索时歌名与歌手会发送给所选搜索服务，搜索结果可能片面或不准确。不会上传音频、账号或设备信息。简报与曲线是模型基于文字信息的推断，不认识你实际听到的声音，效果因人而异；可随时 A/B 对比、撤销，或在面板里点 👎。\n【兼容】Folia 0.7.22+（Folium 1.7+），仅桌面版；模组系统需在设置中开启。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/ai-eq",
+      "digest": "sha256:3decd8750b320b47e3f56fae1af5fc6ba80e4f7d3ab3274eaf7b166fa7145ab4",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-11-19T01:07:52.668Z",
+      "owners": [
+        {
+          "login": "cbylq23",
+          "url": "https://github.com/cbylq23"
+        }
+      ],
+      "source": "https://github.com/cbylq23/ai-eq",
+      "sourceCommit": "ad7051788e94f2ff3e03a86609f8e1441b0744da",
+      "kind": "standard",
+      "category": "audio",
+      "tags": [
+        "network",
+        "equalizer"
+      ],
+      "addedAt": "2026-11-04",
+      "updatedAt": "2026-11-19",
+      "repository": "https://github.com/cbylq23/ai-eq",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/ai-eq-2.3.0.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "net.fetch",
+        "equalizer.control",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/ai-eq-2.3.0.zip",
+        "fileName": "ai-eq-2.3.0.zip",
+        "size": 149317,
+        "sha256": "c1651620748923bb85742eb00750181bd2239412a3584a4d0380a41e608d81f7"
+      },
+      "preview": {
+        "url": "/previews/ai-eq-2.3.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lyric-ai-segment-director",
+      "name": "AI 逐段歌词导演",
+      "version": "1.0.0",
+      "author": "dsh（参考 wittyfunn/lyric-ai-director-plus，MIT）",
+      "description": "把一首歌交给 AI 排成一段段的「分段剧本」：每段多长、用哪个歌词动画模式、调哪些样式参数、动画强度与背景类型，都由 AI 按它对这首歌的理解决定，播放时只在句子之间的空隙逐段切换，不打断当前这句。每段 2~4 句的硬限制可开关，参数经白名单与范围校验后落盘。只把歌名、歌手和歌词发给你自己配置的 OpenAI 兼容接口。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/lyric-ai-segment-director",
+      "digest": "sha256:055cbcd0f60e50870efd5b9580127a1c5a42ffd464ffa972daa98a158e508b00",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-11-08T01:09:53.828Z",
+      "owners": [
+        {
+          "login": "shiryaed",
+          "url": "https://github.com/shiryaed"
+        }
+      ],
+      "source": "https://github.com/shiryaed/lyric-ai-segment-director",
+      "sourceCommit": "b233fe7d591e0cac1b8bd05de582ef344b14bb74",
+      "kind": "standard",
+      "category": "ai",
+      "tags": [
+        "network"
+      ],
+      "addedAt": "2026-11-08",
+      "updatedAt": "2026-11-08",
+      "repository": "https://github.com/shiryaed/lyric-ai-segment-director",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lyric-ai-segment-director-1.0.0.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "filesystem.data",
+        "net.fetch"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22 <0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lyric-ai-segment-director-1.0.0.zip",
+        "fileName": "lyric-ai-segment-director-1.0.0.zip",
+        "size": 155742,
+        "sha256": "83fef2c52675ab051f4efd2ff14b1ac8144a354349f7ad76e2612c04bd304856"
+      },
+      "preview": {
+        "url": "/previews/lyric-ai-segment-director-1.0.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "bpm-style-director",
+      "name": "BPM 歌词样式导演",
+      "version": "1.0.0",
+      "author": "LingShiQwQ",
+      "description": "按歌曲 BPM 区间自动选择歌词动画，带可视化规则编辑、BPM 检测、单曲校正和手动接管保护。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/bpm-style-director",
+      "digest": "sha256:6009bb7c4ba09ebc0820424e9f82c4e97e96ed69b39396b5ef67c5beeb914da6",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-10-24T16:54:17.341Z",
+      "owners": [
+        {
+          "login": "LingShiQwQ",
+          "url": "https://github.com/LingShiQwQ"
+        }
+      ],
+      "source": "https://github.com/LingShiQwQ/folia-bpm-style-director",
+      "sourceCommit": "0620874b93087ccfb8e96392b6796c4620e119bc",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-10-24",
+      "updatedAt": "2026-10-24",
+      "repository": "https://github.com/LingShiQwQ/folia-bpm-style-director",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22 <0.7.23",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/bpm-style-director-1.0.0.zip",
+        "fileName": "bpm-style-director-1.0.0.zip",
+        "size": 89203,
+        "sha256": "bad912361dbea65f0196a31362a2b1781c8f93a9ed3c264d9f26562f79e7dca1"
+      },
+      "preview": {
+        "url": "/previews/bpm-style-director-1.0.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "just-enough-setting",
+      "name": "Just Enough Setting（SMTC / Steam / 手机遥控）",
+      "version": "1.6.8",
+      "author": "Minecraftmc22",
+      "description": "把系统媒体（Windows SMTC / 媒体浮窗）的标题栏、歌手栏、专辑栏、浏览器标签页标题，以及 Steam 好友列表里那句「正在玩」交给同一套可拖拽的片段列表自由编排：歌曲名、歌手、专辑、歌词、翻译、逐词歌词、播放时长（已播放 + 进度条 + 总时长，模板可改）、自定义网站名与连接符（连接符可以就是一个空格）；歌词延迟可自动精确排期到行时间戳，也可手动 ±3 秒；带快速预设、JSON 导入导出与实时诊断面板。系统媒体三行与窗口标题是 Folia 自己的界面状态，模组默认一次都不碰，需要你在面板里明确同意后才接管，随时可撤销并还原。Steam 部分由主进程入口直连 Steam 网络（登录你自己的账号，把状态报成非 Steam 游戏），不需要 Folia 上架 Steam。另带一套局域网手机遥控：电脑端在面板里打开服务并显示二维码，手机扫码配对后即可播放/暂停、切歌、拖进度条、从播放列表里点歌，并看到封面、歌曲信息与滚动歌词（可开译文）；可配对多台设备（手机、平板、备用机），面板里能看到每台在线状态并逐台移除；手机的通知与锁屏上显示的三行也能用同一套片段编排（电脑端面板和手机端设置页都能改）；遥控开关会记进本机配置（重启 Folia 自动继续监听），改端口当场生效；局域网里还会回应手机 App 的自动发现（UDP 47823，只报告主机名/地址/版本，配对仍要配对码）；整页顶部带分类导航栏（遥控 / 选项 / 编排 / Steam / 其他）。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/just-enough-setting",
+      "digest": "sha256:073b3346c215914e4e06b1edce8dbb10a62ba8be5fef437c3c5bdb5b1eebf781",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-12-05T01:14:39.870Z",
+      "owners": [
+        {
+          "login": "minecraftmc22",
+          "url": "https://github.com/minecraftmc22"
+        }
+      ],
+      "source": "https://github.com/minecraftmc22/Just-Enough-Setting",
+      "sourceCommit": "d8d722030d1e1e324c02ba61c6e624bc25a931c1",
+      "kind": "standard",
+      "category": "system",
+      "tags": [
+        "node",
+        "stage"
+      ],
+      "addedAt": "2026-11-12",
+      "updatedAt": "2026-12-05",
+      "repository": "https://github.com/minecraftmc22/Just-Enough-Setting",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "stageLayers",
+        "filesystem.data",
+        "playback.control"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/just-enough-setting-1.6.8.zip",
+        "fileName": "just-enough-setting-1.6.8.zip",
+        "size": 1844651,
+        "sha256": "238569a1d505937b79df55b43e0f302aba5f80b961c022d5bf9f3fe49e8c8f94"
+      },
+      "preview": {
+        "url": "/previews/just-enough-setting-1.6.8.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "we-wallpaper",
+      "name": "Wallpaper Engine 原生联动",
+      "version": "0.4.8",
+      "author": "Lavender3533 (Pier)",
+      "description": "Windows 原生 Wallpaper Engine 场景与 Folia 歌词组合；仅选中本背景时捕获 GPU 画面，保留原壁纸脚本、组件、属性和预设。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/we-wallpaper",
+      "digest": "sha256:87d0492c483f904a8615f83cd56d73bc0c8c466f7ebedf39dc1a7d55fe4f45cf",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-11-24T01:08:53.840Z",
+      "owners": [
+        {
+          "login": "Lavender3533",
+          "url": "https://github.com/Lavender3533"
+        }
+      ],
+      "source": "https://github.com/Lavender3533/folia-we-wallpaper-native",
+      "sourceCommit": "3009851fc873925b15efd5f5fa727bc59dac15ad",
+      "kind": "standard",
+      "category": "background",
+      "tags": [
+        "node",
+        "stage",
+        "experimental"
+      ],
+      "addedAt": "2026-11-10",
+      "updatedAt": "2026-11-24",
+      "repository": "https://github.com/Lavender3533/folia-we-wallpaper-native",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/we-wallpaper-0.4.8.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "filesystem.data",
+        "stageLayers"
+      ],
+      "experimental": [
+        "player.layout"
+      ],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/we-wallpaper-0.4.8.zip",
+        "fileName": "we-wallpaper-0.4.8.zip",
+        "size": 610442,
+        "sha256": "3a3d2d7ff23c5a2172dc55d3a7c02bcb8a8c3532a79626e7e47d64a824a3959c"
+      },
+      "preview": {
+        "url": "/previews/we-wallpaper-0.4.8.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "wheel-volume-control",
+      "name": "Wheel Volume Control",
+      "version": "1.0.0",
+      "author": "weex <3",
+      "description": "Hover over the player pill (playback bar) and scroll the mouse wheel to adjust in-app volume.\nMouse Wheel Up — Increase Volume; Mouse Wheel Down — Decrease Volume.\n\nThe mod also uses exponential curve for volume changes so it's easier to be more precise on lower values.",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/wheel-volume-control",
+      "digest": "sha256:fbcab73805b7b87b48547d224e70f9ba213138b67e9a48a507784e433537aec3",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-12-02T01:08:36.902Z",
+      "owners": [
+        {
+          "login": "Palka00",
+          "url": "https://github.com/Palka00"
+        }
+      ],
+      "source": "https://github.com/Palka00/wheel-volume-control",
+      "sourceCommit": "47dd4c3bf25a4c4c749c87aae75f53c85ce372ac",
+      "kind": "standard",
+      "category": "interface",
+      "tags": [],
+      "addedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "repository": "https://github.com/Palka00/wheel-volume-control",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "playback.control"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/wheel-volume-control-1.0.0.zip",
+        "fileName": "wheel-volume-control-1.0.0.zip",
+        "size": 326800,
+        "sha256": "b1c0763edbcb5f016c27e29654ae01bf8b6af9f139f11e2cc60384acc208fbc2"
+      },
+      "preview": {
+        "url": "/previews/wheel-volume-control-1.0.0.png",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "taskbar-lyrics-compact",
+      "name": "任务栏嵌入歌词（紧凑版）",
+      "version": "1.2.1",
+      "author": "Miucak，基于 moneker 的 Taskbar Lyrics / Codex compact fork",
+      "description": "将 Folia 歌词、封面和播放控制嵌入 Windows 任务栏左侧空余区域。自动根据任务栏图标位置限制宽度，支持透明贴靠、宽度调整、实时逐字歌词、悬停播放控制与可拖动播放进度条。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/taskbar-lyrics-compact",
+      "digest": "sha256:a8ce34fb65c0028ca1b332b4a9c2599fbc6c688e78f197200df473a0626dcf3b",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-10-30T10:11:36.303Z",
+      "owners": [
+        {
+          "login": "Miucak",
+          "url": "https://github.com/Miucak"
+        }
+      ],
+      "source": "https://github.com/Miucak/taskbar-lyrics-compact",
+      "sourceCommit": "a60831437d8042e348700e338f58eb7d50c6d9fa",
+      "kind": "standard",
+      "category": "lyrics",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-10-30",
+      "updatedAt": "2026-10-30",
+      "repository": "https://github.com/Miucak/taskbar-lyrics-compact",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/taskbar-lyrics-compact-1.2.1.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "runtime.playback",
+        "playback.control"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/taskbar-lyrics-compact-1.2.1.zip",
+        "fileName": "taskbar-lyrics-compact-1.2.1.zip",
+        "size": 844174,
+        "sha256": "784b06b156f145873234e6741650a815e7eddb9bb09b2df9374177969380d9ab"
+      },
+      "preview": {
+        "url": "/previews/taskbar-lyrics-compact-1.2.1.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "taskbar-player",
+      "name": "任务栏播放器",
+      "version": "0.1.1",
+      "author": "Fy",
+      "description": "在 Windows 任务栏上叠加一个迷你播放器：封面、歌名、当前歌词与上一首 / 播放暂停 / 下一首 / 喜欢按钮，像汽水音乐的任务栏控制器那样浮在任务栏上。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/taskbar-player",
+      "digest": "sha256:0c432b40fafcd0f58d81476a4c63f6587cf8b0423ac5366d2acb0f9ddc805817",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-11-06T01:07:31.749Z",
+      "owners": [
+        {
+          "login": "yoocy36-coder",
+          "url": "https://github.com/yoocy36-coder"
+        }
+      ],
+      "source": "https://github.com/yoocy36-coder/folia-taskbar-player",
+      "sourceCommit": "a1cf0bebbdc57068abbf9a0ab80e10b31e1b6903",
+      "kind": "standard",
+      "category": "system",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-11-06",
+      "updatedAt": "2026-11-06",
+      "repository": "https://github.com/yoocy36-coder/folia-taskbar-player",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/taskbar-player-0.1.1.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "filesystem.data",
+        "playback.read",
+        "playback.control"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.20 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/taskbar-player-0.1.1.zip",
+        "fileName": "taskbar-player-0.1.1.zip",
+        "size": 102786,
+        "sha256": "6869d95ab4f2cba849c5793ddb4fd69d943fe67e81612164851f27ab38baa4cc"
+      },
+      "preview": {
+        "url": "/previews/taskbar-player-0.1.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
     },
     {
       "id": "global-hotkeys",
@@ -234,20 +4637,915 @@
       "description": "应用失去焦点时也能用：播放/暂停、上下一曲、音量加减，键位在模组设置里自己录。",
       "origin": "beta",
       "channel": "beta",
-      "kind": "standard",
-      "category": "system",
+      "path": "mods/beta/global-hotkeys",
       "digest": "sha256:275368d433921eecb4df7ae536ceed2ce55b56269d2b563b7cf889fc6a7c6810",
       "keyId": "folium-beta-2026-1",
-      "keyLabel": "Folium beta",
       "signedAt": "2026-10-24T05:40:30.661Z",
+      "owners": [
+        {
+          "login": "qwquartz",
+          "url": "https://github.com/qwquartz"
+        }
+      ],
+      "source": "https://github.com/qwquartz/folia-global-hotkeys",
+      "sourceCommit": "ca7fa4cc3bd87c300faca8cef8d1a44ff6054d1b",
+      "kind": "standard",
+      "category": "system",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-10-19",
       "updatedAt": "2026-10-24",
+      "repository": "https://github.com/qwquartz/folia-global-hotkeys",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "playback.control",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22",
+      "hasMain": true,
+      "hasClient": true,
       "download": {
-        "url": "https://folium-compound.cielaniska.top/downloads/global-hotkeys-1.3.0.zip",
+        "url": "/downloads/global-hotkeys-1.3.0.zip",
         "fileName": "global-hotkeys-1.3.0.zip",
         "size": 109026,
         "sha256": "04d804c0256ebf80b97a2a44ad849cece932d2e79e074e973e177dc711b8e498"
       },
-      "preview": { "url": "https://folium-compound.cielaniska.top/previews/global-hotkeys-1.3.0.png", "width": 1280, "height": 720 }
+      "preview": {
+        "url": "/previews/global-hotkeys-1.3.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "remote-window-edge",
+      "name": "小窗拖边修复",
+      "version": "1.1.0",
+      "author": "Hyacinth",
+      "description": "放歌时小窗左边有一截完全透明却仍算在窗口里，播放器按整个窗口限制拖动，小窗因此拖不到屏幕左侧。模组不改动播放器的任何监听，只把窗口放回你拖到的位置，可在设置里关掉。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/remote-window-edge",
+      "digest": "sha256:2e8bdc7e4cb8b069c1dc5ba8485d2f6b5fe2fd8f413f3f5c5432fa75f1363023",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-10-21T18:15:13.315Z",
+      "owners": [
+        {
+          "login": "miaowu104-gif",
+          "url": "https://github.com/miaowu104-gif"
+        }
+      ],
+      "source": "https://github.com/miaowu104-gif/remote-window-edge",
+      "sourceCommit": "15ea698120488e77d659ae57b21ec27daea29d81",
+      "kind": "standard",
+      "category": "interface",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-10-19",
+      "updatedAt": "2026-10-21",
+      "repository": "https://github.com/miaowu104-gif/remote-window-edge",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/remote-window-edge-1.1.0.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/remote-window-edge-1.1.0.zip",
+        "fileName": "remote-window-edge-1.1.0.zip",
+        "size": 60165,
+        "sha256": "7403fe62c8b8fadad02b5392a6771542ee86fc9c70496ec933d86892652e3f28"
+      },
+      "preview": {
+        "url": "/previews/remote-window-edge-1.1.0.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "visualizer-kinetic",
+      "name": "文字PV",
+      "version": "1.0.28",
+      "author": "baixiao",
+      "description": "JIZURA 原版文字 PV 引擎：逐字排版，十二套风格（noir / crimson / hud / mint / transit / blueprint 等）。样式设置面板里打开整页编辑台调风格与逐句镜头，也可按上次勾选一键重出。歌词字体可选本机文件，不选则跟随主题；衬线兜底取自 cdn.jsdmirror.cn。桌面与 Folia Lite 双端可用。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/visualizer-kinetic",
+      "digest": "sha256:028a7c47899105ec1e50eb27e4858f2baff4ad3f5bd1111633befae4f91b09e6",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-12-05T04:51:15.228Z",
+      "owners": [
+        {
+          "login": "baixiao0919",
+          "url": "https://github.com/baixiao0919"
+        }
+      ],
+      "source": "https://github.com/baixiao0919/folia-visualizer-mods",
+      "sourceCommit": "4144a2c5025e712ffaea9257bee16c82821df5d9",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-12-02",
+      "updatedAt": "2026-12-05",
+      "repository": "https://github.com/baixiao0919/folia-visualizer-mods",
+      "bugs": "https://github.com/baixiao0919/folia-visualizer-mods/issues",
+      "license": null,
+      "readme": "/readmes/visualizer-kinetic-1.0.28.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "playback.control",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/visualizer-kinetic-1.0.28.zip",
+        "fileName": "visualizer-kinetic-1.0.28.zip",
+        "size": 1451324,
+        "sha256": "03136bba5341f46219118773d924eab20b6aaece3812899d40073e58548629cf"
+      },
+      "preview": {
+        "url": "/previews/visualizer-kinetic-1.0.28.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "lyric-style-switcher",
+      "name": "智能歌词样式切换",
+      "version": "1.2.1",
+      "author": "Huaq520",
+      "description": "把“随机”添加到歌词动画模式列表末尾；从 Folia 的全部官方和第三方歌词动画中随机选择，并支持每首歌随机、固定随机和本地记忆。进入本模组随机时会提示并关闭宿主的同名随机开关。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/lyric-style-switcher",
+      "digest": "sha256:90d0afed8b454e1cd22a6d6fc06e67666d777fb1f00632f5adb7e2b1a0c355e2",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-10-17T10:32:30.688Z",
+      "owners": [
+        {
+          "login": "Huaq520",
+          "url": "https://github.com/Huaq520"
+        }
+      ],
+      "source": "https://github.com/Huaq520/lyric-style-switcher",
+      "sourceCommit": "09372321945806a844fc1caff70145b27addb10d",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-10-17",
+      "updatedAt": "2026-10-17",
+      "repository": "https://github.com/Huaq520/lyric-style-switcher",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/lyric-style-switcher-1.2.1.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.17 <0.8.0",
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/lyric-style-switcher-1.2.1.zip",
+        "fileName": "lyric-style-switcher-1.2.1.zip",
+        "size": 76661,
+        "sha256": "42fd9bb840f45be9c283ce2b2d8445cf5be06ec2d588dedf92dc8689ba8ec6a1"
+      },
+      "preview": {
+        "url": "/previews/lyric-style-switcher-1.2.1.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "listening-stats",
+      "name": "本地听歌统计",
+      "version": "1.9.3",
+      "author": "listening-stats contributors",
+      "description": "【功能】\n• 全量记录本地听歌行为：歌曲、歌手、专辑、播放时间与时长、喜欢/跳过等事件；数据按本地时间汇总。\n• 统计今日/本周/上周/本月/本季/今年及累计听歌时长，提供歌曲、歌手、专辑 Top 7、时段热力图、最近播放 150 首及趣味统计；支持按历史年份、月份、季度筛选。\n• 支持导出 JSON 备份、打开数据目录、清空统计，以及自定义统计面板左侧图标。图标支持 PNG/JPG/WEBP/GIF，最大 2 MB，可随时恢复默认猫咪图标；图标设置保存在本机。\n• 可自定义完整播放判定比例（1–100%，默认 50%）。歌曲时长已知时按设定比例判定；时长未知时按 30 秒判定。\n\n【权限】\n• playback.control：读取播放状态，并在最近播放列表中响应用户点击播放操作。\n• 选择自定义图标时，会通过系统文件选择对话框读取用户明确选中的单个图片文件；不需要额外声明 filesystem.data 权限。所有听歌数据只写入本模组自己的数据目录。\n\n【隐私与风险】\n• 播放记录、统计数据和自定义图标均保存在本机，不会由本模组主动上传。播放记录可能包含歌曲/歌手、播放时间、时长、喜欢与跳过行为。\n• 自定义图标采用临时文件与回滚保护，降低替换失败时丢失旧图标的风险。自定义图标仅改变统计面板内部的左侧图标；模组管理列表中的图标由安装包内的 preview.png 提供，不会因面板内选择新图标而动态改变。默认图标为猫咪图案。\n• 导出备份会生成包含听歌历史的 JSON 文件，请妥善保管。清空统计可能不可恢复；删除备份会额外移除历史备份。\n• 仅选择可信的图片文件；拒绝 SVG 等可包含活动内容的格式。自定义图标文件限制为 2 MB。\n\n【1.9.3 变更】移除「自选数据目录」功能：该功能会向模组数据目录以外的位置写入文件，不符合插件市场规则。统计数据固定保存在模组自己的数据目录内，可用「导出备份」自行取走，或点「打开数据目录」在文件管理器中查看。\n【1.9.1 修复】统计面板头部不再内嵌占位图标图片，打开面板时先渲染空白图标位，随后通过 getCustomIcon 读取自定义图标或安装包内 preview.png 填充；读取失败时保持空白，不再出现裂图。\n【1.9.2 修复】① 趣味统计/Top榜单在非「全部」时段空白：alive 函数原定义在 buildPanel 内部，而 renderRank/renderFun 在 buildPanel 外部，异步渲染时调用 alive 抛出 ReferenceError 被静默吞掉；已将面板存活状态（panelDisposed/panelRoot/alive）提升到 activate 作用域共享。② 趣味统计在「全部」时段 rangeEnd 返回 null 导致 t < null 恒为 false、所有日期被丢弃；已改为 end 为 null 时不设上限。\n【1.9.0 修复与加固】统一「全部」筛选的表示与判断（字符串与对象两种写法都正确识别，不再误走自定义年份区间，榜单与趣味统计使用全量累计数据）；「平均每日」只按实际有播放时长的日期计数，不再被零时长日期拉低；热力图按本地日历日期递增，夏令时切换日不再重复/跳过日期；普通栏目切换不再清理区间聚合缓存（显式刷新/清空/切换目录时才重算），并按月缓存流水解析结果减少重复读取；播放计时按实际经过时间累加并限制单次增量，后台节流或休眠恢复不再少记/乱记；自定义图标只接受普通文件并拒绝符号链接；面板关闭后异步渲染不再写入已移除的 DOM。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/listening-stats",
+      "digest": "sha256:8f295d0ed66352302d53502f4ea5fabb522b5fe5ea996f4f84d9efc3f07c0a61",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-10-30T11:43:43.624Z",
+      "owners": [
+        {
+          "login": "HuashuRed",
+          "url": "https://github.com/HuashuRed"
+        }
+      ],
+      "source": "https://github.com/HuashuRed/folia-listening-stats",
+      "sourceCommit": "9114626157ab942830ef2ab77f112adea05c3286",
+      "kind": "standard",
+      "category": "data",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-10-30",
+      "updatedAt": "2026-10-30",
+      "repository": "https://github.com/HuashuRed/folia-listening-stats",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "playback.control"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/listening-stats-1.9.3.zip",
+        "fileName": "listening-stats-1.9.3.zip",
+        "size": 882766,
+        "sha256": "24e6be830b464263a4451fd8d7c3bd07a6996d047b2372c5baca95eb71d91cf1"
+      },
+      "preview": {
+        "url": "/previews/listening-stats-1.9.3.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "desktop-lyric",
+      "name": "桌面歌词",
+      "version": "1.0.5",
+      "author": "aming2778",
+      "description": "在桌面显示一行歌词（普通字体），支持锁定（鼠标穿透）、拖动、切换歌曲和自定义颜色。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/desktop-lyric",
+      "digest": "sha256:ecd5dbc89f27f0909b01eabc94683e30d3abb1238a5505335e0faa78ee15c624",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-10-23T01:55:07.509Z",
+      "owners": [
+        {
+          "login": "aming2778",
+          "url": "https://github.com/aming2778"
+        }
+      ],
+      "source": "https://github.com/aming2778/folia-desktop-lyric",
+      "sourceCommit": "11ce2f8220510b495c5fbfb3c7e5f3519d844e9b",
+      "kind": "standard",
+      "category": "lyrics",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-10-18",
+      "updatedAt": "2026-10-23",
+      "repository": "https://github.com/aming2778/folia-desktop-lyric",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/desktop-lyric-1.0.5.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "playback.read",
+        "playback.control",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.21 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/desktop-lyric-1.0.5.zip",
+        "fileName": "desktop-lyric-1.0.5.zip",
+        "size": 170819,
+        "sha256": "6a40d2a4ffc886a82d74fb94629fd3ad3c293d2af4925f19ef5243e650ae6035"
+      },
+      "preview": {
+        "url": "/previews/desktop-lyric-1.0.5.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "amll-desktop-lyric",
+      "name": "桌面歌词 (AMLL)",
+      "version": "0.1.1",
+      "author": "TypeDreamMoon",
+      "description": "独立的置顶透明歌词窗口：AMLL 逐字歌词、单行/双行/多行歌词板、可搜索的字体选择器（中西文分离 + Folia 主题字体）、窗口底色与圆角、鼠标穿透与位置锁定。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/amll-desktop-lyric",
+      "digest": "sha256:47c2f79fe73b198323e668475d66a49f97a326d151f6972db7040072c487429f",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-11-07T01:10:26.104Z",
+      "owners": [
+        {
+          "login": "TypeDreamMoon",
+          "url": "https://github.com/TypeDreamMoon"
+        }
+      ],
+      "source": "https://github.com/TypeDreamMoon/folia-desktop-lyric",
+      "sourceCommit": "d874c9600d30d9794007e6ec74c6746c40a7aa8b",
+      "kind": "standard",
+      "category": "lyrics",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-10-24",
+      "updatedAt": "2026-11-07",
+      "repository": "https://github.com/TypeDreamMoon/folia-desktop-lyric",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/amll-desktop-lyric-0.1.1.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "playback.control",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.20 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/amll-desktop-lyric-0.1.1.zip",
+        "fileName": "amll-desktop-lyric-0.1.1.zip",
+        "size": 627803,
+        "sha256": "ba8c3d371d5db2e9af0876193726d407580dea9a0e01ee089f064c292eb7ced7"
+      },
+      "preview": {
+        "url": "/previews/amll-desktop-lyric-0.1.1.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "daily-30",
+      "name": "每日推荐",
+      "version": "1.0.1",
+      "author": "Mei-Nagano",
+      "description": "每天自动记录网易云音乐「每日推荐」，可以按日期回看、搜索并播放。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/daily-30",
+      "digest": "sha256:f18d9096c31119991b70600b3620729ed3e45fb1a0179d0035ce00142337c466",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-10-27T01:57:34.856Z",
+      "owners": [
+        {
+          "login": "Mei-Nagano",
+          "url": "https://github.com/Mei-Nagano"
+        }
+      ],
+      "source": "https://github.com/Mei-Nagano/folia-daily-30",
+      "sourceCommit": "1125f1af90e67770106d6cf47c1fa65eb6b8045d",
+      "kind": "standard",
+      "category": "playback",
+      "tags": [
+        "node",
+        "queue",
+        "platform",
+        "experimental"
+      ],
+      "addedAt": "2026-10-27",
+      "updatedAt": "2026-10-27",
+      "repository": "https://github.com/Mei-Nagano/folia-daily-30",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/daily-30-1.0.1.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "filesystem.data",
+        "playback.control",
+        "playback.queue",
+        "platform.netease.read"
+      ],
+      "experimental": [
+        "platform.raw"
+      ],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.22 <0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/daily-30-1.0.1.zip",
+        "fileName": "daily-30-1.0.1.zip",
+        "size": 75317,
+        "sha256": "f4a447cce8f8881eb2f133a75fc0fec5673447c7acdaaa2a818a146a26f756e7"
+      },
+      "preview": {
+        "url": "/previews/daily-30-1.0.1.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "video-background",
+      "name": "视频背景",
+      "version": "0.6.6",
+      "author": "Potrest",
+      "description": "将背景改为视频播放，适用于从B站下载的视频与音频结合，增加了两种歌词方式，无歌词与电影字幕歌词，开启此模组后在侧边面板配置每个音乐对应的背景视频，因为是AI Coding，所以bug会比较多",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/video-background",
+      "digest": "sha256:cff2306b7011a5a0902443de410455f4ceea8561ca9ff11c29fa65bd75867e9a",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-11-14T01:08:30.884Z",
+      "owners": [
+        {
+          "login": "WSW-POT",
+          "url": "https://github.com/WSW-POT"
+        }
+      ],
+      "source": "https://github.com/WSW-POT/folia-video-background",
+      "sourceCommit": "eddcfb9a47c53f16d8e401253dd5d3f2cff1219f",
+      "kind": "standard",
+      "category": "background",
+      "tags": [
+        "node",
+        "embed",
+        "visualizer"
+      ],
+      "addedAt": "2026-11-14",
+      "updatedAt": "2026-11-14",
+      "repository": "https://github.com/WSW-POT/folia-video-background",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/video-background-0.6.6.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "filesystem.data",
+        "net.embed",
+        "visualizer.mode"
+      ],
+      "experimental": [],
+      "embedOrigins": [
+        "https://player.bilibili.com"
+      ],
+      "depends": [],
+      "folia": null,
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/video-background-0.6.6.zip",
+        "fileName": "video-background-0.6.6.zip",
+        "size": 2202785,
+        "sha256": "4d2353abd9509acf8d4356616befcd3408e14c99fff5bfbf0c133f885718536e"
+      },
+      "preview": {
+        "url": "/previews/video-background-0.6.6.png",
+        "width": 1202,
+        "height": 801
+      }
+    },
+    {
+      "id": "smtc-bridge",
+      "name": "系统媒体桥 SMTC Bridge",
+      "version": "0.5.0",
+      "author": "furry-maimai-fork",
+      "description": "读取系统当前播放，把曲目、封面、进度和歌词推给 Folia 的 Stage API，让 Folia 跟随别的播放器显示歌词而不自己发声。Windows 用 SMTC，Linux 用 MPRIS，macOS 支持 Spotify / Music（AppleScript）；歌词源加入汽水音乐。播放器面板提供本曲延迟调整和手动搜索歌词。系统音频频谱已预留开关与增益，等待 Folia 上游开放模组写入接口。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/smtc-bridge",
+      "digest": "sha256:558bb9723f56139153168fa5834af040b8d49c8c82f41538f6ff1844070c78b0",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-12-04T01:18:20.544Z",
+      "owners": [
+        {
+          "login": "furry-maimai-fork",
+          "url": "https://github.com/furry-maimai-fork"
+        }
+      ],
+      "source": "https://github.com/furry-maimai-fork/smtc-bridge",
+      "sourceCommit": "cc95367a1e2746e4c8503f3ca7f9901d600bb39f",
+      "kind": "standard",
+      "category": "system",
+      "tags": [
+        "node"
+      ],
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "repository": "https://github.com/furry-maimai-fork/smtc-bridge",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/smtc-bridge-0.5.0.md",
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.8.0",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/smtc-bridge-0.5.0.zip",
+        "fileName": "smtc-bridge-0.5.0.zip",
+        "size": 536506,
+        "sha256": "99cef1e83c6d66c2de55ddbdd5bde64d45efece561190c39f902ba88958f6122"
+      },
+      "preview": {
+        "url": "/previews/smtc-bridge-0.5.0.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "antialias-ssaa-msaa",
+      "name": "超采样与多重采样抗锯齿",
+      "version": "1.1.9",
+      "author": "ACUNGER",
+      "description": "给 canvas / WebGL 歌词画布补抗锯齿：2× 超采样（管字形与贴图）与 MSAA（只抗几何边）可同时开启；两项默认关着，由用户按需开。改完设置自动重载渲染，不用再切歌词动画。带分档像素预算、视频导出保护、状态诊断与启用日志。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/antialias-ssaa-msaa",
+      "digest": "sha256:68b74cbcbed8b6428ee214aae950a307006bce7fa46fb42253a55577fd4f431c",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-10-30T11:42:51.511Z",
+      "owners": [
+        {
+          "login": "ACUNGER0321",
+          "url": "https://github.com/ACUNGER0321"
+        }
+      ],
+      "source": "https://github.com/ACUNGER0321/antialias-SSAA-MSAA-folia",
+      "sourceCommit": "1269cd1e6e13ea5a96ba142cefac8bf0bc234839",
+      "kind": "standard",
+      "category": "visualizer",
+      "tags": [],
+      "addedAt": "2026-10-30",
+      "updatedAt": "2026-10-30",
+      "repository": "https://github.com/ACUNGER0321/antialias-SSAA-MSAA-folia",
+      "bugs": null,
+      "license": null,
+      "readme": "/readmes/antialias-ssaa-msaa-1.1.9.md",
+      "keyLabel": "Folium beta",
+      "permissions": [],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": null,
+      "hasMain": false,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/antialias-ssaa-msaa-1.1.9.zip",
+        "fileName": "antialias-ssaa-msaa-1.1.9.zip",
+        "size": 715553,
+        "sha256": "3ff7a9608539256c0192d6d67bfee85153ac745fe1514155a0306ad44a2cec6e"
+      },
+      "preview": {
+        "url": "/previews/antialias-ssaa-msaa-1.1.9.png",
+        "width": 1679,
+        "height": 895
+      }
+    },
+    {
+      "id": "mic-lyric-sync",
+      "name": "麥克風即時聽歌同步歌詞",
+      "version": "1.0.2",
+      "author": "Avery",
+      "description": "會自動偵測系統 Python、使用自訂 Python 路徑或自動下載免安裝 Python 3.12（uv）建立隔離環境並安裝辨識程式（shazamio、sounddevice、numpy），錄製麥克風音訊並上傳至 Shazam 伺服器進行音樂辨識，再透過 Folia 已登入的線上音源搜尋對應曲目並同步顯示原生全螢幕歌詞。",
+      "origin": "beta",
+      "channel": "beta",
+      "path": "mods/beta/mic-lyric-sync",
+      "digest": "sha256:6a9387ce31f8badae2e65265430901fa04d2b73a558fb283c52724a799fd5c37",
+      "keyId": "folium-beta-2026-1",
+      "signedAt": "2026-11-24T01:07:41.183Z",
+      "owners": [
+        {
+          "login": "Avery11111101",
+          "url": "https://github.com/Avery11111101"
+        }
+      ],
+      "source": "https://github.com/Avery11111101/mic-lyric-sync-Folia-mod",
+      "sourceCommit": "a165d40ea45de9ee48de477d988883d984d19ad9",
+      "kind": "standard",
+      "category": "other",
+      "tags": [
+        "node",
+        "queue"
+      ],
+      "addedAt": "2026-11-24",
+      "updatedAt": "2026-11-24",
+      "repository": "https://github.com/Avery11111101/mic-lyric-sync-Folia-mod",
+      "bugs": null,
+      "license": null,
+      "readme": null,
+      "keyLabel": "Folium beta",
+      "permissions": [
+        "playback.control",
+        "playback.queue",
+        "filesystem.data"
+      ],
+      "experimental": [],
+      "embedOrigins": [],
+      "depends": [],
+      "folia": ">=0.7.20",
+      "hasMain": true,
+      "hasClient": true,
+      "download": {
+        "url": "/downloads/mic-lyric-sync-1.0.2.zip",
+        "fileName": "mic-lyric-sync-1.0.2.zip",
+        "size": 171148,
+        "sha256": "5d736bf310efcb874449acf1db2c01bcda967a915f02a332e1dd5b630eb584a1"
+      },
+      "preview": {
+        "url": "/previews/mic-lyric-sync-1.0.2.png",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  ],
+  "awesome": [
+    {
+      "id": "bilibili",
+      "name": "bilibili for Folia",
+      "kind": "source",
+      "category": "source",
+      "description": "Folium 2 原生 bilibili 音源：扫码登录，把自建/收藏的收藏夹与 UP 主合集接入书库；搜索全站视频，播放用视频自身音频，歌词用 CC 字幕或跨平台匹配，探索页读首页推荐。需要 Folia 0.8.x；模组未签名，从仓库 Releases 安装。",
+      "url": "https://github.com/qingxian997/folia-bilibili-source",
+      "owners": [
+        {
+          "login": "qingxian997",
+          "url": "https://github.com/qingxian997"
+        }
+      ],
+      "license": "MIT",
+      "tags": [],
+      "addedAt": "2026-11-25",
+      "updatedAt": "2026-11-25",
+      "submission": 191
+    },
+    {
+      "id": "folia-lyrics-gnome",
+      "name": "folia-lyrics（GNOME Shell 歌词）",
+      "kind": "plugin",
+      "category": "lyrics",
+      "description": "GNOME Shell 顶栏歌词扩展：读 Folia 的歌词接口显示逐字歌词，配合 MPRIS 取播放进度与控制；悬浮详情里有封面、原文、翻译和播放控制。支持 GNOME Shell 45–51。",
+      "url": "https://github.com/Yohane-Mashiro/folia-lyrics",
+      "owners": [
+        {
+          "login": "Yohane-Mashiro",
+          "url": "https://github.com/Yohane-Mashiro"
+        }
+      ],
+      "tags": [
+        "gnome",
+        "linux",
+        "mpris"
+      ],
+      "addedAt": "2026-11-24",
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "gdstudio-music",
+      "name": "GD 音乐台音源",
+      "kind": "source",
+      "category": "source",
+      "description": "基于 Folium 2 规范封装的 GD 音乐台（music.gdstudio.xyz）第三方音源模组。支持网易云（netease）、JOOX、Bilibili 等上游平台切换与搜歌，支持最高 Hi-Res（999）无损播放与自动回退、按需缓存封面代理、原文与翻译歌词获取以及网易云歌曲精确跨源对应；内置热门榜单并支持在首页「歌单」与「探索」页导入/同步歌单（支持网易云用户 UID、单张歌单 ID/链接，以及 GD 音乐台网页端导出的本地 JSON 备份）。\n\n前提与说明：\n1. 需在 Folia「设置 → 模组」中开启「社区模组」后，从仓库 Releases 下载 zip 安装并启用。\n2. 接口与数据来源为 GD 音乐台公开 API（music-api.gdstudio.xyz），存在频率限制（约 5 分钟 50 次请求），仅供个人学习与研究使用，请勿用于商业用途。",
+      "url": "https://github.com/xiang1234-bit/folia-gdstudio-source",
+      "owners": [
+        {
+          "login": "xiang1234-bit",
+          "url": "https://github.com/xiang1234-bit"
+        }
+      ],
+      "license": "MIT",
+      "tags": [],
+      "addedAt": "2026-11-25",
+      "updatedAt": "2026-11-25",
+      "submission": 197
+    },
+    {
+      "id": "lia-lines",
+      "name": "lia.lines（Quickshell / Omarchy 歌词）",
+      "kind": "plugin",
+      "category": "lyrics",
+      "description": "Omarchy 状态栏的 Quickshell 歌词插件：读 Folia 的歌词接口显示逐字歌词，配合 MPRIS 取播放进度，没有歌词时显示媒体标题；悬浮详情里有封面、原文、翻译和播放控制。也能在不装 Omarchy 的 Quickshell 上用。",
+      "url": "https://github.com/chthollyphile/lia.lines",
+      "owners": [
+        {
+          "login": "chthollyphile",
+          "url": "https://github.com/chthollyphile"
+        }
+      ],
+      "tags": [
+        "quickshell",
+        "linux",
+        "mpris"
+      ],
+      "addedAt": "2026-11-24",
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "lx-source",
+      "name": "LX 音源适配 / LX Source Adapter",
+      "kind": "source",
+      "category": null,
+      "description": "用户确认导入 LX 脚本后解析播放地址；搜索和歌词用你在 Folia 登录的平台账号读取。不内置音源脚本或链接。原为先行测试模组（0.1.1），2026-11 按音源政策移出仓库。",
+      "url": "https://github.com/paysonx/folium-lx-source",
+      "owners": [
+        {
+          "login": "paysonx",
+          "url": "https://github.com/paysonx"
+        }
+      ],
+      "tags": [],
+      "addedAt": "2026-11-01",
+      "updatedAt": "2026-11-23",
+      "submission": 110
+    },
+    {
+      "id": "musicfree-bridge",
+      "name": "MusicFree 插件桥接",
+      "kind": "source",
+      "category": "source",
+      "description": "把 MusicFree 的插件订阅接入 Folia：订阅中的每个插件会被注册为歌曲源（provider），支持搜索、播放与歌词。\n\n主要功能：粘贴订阅地址或插件脚本批量加载音源，订阅持久化、重启自动恢复；播放面板的 M 标签可把 MusicFree 歌单导入播放队列（增量只解析新歌）；支持从 WebDAV 备份读取歌单入库并写回；封面补全（歌单自带 → 插件详情 → 同类插件 → 专辑）；已导入的 B 站歌曲可直接播放。\n\n前提：Folia 0.7.29 及以上，需在设置里启用本模组；插件订阅地址需用户自备。使用 experimental 的 omni.providers 注册音源。安装与说明见仓库 README。",
+      "url": "https://github.com/reprfpxmau/folia-mod-musicfree-bridge",
+      "owners": [
+        {
+          "login": "reprfpxmau",
+          "url": "https://github.com/reprfpxmau"
+        }
+      ],
+      "license": "MIT",
+      "tags": [],
+      "addedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "submission": 228
+    },
+    {
+      "id": "myfinder-folia-bridge",
+      "name": "MyFinder 任务栏音乐与设备电量显示",
+      "kind": "app",
+      "category": "system",
+      "description": "Windows 桌面端任务栏工具，在查看无线鼠标、键盘和耳机电量的同时，内置对 Folia 的任务栏音乐控制支持。检测到 Folia 后会自动部署本地桥接，在任务栏显示音符入口或常驻播放按钮；点击音符可打开音乐面板，支持切歌、拖动进度、调整音量、切换循环模式、查看播放队列以及收藏当前歌曲到网易云歌单。需安装并运行 Windows 桌面端 MyFinder Device Battery 1.5.0 及以上版本，安装方式见仓库 README。",
+      "url": "https://github.com/spake404/myfinder-device-battery",
+      "owners": [
+        {
+          "login": "spake404",
+          "url": "https://github.com/spake404"
+        }
+      ],
+      "license": "AGPL-3.0-only",
+      "tags": [],
+      "addedAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "submission": 212
+    },
+    {
+      "id": "folia-lx-music-mod",
+      "name": "Online Music Source",
+      "kind": "source",
+      "category": null,
+      "description": "在线音源适配器，支持多平台搜索和播放。原为先行测试模组（1.0.2，Folium 1 的 omni.providers），2026-11 按音源政策移出仓库。",
+      "url": "https://github.com/wumeng114514/folia-lx-music-mod",
+      "owners": [
+        {
+          "login": "wumeng114514",
+          "url": "https://github.com/wumeng114514"
+        }
+      ],
+      "tags": [],
+      "addedAt": "2026-10-16",
+      "updatedAt": "2026-11-23",
+      "submission": 36
+    },
+    {
+      "id": "polyphonia",
+      "name": "Polyphonia · 汇声",
+      "kind": "source",
+      "category": "source",
+      "description": "Polyphonia（汇声）是为 Folia（Folium v2）打造的自定义音源壳模组，深度融合原生「汇声」曲库（歌单、推荐/私人FM、探索、专辑、聚合搜索与跨源歌单转存），聚合网易云、QQ、酷狗、酷我、咪咕、汽水六大平台，支持原唱优先过滤与播放失败自动换源。模组本体不含任何音源，需由用户自行导入 LX Music 格式 .js 自定义源脚本后使用。",
+      "url": "https://github.com/EtherealX2/polyphonia",
+      "owners": [
+        {
+          "login": "EtherealX2",
+          "url": "https://github.com/EtherealX2"
+        }
+      ],
+      "tags": [],
+      "addedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "submission": 294
+    },
+    {
+      "id": "spolyric",
+      "name": "Spolyric — 免费 Spotify 跟随",
+      "kind": "app",
+      "category": "system",
+      "description": "Spolyric 读取 Windows 上 Spotify 桌面端正在播放的歌（SMTC），把歌名、歌手、封面、进度和歌词送进 Folia 舞台。免费 Spotify 账号可用，不需要会员，也不需要在模组里登录 Spotify；它不播放音频，声音仍由 Spotify 桌面端播放。需要先打开 Folia 的「舞台模式」并把来源选为 Stage API。模组会启动独立的 Node 运行时并通过 Stage API 推送，数据和缓存在 %APPDATA%\\Spolyric；从 GitHub Releases 安装。",
+      "url": "https://github.com/NeverNG/spolyric",
+      "owners": [
+        {
+          "login": "NeverNG",
+          "url": "https://github.com/NeverNG"
+        }
+      ],
+      "license": "MIT",
+      "tags": [],
+      "addedAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "submission": 217
+    },
+    {
+      "id": "soda-music",
+      "name": "汽水音乐（本机客户端）",
+      "kind": "source",
+      "category": null,
+      "description": "把本机汽水音乐 PC 客户端接入 Folia：搜索、播放（含无损 FLAC）、逐字歌词、无限续播，适合要听 VIP 歌曲、选更高音质的用户。需要先安装并登录汽水音乐客户端。原为先行测试模组（2.3.7），2026-11 按音源政策移出仓库。",
+      "url": "https://github.com/syh0119/folia-soda-music",
+      "owners": [
+        {
+          "login": "syh0119",
+          "url": "https://github.com/syh0119"
+        }
+      ],
+      "tags": [],
+      "addedAt": "2026-10-17",
+      "updatedAt": "2026-11-23",
+      "submission": 32
+    },
+    {
+      "id": "lx-music-source",
+      "name": "洛雪音源适配",
+      "kind": "other",
+      "category": "source",
+      "description": "Folia（Folium 2）模组：当内置音源（网易云 / QQ 音乐 / 酷狗）拿不到播放地址时，\n用你自行导入的洛雪（LX Music）自定义源脚本解析一个可播放直链，再交回 Folia 播放。\n模组不附带、不内置任何脚本；脚本由用户自备并在模组面板导入（本地文件或 URL），\n运行在 main 进程（node:vm）。仅桌面版；安装前需在「设置 → 模组」打开「社区模组」。\n安装包见仓库 Releases（v1.0.0 的 lx-music-source-1.0.0.zip），拖进模组面板即可；\n使用说明与问题反馈见仓库 README / Issues。",
+      "url": "https://github.com/hnxyhcz/folium-lx-music-source",
+      "owners": [
+        {
+          "login": "hnxyhcz",
+          "url": "https://github.com/hnxyhcz"
+        }
+      ],
+      "license": "MIT",
+      "tags": [],
+      "addedAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "submission": 205
+    },
+    {
+      "id": "musicfree-source-bridge",
+      "name": "第三方音乐源",
+      "kind": "source",
+      "category": "source",
+      "description": "把 MusicFree 音乐源格式接入 Folia，支持导入 .folia-playlist.json 歌单文件和 QQ 音乐分享链接。导入的歌单在 Folia 首页显示，音乐源管理和插件设置位于「切换在线音乐平台」菜单。播放和歌词由所选音乐源提供。\n\n当前版本为 1.1.4，需要 Folia >=0.8.2 且 <0.9.0。播放前需导入并启用相应的 MusicFree 插件。模组会加载并运行用户主动导入的插件代码，也支持从用户指定的链接获取插件。",
+      "url": "https://github.com/allow1lu-dot/folia-injson",
+      "owners": [
+        {
+          "login": "allow1lu-dot",
+          "url": "https://github.com/allow1lu-dot"
+        }
+      ],
+      "license": "MIT License  Copyright (c) 2026 longming  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:  The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.  THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+      "tags": [],
+      "addedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "submission": 295
+    },
+    {
+      "id": "kuwo-music",
+      "name": "酷我音乐",
+      "kind": "source",
+      "category": "source",
+      "description": "酷我音乐音源。装上后可直接在 Folia 里搜索、播放酷我的歌，不需要本地服务。\n\n支持标准（128k mp3）/ 高品（320k mp3）/ 无损（flac）三档音质，推荐歌单可点进去看曲目并播放，另有歌单、歌词、封面。登录用手机酷我 App 扫码，或自动读取电脑版酷我的登录态。\n\n需要 Folia 0.8.0 及以上（folium 2 音源接口）。",
+      "url": "https://github.com/XMIN-AWA/folia-kuwo-music",
+      "owners": [
+        {
+          "login": "XMIN-AWA",
+          "url": "https://github.com/XMIN-AWA"
+        }
+      ],
+      "license": "MIT",
+      "tags": [],
+      "addedAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "submission": 219
     }
   ]
 }
