@@ -1,0 +1,29 @@
+name: clean-market
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/clean-market.yml'
+permissions:
+  contents: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Drop leftovers of the old mirror
+        run: |
+          rm -rf readmes
+          ls
+          git config user.name 'Zoey'
+          git config user.email 'zichen@zzicochen.invalid'
+          git add -A
+          git commit -m 'drop readmes left by the old mirror' || echo nothing-to-commit
+          git push
+      - name: Drop the one-shot workflow
+        run: |
+          git rm -q .github/workflows/clean-market.yml
+          git commit -m 'drop one-shot cleanup workflow'
+          git push
