@@ -52,11 +52,12 @@ fs.writeFileSync(catalogPath, catalogText);
 const catalog = JSON.parse(catalogText);
 log(`catalog.json 模组条数：${(catalog.mods ?? []).length}`);
 for (const mod of catalog.mods ?? []) {
-    const url = mod?.download?.url;
-    log(`  ${mod?.id} → ${url}`);
-    if (typeof url !== 'string') throw new Error(`模组 ${mod?.id} 没有下载地址`);
-    const file = decodeURIComponent(url);
-    if (!fs.existsSync(file)) throw new Error(`目录里找不到 ${file}`);
+    const download = decodeURIComponent(mod?.download?.url ?? '').replace(/^\/+/, '');
+    const preview = decodeURIComponent(mod?.preview?.url ?? '').replace(/^\/+/, '');
+    log(`  ${mod?.id} → ${download}`);
+    if (!download) throw new Error(`模组 ${mod?.id} 没有下载地址`);
+    if (!fs.existsSync(download)) throw new Error(`目录里找不到 ${download}`);
+    if (preview && !fs.existsSync(preview)) log(`  注意：预览图缺失 ${preview}`);
 }
 log(`catalog.json：${(catalog.mods ?? []).length} 条模组的下载地址都指向 ${MARKET_DIR}/`);
 
