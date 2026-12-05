@@ -1,11 +1,11 @@
-# Folium 1：Folia 模组平台
+# Folium 1：ZiMusic 模组平台
 
 > **Folium 2 起模组系统默认开启，社区模组默认关闭。** 「设置 → 模组 → 模组系统」关着时命令面板没有「模组」命令，
 > 加载器也不扫描模组目录：**不加载模组目录里的任何模组代码**——不是隐藏 UI，而是已启用的模组也会被停用（执行它的
 > 清理函数），相关 IPC 一律拒绝。总开关下面的「社区模组」关着时，只有官方签名的音源模组能安装、能加载；这里的
 > 示范模组和其它模组要先打开它（开发版从仓库 `mods/` 加载时不受它限制）。开关都不替代单个模组的启用确认。
 
-Folium 是 Folia 的模组平台，形状参照 Minecraft Forge：模组通过**注册表**往宿主里加东西，
+Folium 是 ZiMusic 的模组平台，形状参照 Minecraft Forge：模组通过**注册表**往宿主里加东西，
 通过**事件总线**介入宿主行为，通过**服务**调用宿主能力。
 
 本文件就是 Folium 1 的规范。「稳定」的部分在 folium 1.x 内只增不改（见[版本与演进](#版本与演进)）；
@@ -54,7 +54,7 @@ Folium 是 Folia 的模组平台，形状参照 Minecraft Forge：模组通过**
 
 - **三道开关**：「设置 → 模组」里的「模组系统」总开关决定加载器是否工作；「社区模组」决定官方签名的音源模组以外的模组能不能装、能不能加载（主进程判断，打开时确认一次）；之后单个模组仍默认禁用，需逐个确认启用。
 - **启用需二次确认**：主进程原生确认窗口列出模组 id、安装位置、声明的权限、界面代码入口、选用的实验接口、
-  可嵌入的外部网页、需要的 Folia 版本与内容指纹，默认按钮为「取消」。窗口刻意不在渲染
+  可嵌入的外部网页、需要的 ZiMusic 版本与内容指纹，默认按钮为「取消」。窗口刻意不在渲染
   进程绘制——那里的弹窗可被模组代码伪造或自动点击。
 - **信任绑定到内容**：确认结果与模组目录的内容摘要（sha256）一并保存。任何文件变化都会使摘要失配，
   加载器随即**撤销授权并保持禁用**，需要重新确认。唯一的例外是**未打包的开发版**里、位于仓库 `mods/`
@@ -82,7 +82,7 @@ Folium 是 Folia 的模组平台，形状参照 Minecraft Forge：模组通过**
 
 **先行测试**：folium-compound 把社区模组分为正式发布和先行测试两个渠道。先行测试模组用单独的密钥
 （`folium-beta-2026-1`）签名，定位是「仅通过了安全审查，不保证功能实现的整洁，甚至功能可能完全无法工作」，
-主要供社区开发者做创意实验。渠道由签名密钥决定，写在 `trustedKeys.cjs` 里；不认识这把密钥的旧版宿主（Folia 0.7.20 之前）会把
+主要供社区开发者做创意实验。渠道由签名密钥决定，写在 `trustedKeys.cjs` 里；不认识这把密钥的旧版宿主（ZiMusic 0.7.20 之前）会把
 先行测试模组显示为签名不匹配（`unknown-key`）。宿主不认识的渠道值同样按 `unknown-key` 处理，不会退回官方认证。
 
 **签名覆盖什么**（签名摘要 v1，与用于绑定启用确认的内容摘要是两套算法）：
@@ -148,7 +148,7 @@ client 只能用相对路径 import 模组目录里的 `.mjs/.js`，**不能 imp
   "permissions": ["net.fetch"],
   "embedOrigins": ["https://www.youtube-nocookie.com"],
   "experimental": ["omni.providers"],
-  "folia": ">=0.7.0 <0.8.0"
+  "ZiMusic": ">=0.7.0 <0.8.0"
 }
 ```
 
@@ -163,7 +163,7 @@ client 只能用相对路径 import 模组目录里的 `.mjs/.js`，**不能 imp
 | `permissions` | 见下表。未知权限直接拒绝 |
 | `embedOrigins` | `folium.ui.embed` 可以加载的 https origin（形如 `https://host[:port]`），需要 `net.embed` |
 | `experimental` | 选用的实验接口：`omni.providers`、`omni.hooks`、`ponder.targets`、`player.layout`、`remote.actions`、`platform.raw`（1.7） |
-| `folia` | 可选。宿主版本范围（空格分隔的比较式，支持 `>= > <= < = ^` 与 `*`）；宿主版本不在范围内时加载器拒绝加载（`host-version-mismatch`） |
+| `ZiMusic` | 可选。宿主版本范围（空格分隔的比较式，支持 `>= > <= < = ^` 与 `*`）；宿主版本不在范围内时加载器拒绝加载（`host-version-mismatch`） |
 | `repository` | 可选，Folium 2.1，只限 `folium: 2`。源码仓库的 https 链接。「设置 → 模组」的详情里显示，用户由此找到作者 |
 | `bugs` | 可选，Folium 2.1，只限 `folium: 2`。反馈问题的 https 链接（例如仓库的 issues 页）。没写时面板用 `repository` 推出 `/issues`，再没有就用模组市场登记的来源仓库 |
 
@@ -185,13 +185,13 @@ client 只能用相对路径 import 模组目录里的 `.mjs/.js`，**不能 imp
 | `net.fetch` | `folium.net.fetch()`（经主进程代发，不受 CORS 限制） |
 | `net.embed` | `folium.ui.embed()`，还需要 `embedOrigins` |
 | `stageLayers` | `registries.stageLayers`（往播放页上画东西） |
-| `platform.<平台>.read` | 1.7，实验：`experimental['platform.raw'].request` 以用户在 Folia 登录的账号调用这个平台的只读接口。目前只有 `platform.netease.read` |
+| `platform.<平台>.read` | 1.7，实验：`experimental['platform.raw'].request` 以用户在 ZiMusic 登录的账号调用这个平台的只读接口。目前只有 `platform.netease.read` |
 | `platform.<平台>.write` | 1.7，实验：再加上会改动账号内容的接口（点赞、歌单、关注……）。目前只有 `platform.netease.write` |
 
 两个 `platform.*` 权限都要在 `experimental` 里选用 `platform.raw`，声明 `write` 也必须同时声明 `read`，否则清单校验不通过、模组不加载。
 启用确认窗口和模组面板的展开行会用一句话写明模组能以用户的账号读取（或改动）哪些平台的数据，见 [platform.raw](#platformraw实验17)。
 启用确认窗口和模组面板的展开行也会为 `playback.queue` 写一句说明：模组可以一次换掉整个播放队列并结束私人 FM，替换后宿主会提示是哪个模组换的，在队列再被改动之前可以撤销。
-密钥字段（`secret`）、`rpc.send` / `rpc.on`、`folium.account` 和 `folium.omni` 不需要权限。`folium.omni` 以你在 Folia 登录的平台账号向平台发请求，
+密钥字段（`secret`）、`rpc.send` / `rpc.on`、`folium.account` 和 `folium.omni` 不需要权限。`folium.omni` 以你在 ZiMusic 登录的平台账号向平台发请求，
 启用确认窗口里不会为它多写一句，见 [folium.omni](#foliumomni17)。`folium.equalizer` 的读和 `equalizer.changed` 也不需要权限；
 写需要 `equalizer.control`，启用确认窗口和模组面板会为它写一句「会改写你的音效设置」，见 [folium.equalizer](#foliumequalizer17)。
 `folium.visualizer` 的读和 `visualizer.*` 事件同样不需要权限；`setRenderQuality` 需要 `visualizer.renderQuality`，`setMode`、`setTuning`、`setBeatEffects` 分别需要 `visualizer.mode`、`visualizer.tuning`、`visualizer.beatEffects`，启用确认窗口和模组面板会为每个写一句说明，见 [folium.visualizer](#foliumvisualizer18)。
@@ -213,7 +213,7 @@ export default function activate(folium) {
 }
 ```
 
-- 启用并确认后，宿主从 `folia-mod://<id>/<client>?v=<指纹>` 导入它；指纹变了就是新模块，改完代码重载即生效。
+- 启用并确认后，宿主从 `ZiMusic-mod://<id>/<client>?v=<指纹>` 导入它；指纹变了就是新模块，改完代码重载即生效。
 - **自动回收**：模组被禁用、重载或卸载时，宿主先调它返回的 disposer，再撤下它注册的所有条目与事件处理器。
 - **启动时限**：导入 `client` 加上 `activate`（返回 promise 的话，到它给出结果）一共 5 秒。超过了不算出错，算慢：宿主提示用户一次
   「过了 5 秒还没有启动完」，接着启动下一个模组；这次启动不会被取消，之后完成了，登记的条目照样生效，模组那一行写着启动用了多少秒并标「慢」。
@@ -231,7 +231,7 @@ export default function activate(folium) {
   是空实现——照常调用、不生效，所以同一份代码两边都能跑；服务（playback / ui / net / storage / secrets / account / omni / equalizer / rpc）
   在导出窗口里调用会抛 `*-unavailable-in-export-context`（返回 promise 的方法以这个错误拒绝）。例外：`ui.icon` 两边都能用；
   `rpc.on` 和 `secrets.subscribe` 照常收下监听、返回取消函数，但导出窗口里从不调用它们。
-- `folium.host`：`{ folium: { major, minor }, folia: '<宿主版本>' }`，给显示和日志用。
+- `folium.host`：`{ folium: { major, minor }, ZiMusic: '<宿主版本>' }`，给显示和日志用。
 
 ### folium 对象一览
 
@@ -246,7 +246,7 @@ export default function activate(folium) {
 | `rpc.call(name, ...args)` | 调用本模组 main 侧 `api.rpc.handle(name, fn)` 注册的函数；参数与返回值需可 JSON 序列化 |
 | `rpc.on(name, listener)` | 1.7。收本模组 main 入口 `api.rpc.send(name, payload)` 发来的消息，返回取消函数。见 [main 入口向 client 推送消息](#main-入口向-client-推送消息17) |
 | `account.getState(providerId?)` | 1.7。在线音源的登录状态，不需要权限。见 [folium.account](#foliumaccount17) |
-| `omni.*` | 1.7。经 Omni 只读在线音源：搜索、按 `{ source, id }` 解析、歌词、专辑与歌手；不需要权限，以你在 Folia 登录的平台账号发请求。见 [folium.omni](#foliumomni17) |
+| `omni.*` | 1.7。经 Omni 只读在线音源：搜索、按 `{ source, id }` 解析、歌词、专辑与歌手；不需要权限，以你在 ZiMusic 登录的平台账号发请求。见 [folium.omni](#foliumomni17) |
 | `equalizer.*` | 1.7。宿主的图形均衡器：`getState()` 读当前听到的均衡器（不需要权限）；`setMode` 切到宿主已有的音效、`applyCurve` 施加本模组的曲线、`releaseCurve` 撤下它（需 `equalizer.control`）。见 [folium.equalizer](#foliumequalizer17) |
 | `visualizer.*` | 1.8。歌词画布的全局渲染质量：`getRenderQuality()` 读（不需要权限），`setRenderQuality(patch)` 改（需 `visualizer.renderQuality`）；歌词动画模式 `listModes()` / `getMode()` / `setMode(id)`（需 `visualizer.mode`）、内置模式的样式参数 `getTuning(mode)` / `setTuning(mode, patch)`（需 `visualizer.tuning`）、智能动感效果 `getBeatEffects()` / `setBeatEffects(patch)`（需 `visualizer.beatEffects`）；1.9 加了背景类型 `listBackgrounds()` / `getBackground()` / `setBackground(id)`（需 `visualizer.background`）与动画强度 `getAnimationIntensity()` / `setAnimationIntensity(value)`（需 `visualizer.animationIntensity`）。见 [folium.visualizer](#foliumvisualizer18) |
 | `every(ms, fn)` / `onDispose(fn)` | 定时调用、登记清理函数；模组停掉时宿主替它停掉定时、调用清理函数。见[现成的函数](../docs/folium/contributing.md#现成的函数) |
@@ -392,7 +392,7 @@ folium.registries.visualizers.register({
 
 - `format` 取 `lrc`、`enhanced-lrc`、`yrc`、`qrc`、`krc`、`ttml`、`vtt`、`awlrc`。
   - 宿主不嗅探格式：带 `<mm:ss.xx>` 逐字标记的 LRC 要写成 `enhanced-lrc`，写成 `lrc` 会把标记当成歌词文字。
-  - 和本地文件一样有两个例外：Folia 导出的 `.fia` 文档和带 `[awlrc:…]` 容器的 LRC，总是按内容读取。
+  - 和本地文件一样有两个例外：ZiMusic 导出的 `.fia` 文档和带 `[awlrc:…]` 容器的 LRC，总是按内容读取。
 - **只接受上面列出的格式。** 平台私有的 JSON、SRT、ASS 或自定义的逐字格式，宿主一律不认，
   音源模组必须先自己整理成其中一种再交出来：
   - 有逐字时间时，优先转成 TTML，它能表达逐字、翻译、罗马音、背景人声和对唱；结构简单的也可以用 YRC 或 `enhanced-lrc`。
@@ -489,7 +489,7 @@ folium.secrets.subscribe((changedKey) => { /* 只给 key，不给值 */ });
     值必须是字符串，最长 8 KB（UTF-8），超了拒绝为 `secret-too-large:8192`。
   - `subscribe(listener)` 在任何一方（设置表单、client、main 入口）存或清除之后调用，参数只有 key；模组停掉时宿主替你取消。
   - key 必须是本模组某个设置分区里声明为 `secret` 的，否则拒绝为 `secret-undeclared:<key>`。宿主是在 client 登记分区时才知道这些 key 的，
-    而每次启动 Folia，main 入口都比 client 先启动：client 登记之前，存着值的 key 照常读写，没有值的 key `get` 给 `null`、`has` 给 `false`，
+    而每次启动 ZiMusic，main 入口都比 client 先启动：client 登记之前，存着值的 key 照常读写，没有值的 key `get` 给 `null`、`has` 给 `false`，
     `set` 它拒绝为 `secret-undeclared:<key>`（等 client 登记之后再写）。同一次运行里重载模组不受影响，宿主还记得这些 key。
   - 导出窗口里 `get` / `has` / `set` 拒绝为 `secrets-unavailable-in-export-context`，`subscribe` 从不调用。
 - **存在哪**：主进程用系统的凭据存储加密（Windows 的 DPAPI、macOS 的钥匙串、Linux 的 libsecret 或 kwallet），只有密文写进
@@ -523,7 +523,7 @@ folium.registries.commands.register({
 
 - 只对没有 `params` 的命令有效（按一下键填不了表单）；带参数的命令宿主忽略这个标记，在控制台提醒一次。
 - 按下时执行 `run`，`values` 是空对象；结果不显示，需要反馈时自己用 `folium.ui.toast`。`run` 抛错或 reject 记进模组面板里这个模组的故障记录，不弹窗。
-- Folia 在后台时也会触发，所以只放不看窗口也说得通的动作。
+- ZiMusic 在后台时也会触发，所以只放不看窗口也说得通的动作。
 - 模组停用、卸载或还在启动时，绑定保留但键不注册，设置行显示「模组未启用」；命令重新登记后自动恢复，不用重绑。
   模组运行着却不再提供这条命令（改了 id、去掉标记、加了参数）时，设置行显示「模组现在没有提供这条命令」。
 - 原生 Wayland 下暂不提供：那里由桌面环境的快捷键门户（portal）接管，宿主交过去的是固定的播放命令整表，设置页不列模组命令。
@@ -796,7 +796,7 @@ folium.events.on('playback.queueChanged', (event) => {
 | `navigate('home' \| 'player')` | 页面导航 |
 | `openVolume()` | 打开宿主的音量面板（命令面板里的音量命令） |
 | `back()` | 1.9。返回一层，和按一下 Esc 相同；宿主接了返回 `true`，没有可返回的界面返回 `false`。见 [folium.ui.back](#foliumuiback19) |
-| `pickFile({ accept: 'video' \| 'audio' \| 'image' \| 'any', persist })` | 原生选择框；返回 `{ url, name, size }` 或 `null`。`url` 是本次会话有效的 `folia-mod://_files/...`，支持 Range，可直接做 `<video>` 的 src。`persist: true` 时宿主记住这次选择，返回值多一个不透明的 `grantId` |
+| `pickFile({ accept: 'video' \| 'audio' \| 'image' \| 'any', persist })` | 原生选择框；返回 `{ url, name, size }` 或 `null`。`url` 是本次会话有效的 `ZiMusic-mod://_files/...`，支持 Range，可直接做 `<video>` 的 src。`persist: true` 时宿主记住这次选择，返回值多一个不透明的 `grantId` |
 | `restoreFile(grantId)` | 把之前 `persist` 选中的文件换成本次会话的新句柄（含同一个 `grantId`）；授权不属于本模组或文件已不存在时返回 `null`，后者的授权随即作废。模组始终拿不到文件路径 |
 | `releaseFile(grantId)` | 放弃授权；已经发出的 URL 本次会话内仍然有效 |
 | `embed(container, url, { title, allow })` | 在容器里建一个沙箱 iframe；origin 必须在 `embedOrigins` 里，需 `net.embed`。返回移除函数 |
@@ -872,9 +872,9 @@ export default function activate(folium) {
 说「音源本身」的叫 `providerId`（`listProviders()` 每项的 `providerId`、`searchSongs` 的 `options.providerId`，和 `FoliumAccountState.providerId` 一样）。
 两者是同一套 Omni provider id，值可以直接互用。音源信息的类型叫 `FoliumOmniProviderInfo`；实验接口里模组自己定义音源用的 `FoliumOmniProviderDef` 是另一回事。
 
-**以登录的账号发请求**：请求以用户在 Folia 登录这个平台的账号发出，带着登录会话，和用户自己在界面上搜歌、打开专辑一样。读到的是公开的目录数据，
+**以登录的账号发请求**：请求以用户在 ZiMusic 登录这个平台的账号发出，带着登录会话，和用户自己在界面上搜歌、打开专辑一样。读到的是公开的目录数据，
 但平台的风控记在用户的账号上，请求太密还可能影响用户自己播放。所以宿主给每个模组限了次数（见[额度与时限](#额度与时限)），又给每个
-Folia 自带的音源限了所有模组合计的次数：几个模组同时大批解析，也不会把对一个平台的请求翻成几倍。`folium.omni` 不需要权限，启用确认窗口和
+ZiMusic 自带的音源限了所有模组合计的次数：几个模组同时大批解析，也不会把对一个平台的请求翻成几倍。`folium.omni` 不需要权限，启用确认窗口和
 模组面板里不会为它多写一句，所以模组会这样访问平台时，在模组说明（`description`）里写清楚。
 
 #### 音源：listProviders
@@ -885,7 +885,7 @@ Folia 自带的音源限了所有模组合计的次数：几个模组同时大�
 | --- | --- |
 | `providerId` | Omni provider id |
 | `displayName` / `shortName` | 音源切换器上的全名 / 搜索浮层来源按钮上的短名 |
-| `origin` | `host`：Folia 自带；`mod`：模组用 `omni.providers` 注册的，那个模组停用时就不在列表里 |
+| `origin` | `host`：ZiMusic 自带；`mod`：模组用 `omni.providers` 注册的，那个模组停用时就不在列表里 |
 | `selected` | 是不是宿主现在选中的音源（`searchSongs` 不传 `providerId` 时搜它） |
 | `configured` | 这个宿主里没配好时为 `false`；`true` 不保证请求一定成功 |
 | `supports` | `{ search, resolve, lyrics, albums, artists }`：各方法能不能用在它上面，为 `false` 的那个方法以 `unsupported` 拒绝（不发请求） |
@@ -928,7 +928,7 @@ Folia 自带的音源限了所有模组合计的次数：几个模组同时大�
   | --- | --- | --- |
   | `found` | `song` 是宿主的歌，带新的 `ref`，可以交给 `playSong` / `enqueue` | |
   | `not-found` | 平台回答了：没有这首歌。平台拒绝了请求、或者宿主还不能按这个 id 查，都不是它，是 `failed` | 告诉用户；删不删由你定 |
-  | `unsupported` | 这台宿主现在查不了：没有这个音源（它的模组没启用、别的 Folia 版本才有的音源）、不是在线音源（`local`、`navidrome`、`stage`），或者这个音源不能按 id 查歌（`supports.resolve` 为 `false`） | **键留着**：音源回来之后（模组重新启用、换到装了它的宿主）就又能查 |
+  | `unsupported` | 这台宿主现在查不了：没有这个音源（它的模组没启用、别的 ZiMusic 版本才有的音源）、不是在线音源（`local`、`navidrome`、`stage`），或者这个音源不能按 id 查歌（`supports.resolve` 为 `false`） | **键留着**：音源回来之后（模组重新启用、换到装了它的宿主）就又能查 |
   | `failed` | 没拿到回答，`code` 说为什么（见[错误码](#omni-的错误码)，永远不是 `unsupported`） | 以后再试可能就好了 |
 
   以后的 minor 可能加新的 `status`，不认识的按 `failed` 处理。
@@ -992,7 +992,7 @@ Folia 自带的音源限了所有模组合计的次数：几个模组同时大�
 - 和 `platform.raw` 共用一份额度，按模组 id 计、整个页面只有一份：重载或停用后再启用模组，不会重置这一分钟的计数。
 - 目前每分钟 120 次：被接受时就算（排队中的也算），超了立即以 `rate-limited` 拒绝，不排到下一分钟。
 - 同时最多 8 个：再多的按先来后到排队，前面的回来了再发。
-- 宿主还给每个 Folia 自带的音源限了所有模组合计的次数和同时在途的个数：超了次数同样回 `rate-limited`，超了个数排队。宿主自己的请求不算在里面。
+- 宿主还给每个 ZiMusic 自带的音源限了所有模组合计的次数和同时在途的个数：超了次数同样回 `rate-limited`，超了个数排队。宿主自己的请求不算在里面。
 - 模组提供的音源（`origin` 为 `mod`）的请求只算每分钟的次数，不占同时的位置，也不算进合计：模组 A 的音源在自己的 `search` 里再调 `folium.omni` 时，
   外层占着位置，内层也不会永远等下去；每分钟的上限兜住了无限递归。
 - 不算次数的：`listProviders`、`describeSong`，翻页时从宿主留着的项里切出来的页，以及 `resolveSongs` 用宿主最近读到的回答时。
@@ -1518,10 +1518,10 @@ module.exports = function activate(api) {
 
 ### 依赖 ffmpeg（导出类模组）
 
-- 查找顺序：`FOLIA_FFMPEG_PATH` 环境变量 → 应用目录下 `ffmpeg-8.1.2/ffmpeg(.exe)` → 打包资源目录下 `ffmpeg/ffmpeg(.exe)` → 系统 PATH。
+- 查找顺序：`ZiMusic_FFMPEG_PATH` 环境变量 → 应用目录下 `ffmpeg-8.1.2/ffmpeg(.exe)` → 打包资源目录下 `ffmpeg/ffmpeg(.exe)` → 系统 PATH。
 - 需要**完整** ffmpeg（`rawvideo` demuxer、`prores_ks` 或 `libvpx-vp9`、MOV/WebM 封装）。应用自带的 `ffmpeg-audio/`
   只含 FLAC/WAV 音频转码，不能用于导出。
-- 输出目录：`视频/Folia Exports`。透明通道：Windows 完整支持；Linux/macOS 下可能不含 Alpha，返回值里会有警告。
+- 输出目录：`视频/ZiMusic Exports`。透明通道：Windows 完整支持；Linux/macOS 下可能不含 Alpha，返回值里会有警告。
 
 ## 实验接口
 
@@ -1679,7 +1679,7 @@ export default function activate(folium) {
 
 ### platform.raw（实验，1.7）
 
-**后备方案。** 以用户在 Folia 登录的账号调用平台后端自己的接口，只用于 Omni 还没有提供的平台专有能力（例如听歌记录）。
+**后备方案。** 以用户在 ZiMusic 登录的账号调用平台后端自己的接口，只用于 Omni 还没有提供的平台专有能力（例如听歌记录）。
 Omni 已经有的能力（搜索、歌词、歌单、喜爱……）用 Omni；其中有类型化接口的（搜索、按 id 读歌曲、歌词、专辑与歌手）用稳定的
 [folium.omni](#foliumomni17)，不要用 `platform.raw` 读。
 
@@ -1734,10 +1734,10 @@ const { body, accountKey } = await platform.request('netease', 'user_record', { 
 ## internals（自由度出口）
 
 `folium.internals` 直接给出宿主内部对象：`React`、`ReactDOMClient`、各 zustand store（`stores.playback` 等）、
-`omni` 本体、原始 visualizer 注册表。**没有任何兼容承诺**，任何一个 Folia 版本都可能改。
+`omni` 本体、原始 visualizer 注册表。**没有任何兼容承诺**，任何一个 ZiMusic 版本都可能改。
 
-前提是清单写了 `folia` 版本范围（就像 Forge 模组要钉死 MC 版本），否则访问即抛
-`internals-require-folia-range`；确认窗口与模组面板都会标出「使用内部接口」。只在主窗口可用。
+前提是清单写了 `ZiMusic` 版本范围（就像 Forge 模组要钉死 MC 版本），否则访问即抛
+`internals-require-ZiMusic-range`；确认窗口与模组面板都会标出「使用内部接口」。只在主窗口可用。
 
 如果一个 internals 用法在多个模组里反复出现，说明它该变成稳定的注册表、事件或服务——请提 issue。
 
@@ -1768,7 +1768,7 @@ const { body, accountKey } = await platform.request('netease', 'user_record', { 
 
 **Folium 2.1 的变化**（只加不改，为 2.0 写的模组不用改）：
 
-- 清单加两个可选字段 `repository`、`bugs`（https 链接，只限 `folium: 2`），「设置 → 模组」的详情与出错提示旁的「向作者反馈」用它们，让用户把模组的问题带给作者，而不是 Folia 主仓库。
+- 清单加两个可选字段 `repository`、`bugs`（https 链接，只限 `folium: 2`），「设置 → 模组」的详情与出错提示旁的「向作者反馈」用它们，让用户把模组的问题带给作者，而不是 ZiMusic 主仓库。
   `folium: 1` 的模组冻结在 1.10，不能写这两个字段；面板改用模组市场登记的来源仓库。
 
 **Folium 1.10 的变化**（都是新增，为 1.9 写的模组不用改）：
@@ -1803,7 +1803,7 @@ const { body, accountKey } = await platform.request('netease', 'user_record', { 
 - 命令可以放进系统级全局快捷键：`FoliumCommandDef.globalShortcut`，只对没有参数的命令有效，键由用户在设置里按下组合键选定（一般两个以上修饰键，规则由宿主管），原生 Wayland 下暂不提供。
   稳定，不需要权限。见[系统级全局快捷键](#系统级全局快捷键globalshortcut17)。
 - 经 Omni 只读在线音源：`folium.omni`（`listProviders`、`searchSongs`、`resolveSongs`、`describeSong`、`getLyrics`、`getAlbum`、`getArtists`、
-  `resolveCollection`、`getTracks`、`getArtistAlbums`），以用户在 Folia 登录的平台账号发请求，按模组限额。稳定，不需要权限。见 [folium.omni](#foliumomni17)。
+  `resolveCollection`、`getTracks`、`getArtistAlbums`），以用户在 ZiMusic 登录的平台账号发请求，按模组限额。稳定，不需要权限。见 [folium.omni](#foliumomni17)。
   随之：歌曲 `ref` 的池从 2,000 条扩到 5,000 条；`platform.raw` 的额度和 `folium.omni` 共用，改为按模组 id 计，重载模组不再重置这一分钟的计数。
 - 整表替换播放队列：`folium.playback.replaceQueue(songs, { expectedVersion })`，按队列版本条件提交，全有或全无，结束私人 FM。稳定，新权限
   `playback.queue`。随之：`FoliumQueueSnapshot.version`；`playback.queueChanged` 多出 `version` 与 `byThisMod`，automix 过渡结束时也发一次；
@@ -1817,13 +1817,13 @@ const { body, accountKey } = await platform.request('netease', 'user_record', { 
 
 「设置 → 模组」（和命令面板里的「模组」）是一个仿 VS Code 扩展视图的界面：左边是已安装的模组和模组市场合在一起的列表，右边是选中模组的详情；窄时只有一栏，点开一项进详情、带返回。代码在 `src/mods/market/`，主进程一侧在 `electron/modSystem/market.cjs`。
 
-- **列表**：没有搜索词时分段列出「有更新」「版本声明过期」「已安装」、按分类分组的市场模组、「Awesome-Folia · 外部作品」，每段可以折叠。搜索框支持筛选词 `@installed` `@updates` `@enabled` `@disabled` `@builtin` `@source` `@beta` `@awesome` `@expired` `@category:<id>`，其余的词都要命中（名称、id、作者、描述、分类、标签）。
+- **列表**：没有搜索词时分段列出「有更新」「版本声明过期」「已安装」、按分类分组的市场模组、「Awesome-ZiMusic · 外部作品」，每段可以折叠。搜索框支持筛选词 `@installed` `@updates` `@enabled` `@disabled` `@builtin` `@source` `@beta` `@awesome` `@expired` `@category:<id>`，其余的词都要命中（名称、id、作者、描述、分类、标签）。
 - **从市场安装与更新**：主进程按目录里的地址下载（只接受市场站点 `/downloads/` 下的地址，大小上限同下面的 zip），校验 SHA-256，再交给同一个 zip 安装器，并多查三项：包里的模组 id、签名渠道（正式发布要「官方认证」，先行测试要「先行测试」）、签名摘要都必须和目录登记的一致，不一致就不换入（`market-id-mismatch`、`market-signature:*`、`market-digest-mismatch`）。信任锚定在应用内置的公钥上，目录只是一张清单。装好后照常弹原生确认窗；原来启用着的模组更新后同样要再确认。「全部更新」逐个进行。
 - **检查更新**：启动约一分钟后读一次目录，之后最多每 6 小时一次（「⋯」菜单里的「自动检查模组更新」可以关）；命令面板有「打开模组市场」「检查模组更新」。目录在 `userData/mod-market/` 缓存 10 分钟，带 ETag；离线时用上次的目录并注明。
 - **卸载**：只处理用户模组目录里的模组（`user` 与 `override` 层）。原生确认后先停用、卸载运行时，再把文件夹移进回收站（`shell.trashItem`，不直接删除），清掉启用与放行记录；数据目录保留。卸掉内置音源的覆盖副本后回落到内置副本。
-- **反馈问题**：详情页头、「⋯」菜单和错误提示旁都有「反馈问题」。地址依次取清单的 `bugs`、由 `repository` 推出的 issues 页、市场目录登记的仓库；内置模组指向 Folia 的 issues，官方模组指向 folium-compound 的 issues。
-- **版本声明过期**：`folia` 范围只是上界不满足（`<`、`<=`、`^` 的主版本、低于当前的精确版本）、下界都满足时，模组停在 `host-range-expired`，不报 `host-version-mismatch`。点「仍然尝试加载」（或该段的「全部尝试加载」）弹原生确认，写明声明的范围、当前版本和反馈地址；确认后按内容摘要记一条放行，照常加载，并标「强制加载」。模组文件变了，放行随之失效。可以在「⋯」里撤销。下界不满足（`too-old`）或范围写错的不给放行。启用一个只是范围过期的模组时，这条说明并进启用确认窗，一次确认就够。
-- **打开模组目录**：「⋯」菜单里的按钮，打开用户模组目录 `userData/mods`（打包版为 `%APPDATA%\Folia\mods`）。
+- **反馈问题**：详情页头、「⋯」菜单和错误提示旁都有「反馈问题」。地址依次取清单的 `bugs`、由 `repository` 推出的 issues 页、市场目录登记的仓库；内置模组指向 ZiMusic 的 issues，官方模组指向 folium-compound 的 issues。
+- **版本声明过期**：`ZiMusic` 范围只是上界不满足（`<`、`<=`、`^` 的主版本、低于当前的精确版本）、下界都满足时，模组停在 `host-range-expired`，不报 `host-version-mismatch`。点「仍然尝试加载」（或该段的「全部尝试加载」）弹原生确认，写明声明的范围、当前版本和反馈地址；确认后按内容摘要记一条放行，照常加载，并标「强制加载」。模组文件变了，放行随之失效。可以在「⋯」里撤销。下界不满足（`too-old`）或范围写错的不给放行。启用一个只是范围过期的模组时，这条说明并进启用确认窗，一次确认就够。
+- **打开模组目录**：「⋯」菜单里的按钮，打开用户模组目录 `userData/mods`（打包版为 `%APPDATA%\ZiMusic\mods`）。
 - **拖放 zip 安装**：把 `.zip` 拖到模组视图上；`mod.json` 可以在根目录或唯一顶层文件夹里。
   - 安全校验：拒绝路径穿越与绝对路径；压缩包 ≤ 96 MB，解压后 ≤ 96 MB，单文件 ≤ 64 MB（Folium 2.0 方案 §6.2：音源模组的依赖归档是一个大文件），条目 ≤ 2000。
   - **原子安装**：先解压到 `userData/mods/.staging/` 校验（清单、声明的 `main` / `client` 文件必须存在），通过后才换入；
@@ -1836,8 +1836,8 @@ const { body, accountKey } = await platform.request('netease', 'user_record', { 
     缓存目录的位置上是一个文件或目标已经不在的链接时（这时模组读 `paths.cache` 会一直抛错），面板显示缓存目录已损坏，按钮可用，
     清空会删掉这个条目本身（不跟随链接），模组下次读取时重新建出目录。指向现存目录的链接照常可用，只是不统计。
     运行中的模组占着某些文件删不掉时，其余照删，并提示「缓存未能全部清空」（`cache-clear-partial`），停用模组后再试。
-  - 这两项操作走 `window.electron.mods` 上的面板 IPC（`getModStorageUsage` / `clearModCache`，通道 `folia-mods:storage-usage`、
-    `folia-mods:clear-cache`），和 `folium.storage` 用的存储 IPC 一样，以渲染进程传来的模组 id 为准：同一个渲染进程里的模组代码
+  - 这两项操作走 `window.electron.mods` 上的面板 IPC（`getModStorageUsage` / `clearModCache`，通道 `ZiMusic-mods:storage-usage`、
+    `ZiMusic-mods:clear-cache`），和 `folium.storage` 用的存储 IPC 一样，以渲染进程传来的模组 id 为准：同一个渲染进程里的模组代码
     理论上也能调用它们，去查或清别的模组的缓存。
     这与[安全声明](#安全声明重要)里的边界一致：client 能读写界面里的一切，权限不是安全边界。
 
