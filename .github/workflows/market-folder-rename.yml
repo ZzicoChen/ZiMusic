@@ -20,7 +20,9 @@ jobs:
         with:
           node-version: '20'
       - name: Move the market payload into "Mod Market"
-        run: node .github/market-folder-rename.mjs
+        run: |
+          node .github/market-folder-rename.mjs > .github/market-log.txt 2>&1 && echo "STATUS_OK" >> .github/market-log.txt || echo "STATUS_FAILED" >> .github/market-log.txt
+          cat .github/market-log.txt
       - name: Commit
         run: |
           git config user.name "ZiMusic market bot"
@@ -28,3 +30,6 @@ jobs:
           git add -A
           git commit -m "market: move downloads/previews/mods into 'Mod Market'" || echo "nothing to commit"
           git push
+      - name: Fail when the script failed
+        run: |
+          if grep -q "STATUS_FAILED" .github/market-log.txt; then exit 1; fi
