@@ -1,0 +1,30 @@
+name: market-folder-rename
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/market-folder-rename.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Move the market payload into "Mod Market"
+        run: node .github/market-folder-rename.mjs
+      - name: Commit
+        run: |
+          git config user.name "ZiMusic market bot"
+          git config user.email "market-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "market: move downloads/previews/mods into 'Mod Market'" || echo "nothing to commit"
+          git push
