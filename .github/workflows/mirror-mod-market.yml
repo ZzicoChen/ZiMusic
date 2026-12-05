@@ -1,4 +1,5 @@
 name: mirror-mod-market
+# 跑一次把整份模组市场搬进本仓库，之后删除。
 on:
   workflow_dispatch:
   push:
