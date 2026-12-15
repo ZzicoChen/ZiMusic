@@ -1,17 +1,57 @@
-<p align="center">
-  <img src="./assets/icon.svg" width="120" alt="ZiMusic" />
-</p>
+<div align="center">
 
-<h1 align="center">ZiMusic</h1>
+<img src="readme_assets/hero.svg" alt="ZiMusic" width="100%" />
 
-<p align="center"><b>Windows 可视化墙纸音乐播放器·本地音乐、支持源、模组。</b></p>
+<h1>ZiMusic</h1>
 
-<p align="center">
-  <img alt="version" src="https://img.shields.io/badge/version-1.0.0-black" />
-  <img alt="platform" src="https://img.shields.io/badge/platform-Windows-black" />
-  <img alt="license" src="https://img.shields.io/badge/license-AGPL--3.0-black" />
-  <img alt="based on Folia" src="https://img.shields.io/badge/based%20on-Folia-black" />
-</p>
+**Windows 可视化墙纸音乐播放器 · 本地曲库、在线音源、桌面级歌词**
+
+<img alt="version" src="https://img.shields.io/badge/version-v1.0.0-3fb950?style=flat-square&labelColor=1f2328" />
+<img alt="platform" src="https://img.shields.io/badge/platform-Windows%20x64-58a6ff?style=flat-square&labelColor=1f2328" />
+<img alt="electron" src="https://img.shields.io/badge/Electron-43-d29922?style=flat-square&labelColor=1f2328" />
+<img alt="license" src="https://img.shields.io/badge/license-AGPL--3.0-58a6ff?style=flat-square&labelColor=1f2328" />
+
+[下载安装](#下载安装) · [功能特效](#功能特效) · [界面浏览](#界面浏览) · [检测更新](#检测更新) · [更新日志](#更新日志) · [关于](#关于)
+
+简体中文 | [English](README.en.md)
+
+</div>
+
+---
+
+## 下载安装
+
+到 [Releases](https://github.com/ZzicoChen/ZiMusic/releases/latest) 下载 v1.0.0，两种分发形式任选：
+
+| 分发形式 | 文件 | 安装 / 使用 |
+| --- | --- | --- |
+| **Windows 安装版** | `ZiMusic-Win-64-Setup-v1.0.0.exe` | NSIS 辅助式安装：双击安装，**安装目录可自选**；「创建桌面快捷方式」**默认勾选、允许取消**；默认创建开始菜单项；写入卸载项，可在「应用和功能」里卸载。 |
+| **Windows 便携版** | `ZiMusic-Win-64-Portable-v1.0.0.zip` | 解压到任意目录，双击 `ZiMusic.exe` 即用，**不创建任何快捷方式**；数据全在程序目录 `data\` 下，整个文件夹可拷走。 |
+
+两者程序内容完全一致，只是分发形式不同。
+
+> ⚠️ **未签名提示**：当前安装包**未做代码签名**。第一次从浏览器下载后运行，会触发 SmartScreen「Windows 已保护你的电脑」，点「更多信息 → 仍要运行」即可继续安装。
+
+---
+
+## 功能特效
+
+| 能力 | 说明 |
+| --- | --- |
+| **真墙纸形态** | 窗口沉到 Windows 桌面层（WorkerW），桌面图标照常可见可点，切程序、开全屏游戏都盖不住它。[详见](#可视化墙纸播放器) |
+| **两种墙面形态** | 「可直接操作」与「只做壁纸」（键鼠全穿透）随设置切换。 |
+| **弹窗独立成窗** | 墙纸模式下设置、播放列表、在线搜索、歌词样式、模组都是屏幕居中的真实窗口，ESC 或点空白即关。 |
+| **歌词体系** | 全屏歌词画布 + 逐字歌词（增强型 LRC / TTML / QRC / YRC / KRC），另带一条独立置顶的桌面歌词条。[详见](#歌词画布与全屏歌词) |
+| **搜索与音源** | 本地、在线浮窗、聚合搜索；本地曲库 / Navidrome / 十余家在线平台。[详见](#搜索-本地在线聚合) |
+| **音频处理** | 十段均衡 + 九项效果链、WSOLA 变速变调、GPU 分轨调音台、Web Audio 与 mpv 原生直通。[详见](#音频效果器与播放引擎) |
+
+## 界面浏览
+
+> 截图待补，先把三块典型界面说清楚。
+
+- **墙纸主界面**：整块桌面就是播放器，墙上是卡片 / 海报 / 电台 / 封面墙，右下角是常驻的胶囊控制栏。
+- **播放页控制栏**：10px 圆角胶囊，网易云式排布——左歌名歌手、中上一首/播放/下一首、右功能排，底部整宽进度条，播放键恒压水平正中。
+- **设置页**：880 宽，左侧目录栏按「界面 / 音乐 / 应用 / 高级 / 帮助」分组，右侧是当前分组的面板，整窗可拖动、贴边 10px 吸附。
 
 ---
 
@@ -80,7 +120,7 @@ ZiMusic 是一个以**全屏沉浸式歌词**和**可视化墙纸**为核心的�
 
 - 下载页是一张任务表：进度、音质、体积、状态一目了然；每行三颗图标按钮——用系统播放器打开、定位文件、移除（未下完的行前两颗自动置灰）。
 - 下载前可选音质档位，文件名按「命名格式」规则生成，可自定义。
-- 下载目录可改，默认 `下载\ZiMusic`；软件自身的更新包默认下到桌面的 `ZiMusic-Update`，下完再同名复制一份到桌面根目录，方便直接双击安装。
+- 下载目录可改，默认 `下载\ZiMusic`；软件自身的更新包下载到 `%LOCALAPPDATA%\zimusic` 的 `pending\` 子目录，不再落到桌面。
 
 ## 标签
 
@@ -117,7 +157,7 @@ ZiMusic 是一个以**全屏沉浸式歌词**和**可视化墙纸**为核心的�
 
 ## 使用方法
 
-1. **下载**：到 [Releases](https://github.com/ZzicoChen/ZiMusic/releases/latest) 拿 `ZiMusic-Setup-1.0.0.exe`（Windows）。
+1. **下载**：到 [Releases](https://github.com/ZzicoChen/ZiMusic/releases/latest) 拿 `ZiMusic-Win-64-Setup-v1.0.0.exe`（安装版）或 `ZiMusic-Win-64-Portable-v1.0.0.zip`（便携版，Windows x64）。
 2. **安装**：一路下一步，可以改安装目录。装完直接启动 `ZiMusic.exe`；想绿色运行，把整个安装目录拷走即可。
 3. **首次启动**：会问你要用哪些音源——只放本地歌就只勾「本地音乐库」，想在线听就把要用的平台勾上（部分平台需要在「设置 → 音源」里登录）。语言默认简体中文，可在「帮助 → 语言」里切 English。
 4. **导入音乐**：资料库页右上角「导入文件夹」，选你的音乐目录；同名 `.lrc` 会被自动带上，没有歌词就到「在线匹配」里补。
@@ -130,13 +170,36 @@ ZiMusic 是一个以**全屏沉浸式歌词**和**可视化墙纸**为核心的�
 
 - Windows 10 / 11（64 位）。墙纸模式依赖 Windows 桌面层，其他平台没有真墙纸形态。
 - 显卡驱动正常（歌词动画、可视化、分轨调音台都走 GPU）；核显机器可在「动画与性能」里降档。
-- 安装包约 240 MB，装完 700 MB 左右。
+- 安装包约 255 MB，装完 660 MB 左右。
 
 ## 已知限制
 
 - 本地曲库用目录句柄扫描，重启后需要重新「导入文件夹」授权一次，「定位文件」才能拼出绝对路径。
 - 墙纸「只做壁纸」形态下，Windows 桌面层不转发键盘与右键事件，所以直接打字 / 右键在桌面上不可用；需要操作就切「可直接操作」，或从主窗、托盘打开面板。
 - 部分在线平台的登录态、音质档位受上游接口影响，接口失效时搜索会空、下载档位会隐藏。
+- 安装包未做代码签名，首次下载运行会有 SmartScreen 提示（见「下载安装」）。
+
+---
+
+## 检测更新
+
+- 检测更新走 GitHub Releases：客户端读取 Release 上的 `latest.yml`（electron-updater 的 github provider），比对版本号、下载地址、体积与 sha512。
+- 更新包下载缓存固定在 `%LOCALAPPDATA%\zimusic`：安装包本体、`temp-*.exe`、`current.blockmap`、`update-info.json` 都在它的 `pending\` 子目录里，**不再落到桌面**。
+- 安装包**未签名**，因此 electron-updater 在 `publisherName` 为空时会跳过发布者校验（`NsisUpdater.verifySignature` 直接返回），**完整性只依赖 `latest.yml` 里的 sha512**。这不是「校验通过」，而是「没有校验」——介意来源可信度请从本仓库 Releases 手动下载。
+
+## 更新日志
+
+### v1.0.0（2026-12-15）
+
+- **墙纸模式**：设置、播放列表、在线搜索、歌词样式、模组、歌单选择器全部改为独立窗口，修掉被压在桌面层、整屏黑、拉不动、ESC 关不掉。
+- **返回与层级**：返回键合并为一颗，按「3 → 2 → 1」逐层退出；ESC 先关面板再回上一层。
+- **资料库**：修掉文件夹 ↔ 资料库切换的重影、返回时闪一下、进过专辑 / 艺术家页后首页卡片消失。
+- **在线搜索**：从全屏一层改成可拖动浮窗，点卡片外任意处或 ESC 退出；聚合搜索按平台轮排。
+- **语言**：设置里只保留「简体中文」与「English」，默认简体中文，其余语言包一并清理。
+- **出厂开关**：启用更新检查 开、启用自动更新 开、运行日志 关、内存监控 关，非法值一律按出厂值兜底。
+- **更新缓存**：安装包下载位置从桌面改回 `%LOCALAPPDATA%\zimusic`，桌面不再留临时文件。
+- **窗口**：默认窗口化 1200×800，不再在屏幕中央闪一下；记住上次位置与大小。
+- **稳定性**：修掉启动全黑、启动后界面不出现。
 
 ---
 
