@@ -1,8 +1,9 @@
 <div align="center">
 
 <img src="readme_assets/hero.svg" alt="ZiMusic" width="100%" />
-
+<p align="center"><img src="assets/icon.svg" alt="ZiMusic 图标" width="112" height="112" /></p>
 <h1>ZiMusic</h1>
+
 
 **Windows 可视化墙纸音乐播放器 · 本地曲库、在线音源、桌面级歌词**
 
