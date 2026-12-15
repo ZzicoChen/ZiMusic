@@ -4,7 +4,7 @@
 
 <h1 align="center">ZiMusic</h1>
 
-<p align="center"><b>Windows 可视化墙纸音乐播放器·本地音乐</b></p>
+<p align="center"><b>Windows 可视化墙纸音乐播放器·本地音乐、支持源、模组。</b></p>
 
 <p align="center">
   <img alt="version" src="https://img.shields.io/badge/version-1.0.0-black" />
